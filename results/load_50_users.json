@@ -1,0 +1,77 @@
+{
+  "caveat": "Speech-to-text and text-to-speech times are SIMULATED delays from config/latency.json. Text stands in for audio. Only HTTP, agent, tool and SQLite time is real.",
+  "setup": {
+    "tool": "locust",
+    "users": 50,
+    "spawn_rate_per_s": 5.0,
+    "duration_s": 60.1,
+    "think_time_s": "1 to 2 between turns",
+    "server": "uvicorn, 1 worker",
+    "cpu_count": 2,
+    "cpu": "x86_64",
+    "python": "3.13.18",
+    "load_generator": "same machine as the server"
+  },
+  "calls_started": 363,
+  "calls_completed": 317,
+  "turns": 1091,
+  "turns_per_second": 18.14,
+  "turn_latency_ms_client": {
+    "p50": 571.1,
+    "p95": 839.1,
+    "max": 1349.3200010000237
+  },
+  "turn_latency_ms_server": {
+    "p50": 567.0,
+    "p95": 836.2
+  },
+  "requests": 1771,
+  "errors": 0,
+  "error_rate": 0.0,
+  "budget_ms": 1500,
+  "share_of_turns_over_budget": 0.0,
+  "per_10s_window": [
+    {
+      "from_s": 0,
+      "turns": 100,
+      "p50_ms": 552.1,
+      "p95_ms": 868.4
+    },
+    {
+      "from_s": 10,
+      "turns": 198,
+      "p50_ms": 581.2,
+      "p95_ms": 841.6
+    },
+    {
+      "from_s": 20,
+      "turns": 200,
+      "p50_ms": 566.5,
+      "p95_ms": 832.9
+    },
+    {
+      "from_s": 30,
+      "turns": 191,
+      "p50_ms": 561.6,
+      "p95_ms": 833.3
+    },
+    {
+      "from_s": 40,
+      "turns": 199,
+      "p50_ms": 552.5,
+      "p95_ms": 816.8
+    },
+    {
+      "from_s": 50,
+      "turns": 198,
+      "p50_ms": 585.7,
+      "p95_ms": 850.9
+    },
+    {
+      "from_s": 60,
+      "turns": 5,
+      "p50_ms": 709.1,
+      "p95_ms": 732.2
+    }
+  ]
+}

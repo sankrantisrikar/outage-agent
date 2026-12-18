@@ -1,0 +1,7 @@
+**/__pycache__
+*.db
+results
+tests
+evals
+load
+docs

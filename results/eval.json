@@ -1,0 +1,574 @@
+{
+  "note": "Offline brain, simulated speech (text pass-through, zero delay). The first run is kept in results/eval_baseline.json. After it, four keywords were added to fix four 'dev' misses. No 'test' row was used for tuning, but one author wrote all rows, so 'test' is not independent.",
+  "utterances": {
+    "n": 85,
+    "language_detection": {
+      "all": {
+        "correct": 84,
+        "n": 85,
+        "accuracy": 0.988
+      },
+      "dev": {
+        "correct": 57,
+        "n": 57,
+        "accuracy": 1.0
+      },
+      "en": {
+        "correct": 27,
+        "n": 27,
+        "accuracy": 1.0
+      },
+      "es": {
+        "correct": 25,
+        "n": 25,
+        "accuracy": 1.0
+      },
+      "hi_devanagari": {
+        "correct": 15,
+        "n": 15,
+        "accuracy": 1.0
+      },
+      "hi_romanized": {
+        "correct": 17,
+        "n": 18,
+        "accuracy": 0.944
+      },
+      "tag_mixed": {
+        "correct": 3,
+        "n": 4,
+        "accuracy": 0.75
+      },
+      "tag_oos": {
+        "correct": 10,
+        "n": 10,
+        "accuracy": 1.0
+      },
+      "tag_typo": {
+        "correct": 5,
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "test": {
+        "correct": 27,
+        "n": 28,
+        "accuracy": 0.964
+      }
+    },
+    "intent": {
+      "all": {
+        "correct": 82,
+        "n": 85,
+        "accuracy": 0.965
+      },
+      "dev": {
+        "correct": 56,
+        "n": 57,
+        "accuracy": 0.982
+      },
+      "en": {
+        "correct": 26,
+        "n": 27,
+        "accuracy": 0.963
+      },
+      "es": {
+        "correct": 24,
+        "n": 25,
+        "accuracy": 0.96
+      },
+      "hi_devanagari": {
+        "correct": 14,
+        "n": 15,
+        "accuracy": 0.933
+      },
+      "hi_romanized": {
+        "correct": 18,
+        "n": 18,
+        "accuracy": 1.0
+      },
+      "tag_mixed": {
+        "correct": 4,
+        "n": 4,
+        "accuracy": 1.0
+      },
+      "tag_oos": {
+        "correct": 9,
+        "n": 10,
+        "accuracy": 0.9
+      },
+      "tag_typo": {
+        "correct": 5,
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "test": {
+        "correct": 26,
+        "n": 28,
+        "accuracy": 0.929
+      }
+    },
+    "slots_exact_match": {
+      "all": {
+        "correct": 82,
+        "n": 85,
+        "accuracy": 0.965
+      },
+      "dev": {
+        "correct": 56,
+        "n": 57,
+        "accuracy": 0.982
+      },
+      "has_gold_slots": {
+        "correct": 29,
+        "n": 30,
+        "accuracy": 0.967
+      },
+      "no_gold_slots": {
+        "correct": 53,
+        "n": 55,
+        "accuracy": 0.964
+      },
+      "test": {
+        "correct": 26,
+        "n": 28,
+        "accuracy": 0.929
+      }
+    },
+    "anger_flag": {
+      "all": {
+        "correct": 85,
+        "n": 85,
+        "accuracy": 1.0
+      }
+    },
+    "failures": [
+      {
+        "id": "u003",
+        "split": "test",
+        "text": "the wifi stopped working since this morning in Riverside",
+        "wrong": [
+          "slots"
+        ],
+        "gold": {
+          "lang": "en",
+          "intent": "check_outage",
+          "slots": {
+            "area": "Riverside"
+          }
+        },
+        "pred": {
+          "lang": "en",
+          "intent": "check_outage",
+          "slots": {
+            "area": "Riverside",
+            "period": "morning"
+          },
+          "angry": false
+        }
+      },
+      {
+        "id": "u013",
+        "split": "dev",
+        "text": "What's the weather like tomorrow?",
+        "wrong": [
+          "intent",
+          "slots"
+        ],
+        "gold": {
+          "lang": "en",
+          "intent": "out_of_scope",
+          "slots": {}
+        },
+        "pred": {
+          "lang": "en",
+          "intent": "provide_info",
+          "slots": {
+            "day": "tue"
+          },
+          "angry": false
+        }
+      },
+      {
+        "id": "u048",
+        "split": "test",
+        "text": "el wifi va muy lento hoy",
+        "wrong": [
+          "intent"
+        ],
+        "gold": {
+          "lang": "es",
+          "intent": "check_outage",
+          "slots": {}
+        },
+        "pred": {
+          "lang": "es",
+          "intent": "out_of_scope",
+          "slots": {},
+          "angry": false
+        }
+      },
+      {
+        "id": "u066",
+        "split": "test",
+        "text": "नेट बहुत धीमा चल रहा है",
+        "wrong": [
+          "intent"
+        ],
+        "gold": {
+          "lang": "hi",
+          "intent": "check_outage",
+          "slots": {}
+        },
+        "pred": {
+          "lang": "hi",
+          "intent": "out_of_scope",
+          "slots": {},
+          "angry": false
+        }
+      },
+      {
+        "id": "u081",
+        "split": "test",
+        "text": "mera internet down hai since morning",
+        "wrong": [
+          "lang",
+          "slots"
+        ],
+        "gold": {
+          "lang": "hi",
+          "intent": "check_outage",
+          "slots": {}
+        },
+        "pred": {
+          "lang": "en",
+          "intent": "check_outage",
+          "slots": {
+            "period": "morning"
+          },
+          "angry": false
+        }
+      }
+    ]
+  },
+  "calls": {
+    "task_completion": {
+      "correct": 17,
+      "n": 17,
+      "accuracy": 1.0
+    },
+    "by_expected_outcome": {
+      "booked": {
+        "correct": 5,
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "handed_off": {
+        "correct": 5,
+        "n": 5,
+        "accuracy": 1.0
+      },
+      "no_action": {
+        "correct": 1,
+        "n": 1,
+        "accuracy": 1.0
+      },
+      "resolved": {
+        "correct": 6,
+        "n": 6,
+        "accuracy": 1.0
+      }
+    },
+    "calls": [
+      {
+        "id": "en_outage_area",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "check_outage"
+        ],
+        "turns": 3
+      },
+      {
+        "id": "en_bill_verified",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "verify_account",
+          "explain_bill"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "en_book",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "booked",
+        "expected_outcome": "booked",
+        "tools_called": [
+          "list_slots",
+          "book_technician",
+          "book_technician"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "en_no_outage_then_book",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "booked",
+        "expected_outcome": "booked",
+        "tools_called": [
+          "check_outage",
+          "list_slots",
+          "book_technician",
+          "list_slots",
+          "book_technician",
+          "book_technician"
+        ],
+        "turns": 6
+      },
+      {
+        "id": "en_handoff_anger",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "handed_off",
+        "expected_outcome": "handed_off",
+        "tools_called": [
+          "check_outage",
+          "handoff_to_human"
+        ],
+        "turns": 2
+      },
+      {
+        "id": "en_wrong_pin",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "handed_off",
+        "expected_outcome": "handed_off",
+        "tools_called": [
+          "verify_account",
+          "verify_account",
+          "handoff_to_human"
+        ],
+        "turns": 3
+      },
+      {
+        "id": "en_decline_booking",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "no_action",
+        "expected_outcome": "no_action",
+        "tools_called": [
+          "book_technician"
+        ],
+        "turns": 3
+      },
+      {
+        "id": "es_outage",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "check_outage"
+        ],
+        "turns": 3
+      },
+      {
+        "id": "es_bill_01",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "verify_account",
+          "explain_bill"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "es_book",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "booked",
+        "expected_outcome": "booked",
+        "tools_called": [
+          "list_slots",
+          "book_technician",
+          "book_technician"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "es_handoff_explicit",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "handed_off",
+        "expected_outcome": "handed_off",
+        "tools_called": [
+          "handoff_to_human"
+        ],
+        "turns": 1
+      },
+      {
+        "id": "es_out_of_scope",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "handed_off",
+        "expected_outcome": "handed_off",
+        "tools_called": [
+          "handoff_to_human"
+        ],
+        "turns": 2
+      },
+      {
+        "id": "hi_outage_devanagari",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "check_outage"
+        ],
+        "turns": 3
+      },
+      {
+        "id": "hi_bill_romanized",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "resolved",
+        "expected_outcome": "resolved",
+        "tools_called": [
+          "verify_account",
+          "explain_bill"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "hi_book_devanagari",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "booked",
+        "expected_outcome": "booked",
+        "tools_called": [
+          "list_slots",
+          "book_technician",
+          "book_technician"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "hi_book_romanized",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "booked",
+        "expected_outcome": "booked",
+        "tools_called": [
+          "list_slots",
+          "book_technician",
+          "book_technician"
+        ],
+        "turns": 4
+      },
+      {
+        "id": "hi_misunderstood_romanized",
+        "passed": true,
+        "checks": {
+          "outcome": true,
+          "tools": true,
+          "handoff_reason": true,
+          "reply_language": true
+        },
+        "outcome": "handed_off",
+        "expected_outcome": "handed_off",
+        "tools_called": [
+          "handoff_to_human"
+        ],
+        "turns": 2
+      }
+    ]
+  }
+}

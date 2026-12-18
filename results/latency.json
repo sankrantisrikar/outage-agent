@@ -1,0 +1,52 @@
+{
+  "turns": 168,
+  "budget_ms": {
+    "total": 1500,
+    "stt": 350,
+    "lang_detect": 10,
+    "agent": 650,
+    "tts": 400,
+    "network_margin": 90
+  },
+  "note": "stt_ms and tts_ms are SIMULATED delays from config. agent_ms, tool_ms and lang_detect_ms are real measurements. tool_ms is included in agent_ms.",
+  "stt_ms": {
+    "p50": 229.292,
+    "p95": 471.109,
+    "simulated": true
+  },
+  "lang_detect_ms": {
+    "p50": 0.051,
+    "p95": 0.122,
+    "simulated": false
+  },
+  "agent_ms": {
+    "p50": 2.018,
+    "p95": 5.375,
+    "simulated": false
+  },
+  "tool_ms": {
+    "p50": 0.007,
+    "p95": 2.447,
+    "simulated": false
+  },
+  "tts_ms": {
+    "p50": 304.469,
+    "p95": 542.805,
+    "simulated": true
+  },
+  "total_ms": {
+    "p50": 568.351,
+    "p95": 857.3,
+    "simulated": false
+  },
+  "share_over_budget": 0.0,
+  "setup": {
+    "mode": "in-process, one call at a time, no HTTP",
+    "repeat": 3,
+    "stt": "SimulatedSTT",
+    "tts": "SimulatedTTS",
+    "brain": "OfflineBrain",
+    "python": "3.13.18",
+    "cpu_count": 2
+  }
+}

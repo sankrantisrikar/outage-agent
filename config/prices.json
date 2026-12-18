@@ -1,0 +1,9 @@
+{
+  "_note": "PLACEHOLDER unit prices. They are NOT real vendor prices. The owner must set them from their own contracts before reading any cost figure.",
+  "currency": "PLACEHOLDER_UNITS",
+  "stt_per_audio_minute": 0.01,
+  "tts_per_audio_minute": 0.01,
+  "llm_per_1k_input_tokens": 0.001,
+  "llm_per_1k_output_tokens": 0.001,
+  "per_tool_call": 0.0001
+}

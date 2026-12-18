@@ -1,0 +1,10 @@
+{
+  "budget_ms": {"total": 1500, "stt": 350, "lang_detect": 10, "agent": 650, "tts": 400, "network_margin": 90},
+  "simulated_speech": {
+    "_note": "SIMULATED values. These are assumptions, not measurements of any speech service. Delays are drawn from a seeded lognormal distribution.",
+    "seed": 7,
+    "stt": {"median_ms": 250, "sigma": 0.35, "max_ms": 1200},
+    "tts": {"median_ms": 300, "sigma": 0.35, "max_ms": 1200}
+  },
+  "speaking_rate_words_per_min": 150
+}

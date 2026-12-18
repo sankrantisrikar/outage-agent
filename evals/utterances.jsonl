@@ -1,0 +1,85 @@
+{"id": "u001", "split": "dev", "text": "My internet is down", "lang": "en", "intent": "check_outage", "slots": {}, "angry": false, "tags": []}
+{"id": "u002", "split": "dev", "text": "Is there an outage in Northgate?", "lang": "en", "intent": "check_outage", "slots": {"area": "Northgate"}, "angry": false, "tags": []}
+{"id": "u003", "split": "test", "text": "the wifi stopped working since this morning in Riverside", "lang": "en", "intent": "check_outage", "slots": {"area": "Riverside"}, "angry": false, "tags": []}
+{"id": "u004", "split": "dev", "text": "Why is my bill so high this month?", "lang": "en", "intent": "explain_bill", "slots": {}, "angry": false, "tags": []}
+{"id": "u005", "split": "dev", "text": "I was charged twice, account 10002", "lang": "en", "intent": "explain_bill", "slots": {"account_id": "10002"}, "angry": false, "tags": []}
+{"id": "u006", "split": "test", "text": "Can you send a technician on Tuesday afternoon?", "lang": "en", "intent": "book_technician", "slots": {"day": "tue", "period": "afternoon"}, "angry": false, "tags": []}
+{"id": "u007", "split": "dev", "text": "I need an engineer to come out, my account number is 1 0 0 0 4", "lang": "en", "intent": "book_technician", "slots": {"account_id": "10004"}, "angry": false, "tags": []}
+{"id": "u008", "split": "dev", "text": "book a visit for friday evening please", "lang": "en", "intent": "book_technician", "slots": {"day": "fri", "period": "evening"}, "angry": false, "tags": []}
+{"id": "u009", "split": "test", "text": "I want to talk to a real person", "lang": "en", "intent": "human_handoff", "slots": {}, "angry": false, "tags": []}
+{"id": "u010", "split": "dev", "text": "get me your supervisor", "lang": "en", "intent": "human_handoff", "slots": {}, "angry": false, "tags": []}
+{"id": "u011", "split": "dev", "text": "This is ridiculous, three days with no internet!", "lang": "en", "intent": "check_outage", "slots": {}, "angry": true, "tags": ["angry"]}
+{"id": "u012", "split": "test", "text": "I want to cancel my subscription", "lang": "en", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u013", "split": "dev", "text": "What's the weather like tomorrow?", "lang": "en", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u014", "split": "dev", "text": "Can I upgrade to a faster plan?", "lang": "en", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u015", "split": "test", "text": "yes please go ahead", "lang": "en", "intent": "affirm", "slots": {}, "angry": false, "tags": []}
+{"id": "u016", "split": "dev", "text": "no, that's wrong", "lang": "en", "intent": "deny", "slots": {}, "angry": false, "tags": []}
+{"id": "u017", "split": "dev", "text": "my pin is 4321", "lang": "en", "intent": "provide_info", "slots": {"pin": "4321"}, "angry": false, "tags": []}
+{"id": "u018", "split": "test", "text": "hello", "lang": "en", "intent": "greeting", "slots": {}, "angry": false, "tags": []}
+{"id": "u019", "split": "dev", "text": "thanks, that's all", "lang": "en", "intent": "goodbye", "slots": {}, "angry": false, "tags": []}
+{"id": "u020", "split": "dev", "text": "intrenet not workng in hillcrest", "lang": "en", "intent": "check_outage", "slots": {"area": "Hillcrest"}, "angry": false, "tags": ["typo"]}
+{"id": "u021", "split": "test", "text": "techncian needed wednsday morning", "lang": "en", "intent": "book_technician", "slots": {"day": "wed", "period": "morning"}, "angry": false, "tags": ["typo"]}
+{"id": "u022", "split": "dev", "text": "my connection keeps dropping every few minutes", "lang": "en", "intent": "check_outage", "slots": {}, "angry": false, "tags": []}
+{"id": "u023", "split": "dev", "text": "how much do I owe you guys", "lang": "en", "intent": "explain_bill", "slots": {}, "angry": false, "tags": []}
+{"id": "u024", "split": "test", "text": "do you sell mobile phones?", "lang": "en", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u025", "split": "dev", "text": "It's 10007 and the pin is 1725", "lang": "en", "intent": "provide_info", "slots": {"account_id": "10007", "pin": "1725"}, "angry": false, "tags": []}
+{"id": "u026", "split": "dev", "text": "nobody is helping me, you people are useless", "lang": "en", "intent": "out_of_scope", "slots": {}, "angry": true, "tags": ["angry"]}
+{"id": "u027", "split": "test", "text": "is the network down in lake view", "lang": "en", "intent": "check_outage", "slots": {"area": "Lakeview"}, "angry": false, "tags": []}
+{"id": "u028", "split": "dev", "text": "No tengo internet desde ayer", "lang": "es", "intent": "check_outage", "slots": {}, "angry": false, "tags": []}
+{"id": "u029", "split": "dev", "text": "¿Hay una avería en Riverside?", "lang": "es", "intent": "check_outage", "slots": {"area": "Riverside"}, "angry": false, "tags": []}
+{"id": "u030", "split": "test", "text": "Se cayó el internet en mi casa", "lang": "es", "intent": "check_outage", "slots": {}, "angry": false, "tags": []}
+{"id": "u031", "split": "dev", "text": "¿Por qué mi factura vino tan alta?", "lang": "es", "intent": "explain_bill", "slots": {}, "angry": false, "tags": []}
+{"id": "u032", "split": "dev", "text": "Me cobraron de más este mes, mi cuenta es 10003", "lang": "es", "intent": "explain_bill", "slots": {"account_id": "10003"}, "angry": false, "tags": []}
+{"id": "u033", "split": "test", "text": "Quiero agendar un técnico para el jueves por la tarde", "lang": "es", "intent": "book_technician", "slots": {"day": "thu", "period": "afternoon"}, "angry": false, "tags": []}
+{"id": "u034", "split": "dev", "text": "Necesito una cita mañana por la mañana", "lang": "es", "intent": "book_technician", "slots": {"day": "tue", "period": "morning"}, "angry": false, "tags": []}
+{"id": "u035", "split": "dev", "text": "¿Pueden mandar a alguien el sábado por la noche?", "lang": "es", "intent": "book_technician", "slots": {"day": "sat", "period": "evening"}, "angry": false, "tags": []}
+{"id": "u036", "split": "test", "text": "Quiero hablar con una persona", "lang": "es", "intent": "human_handoff", "slots": {}, "angry": false, "tags": []}
+{"id": "u037", "split": "dev", "text": "Páseme con un supervisor por favor", "lang": "es", "intent": "human_handoff", "slots": {}, "angry": false, "tags": []}
+{"id": "u038", "split": "dev", "text": "Estoy harto, esto es inaceptable", "lang": "es", "intent": "out_of_scope", "slots": {}, "angry": true, "tags": ["angry"]}
+{"id": "u039", "split": "test", "text": "Quiero dar de baja el servicio", "lang": "es", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u040", "split": "dev", "text": "¿Cuál es la contraseña de mi wifi?", "lang": "es", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u041", "split": "dev", "text": "sí, correcto", "lang": "es", "intent": "affirm", "slots": {}, "angry": false, "tags": []}
+{"id": "u042", "split": "test", "text": "no, gracias", "lang": "es", "intent": "deny", "slots": {}, "angry": false, "tags": []}
+{"id": "u043", "split": "dev", "text": "mi número de cuenta es 10008", "lang": "es", "intent": "provide_info", "slots": {"account_id": "10008"}, "angry": false, "tags": []}
+{"id": "u044", "split": "dev", "text": "hola buenas tardes", "lang": "es", "intent": "greeting", "slots": {}, "angry": false, "tags": []}
+{"id": "u045", "split": "test", "text": "gracias, eso es todo", "lang": "es", "intent": "goodbye", "slots": {}, "angry": false, "tags": []}
+{"id": "u046", "split": "dev", "text": "el internet no funcona en Eastfield", "lang": "es", "intent": "check_outage", "slots": {"area": "Eastfield"}, "angry": false, "tags": ["typo"]}
+{"id": "u047", "split": "dev", "text": "nesesito un tecnico el lunes", "lang": "es", "intent": "book_technician", "slots": {"day": "mon"}, "angry": false, "tags": ["typo"]}
+{"id": "u048", "split": "test", "text": "el wifi va muy lento hoy", "lang": "es", "intent": "check_outage", "slots": {}, "angry": false, "tags": []}
+{"id": "u049", "split": "dev", "text": "¿Cuánto tengo que pagar este mes?", "lang": "es", "intent": "explain_bill", "slots": {}, "angry": false, "tags": []}
+{"id": "u050", "split": "dev", "text": "¿Venden televisores?", "lang": "es", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["oos"]}
+{"id": "u051", "split": "test", "text": "my internet no funciona, estoy en Oldtown", "lang": "es", "intent": "check_outage", "slots": {"area": "Oldtown"}, "angry": false, "tags": ["mixed"]}
+{"id": "u052", "split": "dev", "text": "quiero un technician para el viernes", "lang": "es", "intent": "book_technician", "slots": {"day": "fri"}, "angry": false, "tags": ["mixed"]}
+{"id": "u053", "split": "dev", "text": "मेरा इंटरनेट नहीं चल रहा है", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u054", "split": "test", "text": "क्या नॉर्थगेट में आउटेज है?", "lang": "hi", "intent": "check_outage", "slots": {"area": "Northgate"}, "angry": false, "tags": ["devanagari"]}
+{"id": "u055", "split": "dev", "text": "मेरा बिल इतना ज़्यादा क्यों आया है?", "lang": "hi", "intent": "explain_bill", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u056", "split": "dev", "text": "मेरा खाता नंबर १०००५ है", "lang": "hi", "intent": "provide_info", "slots": {"account_id": "10005"}, "angry": false, "tags": ["devanagari"]}
+{"id": "u057", "split": "test", "text": "शुक्रवार सुबह टेक्नीशियन भेज दीजिए", "lang": "hi", "intent": "book_technician", "slots": {"day": "fri", "period": "morning"}, "angry": false, "tags": ["devanagari"]}
+{"id": "u058", "split": "dev", "text": "मुझे किसी इंसान से बात करनी है", "lang": "hi", "intent": "human_handoff", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u059", "split": "dev", "text": "यह बकवास सर्विस है", "lang": "hi", "intent": "out_of_scope", "slots": {}, "angry": true, "tags": ["devanagari", "angry"]}
+{"id": "u060", "split": "test", "text": "हाँ, ठीक है", "lang": "hi", "intent": "affirm", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u061", "split": "dev", "text": "नहीं, रहने दीजिए", "lang": "hi", "intent": "deny", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u062", "split": "dev", "text": "मुझे नया कनेक्शन चाहिए", "lang": "hi", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["devanagari", "oos"]}
+{"id": "u063", "split": "test", "text": "धन्यवाद, बस इतना ही", "lang": "hi", "intent": "goodbye", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u064", "split": "dev", "text": "मेरा wifi काम नहीं कर रहा है", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["devanagari", "mixed"]}
+{"id": "u065", "split": "dev", "text": "कल शाम को इंजीनियर आ सकता है क्या?", "lang": "hi", "intent": "book_technician", "slots": {"day": "tue", "period": "evening"}, "angry": false, "tags": ["devanagari"]}
+{"id": "u066", "split": "test", "text": "नेट बहुत धीमा चल रहा है", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u067", "split": "dev", "text": "नमस्ते", "lang": "hi", "intent": "greeting", "slots": {}, "angry": false, "tags": ["devanagari"]}
+{"id": "u068", "split": "dev", "text": "mera net nahi chal raha hai", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u069", "split": "test", "text": "internet band ho gaya hai Riverside mein", "lang": "hi", "intent": "check_outage", "slots": {"area": "Riverside"}, "angry": false, "tags": ["romanized"]}
+{"id": "u070", "split": "dev", "text": "mera bill itna zyada kyun aaya hai", "lang": "hi", "intent": "explain_bill", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u071", "split": "dev", "text": "bill ke baare mein jaanna hai, account 10006", "lang": "hi", "intent": "explain_bill", "slots": {"account_id": "10006"}, "angry": false, "tags": ["romanized"]}
+{"id": "u072", "split": "test", "text": "technician bhej do kal subah", "lang": "hi", "intent": "book_technician", "slots": {"day": "tue", "period": "morning"}, "angry": false, "tags": ["romanized"]}
+{"id": "u073", "split": "dev", "text": "shanivar dopahar ko engineer bhejiye", "lang": "hi", "intent": "book_technician", "slots": {"day": "sat", "period": "afternoon"}, "angry": false, "tags": ["romanized"]}
+{"id": "u074", "split": "dev", "text": "mujhe kisi insaan se baat karni hai", "lang": "hi", "intent": "human_handoff", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u075", "split": "test", "text": "customer care se baat karao", "lang": "hi", "intent": "human_handoff", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u076", "split": "dev", "text": "bakwas service hai tumhari", "lang": "hi", "intent": "out_of_scope", "slots": {}, "angry": true, "tags": ["romanized", "angry"]}
+{"id": "u077", "split": "dev", "text": "haan ji kar do", "lang": "hi", "intent": "affirm", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u078", "split": "test", "text": "nahi rehne do", "lang": "hi", "intent": "deny", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u079", "split": "dev", "text": "mujhe plan change karna hai", "lang": "hi", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["romanized", "oos"]}
+{"id": "u080", "split": "dev", "text": "dhanyavaad, bas itna hi", "lang": "hi", "intent": "goodbye", "slots": {}, "angry": false, "tags": ["romanized"]}
+{"id": "u081", "split": "test", "text": "mera internet down hai since morning", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["romanized", "mixed"]}
+{"id": "u082", "split": "dev", "text": "wifi nai chal rha", "lang": "hi", "intent": "check_outage", "slots": {}, "angry": false, "tags": ["romanized", "typo"]}
+{"id": "u083", "split": "dev", "text": "mera account number 10011 hai aur pin 6661", "lang": "hi", "intent": "provide_info", "slots": {"account_id": "10011", "pin": "6661"}, "angry": false, "tags": ["romanized"]}
+{"id": "u084", "split": "test", "text": "kya aap hindi mein baat kar sakte hain", "lang": "hi", "intent": "out_of_scope", "slots": {}, "angry": false, "tags": ["romanized", "oos"]}
+{"id": "u085", "split": "dev", "text": "namaste", "lang": "hi", "intent": "greeting", "slots": {}, "angry": false, "tags": ["romanized"]}

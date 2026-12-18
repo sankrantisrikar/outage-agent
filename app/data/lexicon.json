@@ -1,0 +1,57 @@
+{
+  "intents": {
+    "check_outage": {
+      "en": ["outage", "down", "not working", "no internet", "offline", "disconnected", "no connection", "stopped working", "no signal", "keeps dropping", "internet is out", "isn't working"],
+      "es": ["sin internet", "no funciona", "caído", "caída", "se cayó", "avería", "corte", "no tengo internet", "no hay internet", "sin servicio", "sin conexión", "no hay servicio", "no tengo conexión"],
+      "hi": ["nahi chal", "nahin chal", "nai chal", "band hai", "band ho gaya", "band pada", "kaam nahi kar", "net nahi", "internet nahi", "chal nahi", "नहीं चल", "बंद है", "बंद हो गया", "बंद पड़ा", "काम नहीं कर", "नेट नहीं", "आउटेज", "नहीं आ रहा"]
+    },
+    "explain_bill": {
+      "en": ["bill", "invoice", "charge", "charged", "charges", "billing", "amount due", "overcharged", "owe"],
+      "es": ["factura", "cobro", "cobraron", "cobrado", "cargo", "recibo", "cobran", "pagar"],
+      "hi": ["bil", "paisa", "paise", "zyada aaya", "kitna dena", "बिल", "चार्ज", "पैसे", "भुगतान"]
+    },
+    "book_technician": {
+      "en": ["technician", "engineer", "appointment", "send someone", "book a visit", "schedule a visit", "someone to come", "tech visit"],
+      "es": ["técnico", "cita", "visita", "enviar a alguien", "manden a alguien", "mandar a alguien", "agendar", "programar"],
+      "hi": ["bhej do", "bhejo", "bhejiye", "book kar", "mistri", "टेक्नीशियन", "तकनीशियन", "इंजीनियर", "भेज", "अपॉइंटमेंट", "बुक"]
+    },
+    "human_handoff": {
+      "en": ["human", "representative", "real person", "operator", "supervisor", "speak to someone", "talk to someone", "talk to a person", "speak to a person", "live agent", "an agent", "manager"],
+      "es": ["humano", "persona real", "con una persona", "representante", "operador", "supervisor", "un agente", "con alguien"],
+      "hi": ["insaan", "kisi se baat", "agent se baat", "customer care", "aadmi se baat", "इंसान", "एजेंट से", "किसी से बात", "प्रतिनिधि", "व्यक्ति से बात"]
+    }
+  },
+  "oos_topics": ["cancel my", "cancel the service", "upgrade", "new connection", "password", "moving house", "relocate", "refund", "tv package", "job opening", "change my plan", "cancelar mi", "dar de baja", "contraseña", "mudanza", "mudar", "cambiar de plan", "reembolso", "nueva conexión", "contratar", "plan badal", "plan change", "band karwana", "band karna", "naya connection", "paisa wapas", "पासवर्ड", "नया कनेक्शन", "प्लान बदल", "रिफंड", "बंद करवाना", "पैसे वापस"],
+  "anger": ["ridiculous", "useless", "terrible", "worst", "furious", "fed up", "sue you", "unacceptable", "stupid", "sick of", "pathetic", "inaceptable", "ridículo", "harto", "harta", "pésimo", "inútil", "vergüenza", "demandar", "estúpido", "bakwas", "bekar", "ghatiya", "tang aa", "had ho gayi", "bewakoof", "बकवास", "बेकार", "घटिया", "तंग आ", "हद हो गई"],
+  "affirm": ["yes", "yeah", "yep", "correct", "sure", "ok", "okay", "confirm", "go ahead", "that s right", "please do", "sí", "si", "claro", "correcto", "vale", "confirmo", "de acuerdo", "dale", "haan", "han", "ha", "ji", "theek", "thik", "sahi", "kar do", "kar dijiye", "हाँ", "हां", "जी", "ठीक", "सही", "कर दो", "कर दीजिए"],
+  "deny": ["no", "nope", "don t", "not now", "wrong", "incorrecto", "nahi", "nahin", "mat", "galat", "नहीं", "मत", "गलत"],
+  "greeting": ["hello", "hi", "hey", "good morning", "good evening", "hola", "buenos días", "buenas tardes", "buenas", "namaste", "namaskar", "नमस्ते", "नमस्कार", "हेलो"],
+  "goodbye": ["bye", "goodbye", "thanks", "thank you", "that s all", "nothing else", "gracias", "adiós", "nada más", "eso es todo", "dhanyavaad", "dhanyavad", "shukriya", "bas itna", "aur kuch nahi", "धन्यवाद", "शुक्रिया", "बस इतना", "और कुछ नहीं"],
+  "days": {
+    "mon": ["monday", "lunes", "somvar", "somwar", "सोमवार"],
+    "tue": ["tuesday", "martes", "mangalvar", "mangalwar", "मंगलवार"],
+    "wed": ["wednesday", "miércoles", "budhvar", "budhwar", "बुधवार"],
+    "thu": ["thursday", "jueves", "guruvar", "guruwar", "गुरुवार"],
+    "fri": ["friday", "viernes", "shukravar", "shukrawar", "शुक्रवार"],
+    "sat": ["saturday", "sábado", "shanivar", "shaniwar", "शनिवार"]
+  },
+  "tomorrow": ["tomorrow", "kal", "कल"],
+  "periods": {
+    "morning": ["morning", "por la mañana", "en la mañana", "de la mañana", "subah", "सुबह"],
+    "afternoon": ["afternoon", "tarde", "dopahar", "dopeher", "दोपहर"],
+    "evening": ["evening", "noche", "shaam", "sham", "शाम"]
+  },
+  "areas": {
+    "Northgate": ["northgate", "north gate", "नॉर्थगेट"],
+    "Riverside": ["riverside", "river side", "रिवरसाइड"],
+    "Hillcrest": ["hillcrest", "हिलक्रेस्ट"],
+    "Lakeview": ["lakeview", "lake view", "लेकव्यू"],
+    "Eastfield": ["eastfield", "ईस्टफील्ड"],
+    "Oldtown": ["oldtown", "old town", "ओल्डटाउन"]
+  },
+  "lang_words": {
+    "en": ["the", "is", "my", "not", "i", "to", "a", "and", "of", "it", "what", "why", "can", "you", "please", "have", "for", "on", "with", "need", "want", "me", "this", "that", "do", "are", "was", "been", "there", "how", "since", "would", "like", "no", "yes", "in", "am", "we", "your", "our", "has", "at", "an", "from", "so", "but", "when", "again", "working", "down", "bill", "someone", "hello", "thanks", "thank", "hi", "today", "tomorrow", "morning", "evening", "afternoon", "last", "month", "send", "book", "check", "still", "any", "help", "much", "know", "tell", "get", "just", "out", "all", "now", "here", "area", "number", "will", "be", "they", "wrong", "about", "talk", "speak", "right", "else", "anything"],
+    "es": ["el", "la", "los", "las", "de", "que", "mi", "es", "no", "un", "una", "por", "con", "para", "tengo", "quiero", "esta", "hay", "necesito", "porque", "cuando", "como", "hola", "gracias", "sin", "se", "me", "en", "lo", "mañana", "favor", "puede", "pueden", "muy", "soy", "del", "al", "y", "si", "desde", "hace", "tarde", "noche", "factura", "tecnico", "cita", "funciona", "estoy", "esto", "eso", "mas", "pero", "mes", "ayer", "hoy", "cuenta", "numero", "zona", "hablar", "alguien", "saber", "vino", "tan", "alta", "le", "su", "nos", "ya", "aqui", "todo", "nada", "bien", "buenas", "buenos", "dias", "usted", "ustedes", "son", "o", "a", "quisiera", "vivo"],
+    "hi": ["hai", "hain", "nahi", "nahin", "mera", "meri", "mere", "kya", "ka", "ki", "ke", "ko", "se", "mein", "main", "hoon", "hu", "hun", "ho", "raha", "rahi", "rahe", "kar", "karo", "kyun", "kyon", "kyu", "kaise", "kab", "aap", "mujhe", "chahiye", "bhej", "bhejo", "par", "aur", "bhi", "tha", "thi", "gaya", "hua", "ji", "haan", "kal", "abhi", "wala", "baat", "karni", "karna", "itna", "zyada", "kripya", "namaste", "chal", "band", "paisa", "subah", "shaam", "dopahar", "hamara", "hamare", "yahan", "kuch", "bahut", "kitna", "batao", "bataiye", "dijiye", "do", "aaya", "aa", "ek", "is", "iss", "mahine", "se", "tak", "theek", "sahi", "bas", "dhanyavaad", "shukriya", "kisi", "koi", "ye", "yeh", "wo", "mat", "hi", "to", "din", "ghar", "pe"]
+  }
+}
