@@ -13,7 +13,7 @@ import os
 import platform
 import subprocess
 import time
-from datetime import UTC, datetime
+from datetime import datetime
 from importlib.metadata import version
 
 import numpy as np
@@ -56,7 +56,7 @@ def listen(stt: WhisperSTT, samples) -> dict:
 
 def setup() -> dict:
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    return {"date": datetime.now(UTC).isoformat(timespec="seconds"), "commit": commit,
+    return {"date": datetime.now().astimezone().isoformat(timespec="seconds"), "commit": commit,
             "machine": platform.platform(), "cpu": "Apple M4" if platform.machine() == "arm64" else platform.processor(),
             "python": platform.python_version(), "load_average_start": [round(x, 1) for x in os.getloadavg()],
             "packages": {p: version(p) for p in ("faster-whisper", "ctranslate2", "piper-tts", "onnxruntime", "numpy")}}

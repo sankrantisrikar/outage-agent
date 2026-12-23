@@ -100,7 +100,7 @@ def latency(t: dict) -> str:
 def latency_detail(t: dict) -> str:
     a = table(["Callers who stop talking at the same moment", "Whisper p50 ms", "p95 ms"],
               [[n, v["p50"], v["p95"]] for n, v in t["same_moment_callers_ms"].items()])
-    b = table(["Way of running the same model", "p50 ms", "p95 ms"], [[k, v["p50"], v["p95"]] for k, v in t["recognizer_setups_ms"].items()])
+    b = table(["Way of running the same model, 12 clips", "p50 ms", "Slowest ms"], [[k, v["p50"], v["max"]] for k, v in t["recognizer_setups_ms"].items()])
     return a + "\n\n" + b
 
 

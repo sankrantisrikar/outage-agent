@@ -4,6 +4,7 @@
 
 Writes console/calls.json and short WAV clips in console/clips/. The calls were picked to show different
 endings, including a mistake. They illustrate; the measured rates are in results/audio/.
+Calls that need several takes say so on the page.
 """
 import asyncio
 import json
@@ -75,6 +76,20 @@ def record(script: dict, stt: Listener, voices: dict, others: list, seed: int) -
     return {k: script[k] for k in ("id", "tab", "title", "about", "ending", "lang")} | {"outcome": call.outcome(), "turns": turns}
 
 
+def first_good_take(script: dict, stt: Listener, voices: dict, others: list, seed: int) -> dict:
+    """Piper varies its speech a little each time, so a call can end differently. Repeat until it ends the
+    way the guide describes, and keep the number of takes so the page can say how many it needed."""
+    for take in range(1, 9):
+        call = record(script, stt, voices, others, seed + 50 * take)
+        went = [t["heard"]["problem"] for t in call["turns"]] + [call["outcome"]]
+        print(f"\n{call['id']}, take {take}: {call['outcome']}{'' if went == script['expect'] else ' (not used)'}")
+        for t in call["turns"]:
+            print(f"  {t['heard']['confidence']:.2f} {t['said']!r} -> {t['user_text']!r} | {t['heard']['problem']} {t['tools']}")
+        if went == script["expect"]:
+            return call | {"take": take}
+    raise SystemExit(f"No take of {script['id']} went as described in 8 tries.")
+
+
 def main() -> None:
     plan = json.loads((ROOT / "scripts" / "example_calls.json").read_text(encoding="utf-8"))
     shutil.rmtree(CONSOLE / "clips", ignore_errors=True)
@@ -84,15 +99,7 @@ def main() -> None:
              ("en", "The bus was late again so we walked to the station"), ("hi", "आज मौसम बहुत अच्छा है और हम बाहर जा रहे हैं"),
              ("es", "No sé dónde dejé las llaves del coche"), ("en", "She said the meeting moved to the second floor")]
     others = [voices["b"].speak(text, lang) for lang, text in crowd]
-    calls = [record(s, stt, voices, others, 900 + 50 * i) for i, s in enumerate(plan["calls"])]
-    for call in calls:
-        print(f"\n{call['id']} -> {call['outcome']}")
-        got = [t["heard"]["problem"] for t in call["turns"]] + [call["outcome"]]
-        wanted = next(s["expect"] for s in plan["calls"] if s["id"] == call["id"])
-        if got != wanted:  # Piper varies its speech a little each time, and the guide must stay true
-            raise SystemExit(f"This take went {got}, but the guide describes {wanted}. Run it again.")
-        for t in call["turns"]:
-            print(f"  {t['heard']['confidence']:.2f} {t['said']!r} -> {t['user_text']!r} | {t['heard']['problem']} {t['tools']} | {t['reply_text']}")
+    calls = [first_good_take(script, stt, voices, others, 1000 * (i + 1)) for i, script in enumerate(plan["calls"])]
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     data = {"recorded_at": datetime.now().astimezone().isoformat(timespec="seconds"), "commit": commit, "threshold": MIN_CONFIDENCE,
             "voices": VOICES, "calls": calls, "guide": plan["guide"]}

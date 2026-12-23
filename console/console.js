@@ -113,7 +113,7 @@ function show(id, turns = null) {
   const call = turns ? { ...shown, turns } : shown;
   document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === id)));
   $('call-title').textContent = call.title;
-  $('call-about').textContent = call.about;
+  $('call-about').textContent = `${call.about} ${call.take > 1 ? `This is take ${call.take}: the earlier takes ended differently.` : 'First take.'}`;
   $('timeline').replaceChildren(...call.turns.map((t, i) => row(t, i + 1)));
   $('ending').replaceChildren(ending(call));
   if (!turns) $('rerun-note').textContent = REPLAY ? 'Needs the app running on your computer' : '';

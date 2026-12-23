@@ -1,8 +1,10 @@
 """Outage surge load test (Locust). Each simulated caller plays scripted multi-turn calls.
 
+  pip install -r requirements-load.txt
   locust -f load/locustfile.py --headless -u 50 -r 5 -t 60s --host http://127.0.0.1:8099
 
-Text stands in for audio. Speech stage time inside the service is a SIMULATED delay.
+Text stands in for audio. Start the server with SIM_DELAY_SCALE=1 to add the invented
+speech delay used for results/simulated/. This says nothing about real speech capacity.
 Results are written to $LOAD_OUT (default results/load.json) when the run stops.
 """
 import json

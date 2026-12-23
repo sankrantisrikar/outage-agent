@@ -1,0 +1,135 @@
+{
+ "note": "Measured on real speech models and synthetic voices. One call at a time unless stated.",
+ "budget_ms": 1500,
+ "turns": 42,
+ "stages_ms": {
+  "speech_check_and_whisper": {
+   "n": 42,
+   "p50": 345,
+   "p95": 545,
+   "min": 286,
+   "max": 740
+  },
+  "language": {
+   "n": 42,
+   "p50": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0
+  },
+  "agent_and_tools": {
+   "n": 42,
+   "p50": 0,
+   "p95": 1,
+   "min": 0,
+   "max": 1
+  },
+  "piper_whole_reply": {
+   "n": 42,
+   "p50": 106,
+   "p95": 239,
+   "min": 40,
+   "max": 248
+  },
+  "whole_turn": {
+   "n": 42,
+   "p50": 447,
+   "p95": 769,
+   "min": 352,
+   "max": 855
+  }
+ },
+ "piper_first_sentence_ms": {
+  "n": 42,
+  "p50": 49,
+  "p95": 78,
+  "min": 35,
+  "max": 109
+ },
+ "whisper_and_first_sentence_ms": {
+  "n": 42,
+  "p50": 396,
+  "p95": 636,
+  "min": 332,
+  "max": 813
+ },
+ "turns_over_budget": 0,
+ "caller_audio_seconds": 77.0,
+ "same_moment_callers_ms": {
+  "1": {
+   "n": 6,
+   "p50": 327,
+   "p95": 331,
+   "min": 325,
+   "max": 331
+  },
+  "2": {
+   "n": 12,
+   "p50": 528,
+   "p95": 657,
+   "min": 517,
+   "max": 657
+  },
+  "4": {
+   "n": 24,
+   "p50": 1089,
+   "p95": 1337,
+   "min": 908,
+   "max": 1346
+  },
+  "8": {
+   "n": 48,
+   "p50": 2169,
+   "p95": 2636,
+   "min": 1678,
+   "max": 2684
+  }
+ },
+ "recognizer_setups_ms": {
+  "this repo: float32, one pass, 15 s window": {
+   "n": 12,
+   "p50": 314,
+   "p95": 566,
+   "min": 275,
+   "max": 566
+  },
+  "library default call, float32": {
+   "n": 12,
+   "p50": 1295,
+   "p95": 36143,
+   "min": 1218,
+   "max": 36143
+  },
+  "library default call, int8": {
+   "n": 12,
+   "p50": 2605,
+   "p95": 18997,
+   "min": 1846,
+   "max": 18997
+  }
+ },
+ "setup": {
+  "date": "2026-12-23T21:44:47+00:00",
+  "commit": "8e7d7ac",
+  "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M4",
+  "python": "3.13.5",
+  "load_average_start": [
+   9.2,
+   6.7,
+   6.3
+  ],
+  "packages": {
+   "faster-whisper": "1.2.1",
+   "ctranslate2": "4.9.4",
+   "piper-tts": "1.9.2",
+   "onnxruntime": "1.32.0",
+   "numpy": "2.5.5"
+  },
+  "load_average_end": [
+   7.2,
+   6.3,
+   6.1
+  ]
+ }
+}

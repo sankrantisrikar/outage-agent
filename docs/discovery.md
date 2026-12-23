@@ -37,7 +37,7 @@
 | Metric | How to measure | Status |
 |---|---|---|
 | Share of outage calls answered without a human | Call outcome field per call | Not yet run on real calls |
-| Turn latency, p95, against the 1500 ms budget | Per-stage timings from the pipeline | Simulated speech only so far |
+| Turn latency, p95, against the 1500 ms budget | Per-stage timings from the pipeline | Measured with synthetic voices on one Mac: docs/benchmarks.md |
 | Wait time for Spanish and Hindi callers versus English | Queue data from telephony | Not yet run |
 | Handoff quality | Human agents rate the summary as usable or not | Not yet run |
 | Wrong actions (bill read to an unverified caller, unconfirmed booking) | Tool log audit. Target is zero. | Enforced in code and tests. Not yet audited on real calls. |
