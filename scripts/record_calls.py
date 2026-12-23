@@ -87,6 +87,10 @@ def main() -> None:
     calls = [record(s, stt, voices, others, 900 + 50 * i) for i, s in enumerate(plan["calls"])]
     for call in calls:
         print(f"\n{call['id']} -> {call['outcome']}")
+        got = [t["heard"]["problem"] for t in call["turns"]] + [call["outcome"]]
+        wanted = next(s["expect"] for s in plan["calls"] if s["id"] == call["id"])
+        if got != wanted:  # Piper varies its speech a little each time, and the guide must stay true
+            raise SystemExit(f"This take went {got}, but the guide describes {wanted}. Run it again.")
         for t in call["turns"]:
             print(f"  {t['heard']['confidence']:.2f} {t['said']!r} -> {t['user_text']!r} | {t['heard']['problem']} {t['tools']} | {t['reply_text']}")
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()

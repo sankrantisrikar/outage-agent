@@ -5,3 +5,7 @@ tests
 evals
 load
 docs
+models
+.venv
+.git
+scripts

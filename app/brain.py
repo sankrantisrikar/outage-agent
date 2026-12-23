@@ -136,7 +136,9 @@ class OfflineBrain:
 
     def _done(self, st: CallState, key: str, **kw) -> str:
         st.task, st.resolved = None, True
-        return self._ask(st, key, "anything_else", **kw)
+        reply = self._ask(st, key, "anything_else", **kw)
+        st.last_question = say(st.lang, "anything_else")  # if asked again, do not read the whole answer twice
+        return reply
 
     def _bad_account(self, st: CallState, tools: ToolBox) -> str:
         st.account_id = None
