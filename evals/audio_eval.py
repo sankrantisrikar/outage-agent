@@ -12,6 +12,7 @@ import argparse
 import json
 import random
 from collections import defaultdict
+from functools import cache
 
 from app import gate
 from app.config import ROOT
@@ -37,6 +38,7 @@ def load_lines() -> dict:
         return {r["id"]: r for r in map(json.loads, filter(str.strip, fh))}
 
 
+@cache
 def action(text: str) -> tuple:
     """What the agent would do with these words: ("person",), ("ask",) or an intent with its details."""
     nlu = parse(text)

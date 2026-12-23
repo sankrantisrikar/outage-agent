@@ -21,7 +21,7 @@ VOICES = {  # two voices per language: "a" answers the phone, and both play call
     "es": {"a": "es/es_MX/ald/medium", "b": "es/es_ES/davefx/medium"},
     "hi": {"a": "hi/hi_IN/priyamvada/medium", "b": "hi/hi_IN/pratham/medium"},
 }
-SAME_LANGUAGE_WEIGHT = 3.0  # callers rarely switch language in the middle of a call
+SAME_LANGUAGE_WEIGHT = 10.0  # callers rarely switch language mid-call, and "sí" alone sounds like "see"
 MAX_COMPRESSION = 2.4  # Whisper's own limit: above it the text is a loop, such as "0002 0002 0002"
 
 

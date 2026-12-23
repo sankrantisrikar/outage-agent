@@ -54,7 +54,8 @@ class Listener:
         return self.last
 
 
-def record(script: dict, stt: Listener, caller: PiperTTS, agent: PiperTTS, others: list, seed: int) -> dict:
+def record(script: dict, stt: Listener, voices: dict, others: list, seed: int) -> dict:
+    caller, agent = (voices["a"], voices["b"]) if script.get("caller") == "a" else (voices["b"], voices["a"])
     call, turns = CallSession(script["id"], stt, agent, OfflineBrain(), fresh_db()), []
     for n, (say, line) in enumerate(script["turns"], start=1):
         if call.state.ended:
@@ -78,12 +79,12 @@ def main() -> None:
     plan = json.loads((ROOT / "scripts" / "example_calls.json").read_text(encoding="utf-8"))
     shutil.rmtree(CONSOLE / "clips", ignore_errors=True)
     (CONSOLE / "clips").mkdir(parents=True)
-    stt, caller, agent = Listener(WhisperSTT()), PiperTTS("b"), PiperTTS("a")
+    stt, voices = Listener(WhisperSTT()), {v: PiperTTS(v) for v in ("a", "b")}
     crowd = [("en", "I told them the parcel would arrive before the weekend"), ("es", "Mañana vamos al mercado con mis primos"),
              ("en", "The bus was late again so we walked to the station"), ("hi", "आज मौसम बहुत अच्छा है और हम बाहर जा रहे हैं"),
              ("es", "No sé dónde dejé las llaves del coche"), ("en", "She said the meeting moved to the second floor")]
-    others = [caller.speak(text, lang) for lang, text in crowd]
-    calls = [record(s, stt, caller, agent, others, 900 + 50 * i) for i, s in enumerate(plan["calls"])]
+    others = [voices["b"].speak(text, lang) for lang, text in crowd]
+    calls = [record(s, stt, voices, others, 900 + 50 * i) for i, s in enumerate(plan["calls"])]
     for call in calls:
         print(f"\n{call['id']} -> {call['outcome']}")
         for t in call["turns"]:
