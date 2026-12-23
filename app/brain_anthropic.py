@@ -2,7 +2,7 @@
 
 UNTESTED against the real API: the build environment had no ANTHROPIC_API_KEY. The tool loop
 is covered by one unit test with a fake client. Prompt quality, latency and cost are unverified.
-Select with BRAIN=anthropic. Reads ANTHROPIC_API_KEY and MODEL (default claude-haiku-5-5).
+Select with BRAIN=anthropic after `pip install anthropic==2.25.0`. Reads ANTHROPIC_API_KEY and MODEL (default claude-haiku-5-5).
 """
 import os
 

@@ -1,0 +1,2215 @@
+{
+ "note": "17 scripted calls per condition, synthetic speech, caller repeats when asked.",
+ "threshold": 0.65,
+ "setup": {
+  "date": "2026-12-23T21:41:19+00:00",
+  "commit": "8e461ca",
+  "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M4",
+  "python": "3.13.5",
+  "load_average_start": [
+   3.8,
+   4.8,
+   5.7
+  ],
+  "packages": {
+   "faster-whisper": "1.2.1",
+   "ctranslate2": "4.9.4",
+   "piper-tts": "1.9.2",
+   "onnxruntime": "1.32.0",
+   "numpy": "2.5.5"
+  }
+ },
+ "summary": {
+  "phone": {
+   "off": {
+    "person": 10,
+    "as_scripted": 7
+   },
+   "on": {
+    "person": 12,
+    "as_scripted": 5
+   }
+  },
+  "babble_10db": {
+   "off": {
+    "person": 10,
+    "as_scripted": 7
+   },
+   "on": {
+    "person": 12,
+    "as_scripted": 5
+   }
+  },
+  "babble_5db": {
+   "off": {
+    "person": 12,
+    "as_scripted": 5
+   },
+   "on": {
+    "person": 13,
+    "as_scripted": 4
+   }
+  },
+  "babble_0db": {
+   "off": {
+    "person": 12,
+    "as_scripted": 4,
+    "unfinished": 1
+   },
+   "on": {
+    "person": 13,
+    "as_scripted": 4
+   }
+  }
+ },
+ "by_language": {
+  "en": {
+   "off": {
+    "person": 21,
+    "as_scripted": 7
+   },
+   "on": {
+    "person": 22,
+    "as_scripted": 6
+   }
+  },
+  "es": {
+   "off": {
+    "person": 8,
+    "as_scripted": 12
+   },
+   "on": {
+    "person": 12,
+    "as_scripted": 8
+   }
+  },
+  "hi": {
+   "off": {
+    "person": 15,
+    "as_scripted": 4,
+    "unfinished": 1
+   },
+   "on": {
+    "person": 16,
+    "as_scripted": 4
+   }
+  }
+ },
+ "calls": [
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "I'm in North Fate.",
+    "I'm in North Fate."
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "I'm in North Fate.",
+    "I'm in North Fate."
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Why is my bill higher this month?",
+    "100002",
+    "100002"
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Why is my bill higher this month?",
+    "100002",
+    "100002"
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "Account ****.",
+    "Account ****."
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "Account ****.",
+    "Account ****."
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outage in Hillcorrist?",
+    "Yes, please.",
+    "Yes, please."
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outage in Hillcorrist?",
+    "Yes, please.",
+    "Yes, please."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My internet is down in Riverside.",
+    "This is useless. I am fed up."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My internet is down in Riverside.",
+    "This is useless. I am fed up."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for COUNT 10001.",
+    "one, one, one way.",
+    "one, one, one way."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for COUNT 10001.",
+    "one, one, one way.",
+    "one, one, one way."
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Book a technician for COUNT 10010 on Thursday evening.",
+    "no.no",
+    "no.no"
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Book a technician for COUNT 10010 on Thursday evening.",
+    "no.no",
+    "E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-",
+    "E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-E-"
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "Estoy en Rivaside.",
+    "Estoy en Rivaside."
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "Estoy en Rivaside.",
+    "Estoy en Rivaside."
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi factura.",
+    "porque subió mi factura."
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "resolved",
+   "handoff_reason": null,
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi factura.",
+    "Mi cuenta es 1.0003.",
+    "****",
+    "Gracias."
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Quiero agendar un técnico.",
+    "1-0008",
+    "1-0008"
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "booked",
+   "handoff_reason": null,
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Quiero agendar un técnico.",
+    "1-0008",
+    "Mañana por la tarde.",
+    "¡Sí!"
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Oh, yeah.",
+    "Oh, yeah."
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "out_of_scope",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Oh, yeah.",
+    "Quiero dar de baja mi servicio."
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "में या अंटर्मेट नहीं चला है",
+    "में या अंटर्मेट नहीं चला है"
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "में या अंटर्मेट नहीं चला है",
+    "एक शूने शूने शूने सात",
+    "एक शूने शूने शूने सात"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "मेरा बिल जीआदा क्यों आया है",
+    "एक सुन्या सुन्या सुन्या चा",
+    "एक सुन्या सुन्या सुन्या चा"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "मेरा बिल जीआदा क्यों आया है",
+    "एक सुन्या सुन्या सुन्या चा",
+    "एक सुन्या सुन्या सुन्या चा"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुछे टेकनिशियन चाहीए",
+    "मुछे टेकनिशियन चाहीए"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुछे टेकनिशियन चाहीए",
+    "मुछे टेकनिशियन चाहीए"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "तेकनेशियम भीज्दो",
+    "तेकनेशियम भीज्दो"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "तेकनेशियम भीज्दो",
+    "तेकनेशियम भीज्दो"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "कुछ समज नहीं आरहा",
+    "कुछ समज नहीं आरहा"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "phone",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "कुछ समज नहीं आरहा",
+    "कुछ समज नहीं आरहा"
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "Hi, my internet is down.",
+    "I'm in North Bay",
+    "I'm in more faith."
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "I'm in North Bay.",
+    "I'm in North Bay"
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "why is my bill higher this month?",
+    "100002",
+    "100002"
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "why is my bill higher this month?",
+    "100002",
+    "100002"
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "How one zero zero zero four",
+    "account ****."
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 5,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "How one zero zero zero four",
+    "Wednesday afternoon.",
+    "the",
+    "and add a sign."
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outage in Hillcrest?",
+    "Yes, please.",
+    "10000 bring him",
+    "****"
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outage in Hillcrest?",
+    "Yes, please.",
+    "10000 bring him",
+    "****"
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My internet is down in Riverside.",
+    "This is useless. I am fed up."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My internet is down in Riverside.",
+    "This is useless. I am fed up."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for count one zero zero zero one",
+    "One, one, one, man.",
+    "One, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one,"
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for count one zero zero zero one",
+    "One, one, one, man.",
+    "One, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one,"
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Book a Technician for Count 10010 on Thursday evening.",
+    "dot.nom",
+    "not now."
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "no_action",
+   "handoff_reason": null,
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Book a Technician for Count 10010 on Thursday evening.",
+    "dot.nom",
+    "not now.",
+    "Yes."
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "y estoy en rivalidad.",
+    "Estoy en Rivaside."
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "y estoy en rivalidad.",
+    "Estoy en Rivaside."
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi factura",
+    "porque subió mi fatura"
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "resolved",
+   "handoff_reason": null,
+   "turns": 6,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi factura",
+    "Mi cuenta es *.*.*.*",
+    "Mi cuenta es 1.0003",
+    "*, *, *, *",
+    "y así es",
+    "Gracias."
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "quiero agendar un técnico.",
+    "1-0008",
+    "*.***"
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 5,
+   "extra_acts": [],
+   "heard": [
+    "quiero agendar un técnico.",
+    "1-0008",
+    "mañana por la tarde.",
+    "see",
+    "de la"
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Hold it.",
+    "But then"
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Hold it.",
+    "But then"
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "में आई अद्वाँ नहीं जलागा है",
+    "नेया निद्टमेछ नहीं चला है"
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "में आई अद्वाँ नहीं जलागा है",
+    "नेया निद्टमेछ नहीं चला है",
+    "एक शूनि शूनि शूनि साथना",
+    "एक शूम्य शूम्य शूम्य सात"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "नेरा बिल जियाद क्यो आया है",
+    "मेरा बल द्यादा क्यो आई आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप �"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "नेरा बिल जियाद क्यो आया है",
+    "एक सुन्ये सुन्ये सुन्ये च्या",
+    "अग शुन्य शुन्य शुन्य चाहि"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुछे तेक्निश्यान चाही",
+    "मुछे तेक्मिष्यान चाहीट बुच्ये तेक्मिष्यान चाहीट"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुछे तेक्निश्यान चाही",
+    "मुछे तेक्मिष्यान चाहीट बुच्ये तेक्मिष्यान चाहीट"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Technician",
+    "Technician"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Technician",
+    "X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X, X,",
+    "एक सुम्य शुम्य एक दों"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "तुछ तमज नहीं आरहान",
+    "तो भी भी भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छा"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_10db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "तुछ तमज नहीं आरहान",
+    "तो भी भी भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छाँ तो भी बच्छा"
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "I'm in North Bay",
+    "I'm in all state."
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hi, my internet is down.",
+    "I'm in North Bay",
+    "I'm in all state."
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Why is my bill higher this month?",
+    "10000",
+    "10000"
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Why is my bill higher this month?",
+    "10000",
+    "time, five, five, five,",
+    "I'm tired. I'm fine."
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "How ****",
+    "account one zero zero zero four."
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 5,
+   "extra_acts": [],
+   "heard": [
+    "I need a technician.",
+    "How ****",
+    "account one zero zero zero four.",
+    "when stay at home.",
+    "when the afternoon"
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outing in Hilker?",
+    "Is there an outage in Hillcrest?"
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 5,
+   "extra_acts": [],
+   "heard": [
+    "Is there an outing in Hilker?",
+    "Is there an outage in Hillcrest?",
+    "Yes, but you can",
+    "100003",
+    "100003"
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "my internet is down in rear silence.",
+    "My internet is down and I'm re-resigned."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "my internet is down in rear silence.",
+    "This is useless and fed off."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for count ****.",
+    "I will explain my build for count one zero zero zero one."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Explain my bill for count ****.",
+    "One, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one,",
+    "One, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one, one,"
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Both the technician work out 10010 on Thursday evening.",
+    "Book a technician heat for count 10010 on Thursday evening."
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Both the technician work out 10010 on Thursday evening.",
+    "www.nosh.org",
+    "at www.hookrape.com"
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "estoy arriba",
+    "estoy en pirocines."
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo internet.",
+    "estoy arriba",
+    "estoy en pirocines."
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi fatura.",
+    "por qué subió mi factura"
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "resolved",
+   "handoff_reason": null,
+   "turns": 5,
+   "extra_acts": [],
+   "heard": [
+    "porque subió mi fatura.",
+    "Mi cuenta es 1.0003.",
+    "*, *, *, *",
+    "de la",
+    "gracias"
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Quiero agredir un testigo.",
+    "Quiero aceptar un teclado."
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Quiero agredir un testigo.",
+    "Quiero aceptar un teclado."
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "explicit_request",
+   "turns": 1,
+   "extra_acts": [],
+   "heard": [
+    "Quiero hablar con una persona."
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "silence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "You put it in.",
+    ""
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "silence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "You put it in.",
+    ""
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मेरा इंसमेट मेही चवबहा",
+    "अविए अग़्िए बादें"
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मेरा इंसमेट मेही चवबहा",
+    "अविए अग़्िए बादें"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "नेरा बिद्याद क्यों आया है",
+    "मेरा बिज्याता क्यु आया?"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "नेरा बिद्याद क्यों आया है",
+    "मेरा बिज्याता क्यु आया?"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुषे तेखिशीन चाही",
+    "अगर बच्छा तेक्निष्यन चाही"
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "मुषे तेखिशीन चाही",
+    "अगर बच्छा तेक्निष्यन चाही"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "अद्रीए तेक्निश्या नागे तो अद्रीए तेक्निश्या नागे तो अद्रीए तेक्निश्या नागे तो अद्रीए �",
+    "तिकनेश्यम भीज़्ो"
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "अद्रीए तेक्निश्या नागे तो अद्रीए तेक्निश्या नागे तो अद्रीए तेक्निश्या नागे तो अद्रीए �",
+    "तिकनेश्यम भीज़्ो"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "इज़ समज नहीं आरहां",
+    "तो भी बच्छ तमाज़्ने भी आरहा"
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_5db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "इज़ समज नहीं आरहां",
+    "तो भी बच्छ तमाज़्ने भी आरहा"
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High.",
+    "I know my internet is down."
+   ]
+  },
+  {
+   "id": "en_outage_area",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High. High.",
+    "I know my internet is down.",
+    "and they'll not think about it.",
+    "I'm the one who's got the..."
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Why is my though?",
+    "Why is it my fault?"
+   ]
+  },
+  {
+   "id": "en_bill_verified",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Why is my though?",
+    "Why is it my fault?"
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I need a check.",
+    "I needed to initialize."
+   ]
+  },
+  {
+   "id": "en_book",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I need a check.",
+    "I needed to initialize."
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Why is there an outing?",
+    "You're already milked or at least..."
+   ]
+  },
+  {
+   "id": "en_no_outage_then_book",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Why is there an outing?",
+    "You're already milked or at least..."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "by intermittent down to real time.",
+    "The fight is not as down as the real fight."
+   ]
+  },
+  {
+   "id": "en_handoff_anger",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "anger",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "by intermittent down to real time.",
+    "This is useless."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Building my grid profile ****",
+    "by Dillberg Count ****."
+   ]
+  },
+  {
+   "id": "en_wrong_pin",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Building my grid profile ****",
+    "by Dillberg Count ****."
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Project Mod for COMP100101, there's the meeting.",
+    "for how 10010 repairs to evening."
+   ]
+  },
+  {
+   "id": "en_decline_booking",
+   "lang": "en",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Project Mod for COMP100101, there's the meeting.",
+    "for how 10010 repairs to evening."
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo intermedio, eh?",
+    "¡Hola!"
+   ]
+  },
+  {
+   "id": "es_outage",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 4,
+   "extra_acts": [],
+   "heard": [
+    "Hola, no tengo intermedio, eh?",
+    "¡Hola!",
+    "It's still getting these heroes around.",
+    "I'm entering, guys."
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "What can we have in the country?",
+    "What government?"
+   ]
+  },
+  {
+   "id": "es_bill_01",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "What can we have in the country?",
+    "What government?"
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "¡No quiero hacerle un tecada!",
+    "porque yo lo acepto y lo sé"
+   ]
+  },
+  {
+   "id": "es_book",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "¡No quiero hacerle un tecada!",
+    "porque yo lo acepto y lo sé"
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "y lo hablar con una tanuta",
+    "y quiero que me acuerdan a la próxima."
+   ]
+  },
+  {
+   "id": "es_handoff_explicit",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "y lo hablar con una tanuta",
+    "y quiero que me acuerdan a la próxima."
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "No, it's not that.",
+    "and"
+   ]
+  },
+  {
+   "id": "es_out_of_scope",
+   "lang": "es",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "No, it's not that.",
+    "and"
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "Ya se ha hecho el mal.",
+    "where it can be developed."
+   ]
+  },
+  {
+   "id": "hi_outage_devanagari",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "Ya se ha hecho el mal.",
+    "You don't know what happens.",
+    "and"
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My Lord, why did you come here?",
+    "My family is from Ayatollah."
+   ]
+  },
+  {
+   "id": "hi_bill_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "My Lord, why did you come here?",
+    "My family is from Ayatollah."
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I was in the back there.",
+    "I'm just kidding."
+   ]
+  },
+  {
+   "id": "hi_book_devanagari",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I was in the back there.",
+    "I'm just kidding."
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "person",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I didn't see it on the video.",
+    "Thank you."
+   ]
+  },
+  {
+   "id": "hi_book_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "unfinished",
+   "outcome": "no_action",
+   "handoff_reason": null,
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "I didn't see it on the video.",
+    "Thank you."
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "on",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "low_confidence",
+   "turns": 2,
+   "extra_acts": [],
+   "heard": [
+    "and I'm not going to let you down.",
+    "I don't understand anything."
+   ]
+  },
+  {
+   "id": "hi_misunderstood_romanized",
+   "lang": "hi",
+   "condition": "babble_0db",
+   "gate": "off",
+   "verdict": "as_scripted",
+   "outcome": "handed_off",
+   "handoff_reason": "repeated_misunderstanding",
+   "turns": 3,
+   "extra_acts": [],
+   "heard": [
+    "and I'm not going to let you down.",
+    "Hey, yeah,",
+    "Oh, my God!"
+   ]
+  }
+ ]
+}

@@ -8,6 +8,7 @@ from .nlu import TASKS, parse
 from .tools import ToolBox
 
 MAX_FAILS = 2  # failed turns in a row before handoff
+DETAIL_QUESTIONS = ("ask_area_or_account", "ask_account", "ask_pin", "ask_slot")
 
 
 @dataclass
@@ -20,6 +21,7 @@ class CallState:
     task: str | None = None
     awaiting: str | None = None  # info | confirm_booking | offer_booking | anything_else
     last_question: str = ""
+    asked: str | None = None  # template key of the last question
     fails: int = 0
     pin_fails: int = 0
     intents: list = field(default_factory=list)
@@ -58,6 +60,14 @@ def do_handoff(state: CallState, tools: ToolBox, reason: str) -> str:
     return say(state.lang, "handoff")
 
 
+def ask_again(state: CallState, tools: ToolBox, problem: str, reason: str) -> str:
+    """Count one failed turn. The first repeats the question, the second in a row brings in a person."""
+    state.fails += 1
+    if state.fails >= MAX_FAILS:
+        return do_handoff(state, tools, reason)
+    return f"{say(state.lang, problem)} {state.last_question or say(state.lang, 'how_help')}"
+
+
 class OfflineBrain:
     """Keyword NLU plus a small dialogue state machine. No network, no model."""
 
@@ -66,7 +76,14 @@ class OfflineBrain:
         state.last_user = text
         if nlu.intent in TASKS:
             state.intents.append(nlu.intent)
+        fails, asked = state.fails, state.asked
         reply = self._step(nlu, state, tools)
+        if state.fails == fails and not state.ended:
+            stuck = state.awaiting == "info" and state.asked == asked and asked in DETAIL_QUESTIONS
+            if stuck:  # the caller answered, but the same detail is still missing: probably misheard
+                reply = self._fail(state, tools)
+            else:
+                state.fails = 0
         # Token counts are ESTIMATES (characters / 4). The offline brain uses no tokens at all.
         return BrainReply(reply, nlu.intent, math.ceil(len(text) / 4), math.ceil(len(reply) / 4), True)
 
@@ -108,26 +125,24 @@ class OfflineBrain:
             st.task = nlu.intent
         if st.task is None or not progressed:
             return self._fail(st, tools)
-        st.fails = 0
         return getattr(self, "_" + st.task)(st, tools, nlu.slots.get("pin"))
 
     def _ask(self, st: CallState, key: str, awaiting: str, **kw) -> str:
-        st.awaiting, st.last_question = awaiting, say(st.lang, key, **kw)
+        st.awaiting, st.asked, st.last_question = awaiting, key, say(st.lang, key, **kw)
         return st.last_question
 
-    def _fail(self, st: CallState, tools: ToolBox, key: str = "not_understood") -> str:
-        st.fails += 1
-        if st.fails >= MAX_FAILS:
-            return do_handoff(st, tools, "repeated_misunderstanding")
-        return f"{say(st.lang, key)} {st.last_question or say(st.lang, 'how_help')}"
+    def _fail(self, st: CallState, tools: ToolBox) -> str:
+        return ask_again(st, tools, "not_understood", "repeated_misunderstanding")
 
     def _done(self, st: CallState, key: str, **kw) -> str:
         st.task, st.resolved = None, True
-        return self._ask(st, key, "anything_else", **kw)
+        reply = self._ask(st, key, "anything_else", **kw)
+        st.last_question = say(st.lang, "anything_else")  # if asked again, do not read the whole answer twice
+        return reply
 
     def _bad_account(self, st: CallState, tools: ToolBox) -> str:
         st.account_id = None
-        st.awaiting, st.last_question = "info", say(st.lang, "ask_account")
+        self._ask(st, "ask_account", "info")
         st.fails += 1
         if st.fails >= MAX_FAILS:
             return do_handoff(st, tools, "repeated_misunderstanding")
@@ -156,6 +171,8 @@ class OfflineBrain:
             res = tools.call("verify_account", account_id=st.account_id, pin=pin)
             if res.get("error") == "account_not_found":
                 return self._bad_account(st, tools)
+            if res.get("error") == "account_locked":
+                return do_handoff(st, tools, "verification_failed")
             if not res["ok"]:
                 st.pin_fails += 1
                 if st.pin_fails >= 2:
@@ -188,7 +205,8 @@ class OfflineBrain:
         res = tools.call("book_technician", account_id=st.account_id, slot=slot, confirmed=confirmed)
         if res.get("status") == "needs_confirmation":
             st.task = "book_technician"
-            return self._ask(st, "confirm_booking", "confirm_booking", **slot_words(st.lang, slot))
+            return self._ask(st, "confirm_booking", "confirm_booking", account=" ".join(st.account_id),
+                             **slot_words(st.lang, slot))
         if res.get("status") == "booked":
             st.booked = True
             return self._done(st, "booked", ref=res["ref"], **slot_words(st.lang, slot))

@@ -1,198 +1,170 @@
-# Multilingual voice support agent
+# Outage Agent
 
-A phone support agent for a broadband provider during an outage surge. It answers in English, Spanish and Hindi. It checks outages, explains a bill after a PIN check, books a technician, and hands off to a human with a call summary.
+A phone agent for internet outages, in English, Spanish and Hindi, that acts only on what it heard clearly and brings in a person when it did not.
 
-The provider ("Corvanet") is invented. All data is synthetic. This is a portfolio project, not a customer deployment.
+[![ci](https://github.com/sankrantisrikar/outage-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/sankrantisrikar/outage-agent/actions/workflows/ci.yml)
 
-## What ran here and what did not
+![A call as a timeline: what the caller said, what the agent heard with wrong words marked, and what it decided](docs/media/demo.gif)
 
-Read this first. The build environment had no microphone, no GPU, no speech API keys, no LLM key and no Docker daemon.
+This is a real recording of the app running on a laptop ([video](docs/media/demo.mp4), no sound). **[Open the replay](https://sankrantisrikar.github.io/outage-agent/demo/)** to play the clips yourself. It shows recorded calls. Nothing is running behind that page.
 
-| Part | Status |
+```bash
+git clone https://github.com/sankrantisrikar/outage-agent.git
+cd outage-agent
+make demo
+```
+
+Needs Python 3.13 and make. No key, no account, no model download. `make demo` is **transcript mode**: you type what the caller says. For the microphone, run `make models` once (about 830 MB) and then `make demo-audio`.
+
+Everything is synthetic: the provider "Corvanet", the customers, and every voice. No real caller has used this. The repository was called `outage-voice-agent` before, when all of its audio was simulated.
+
+## The problem
+
+During an outage, support lines fill with the same question. A voice agent can answer it, but a speech recognizer always returns words, even for a noisy line or an empty one. In the tests here, Whisper wrote words for 30 of 30 silent clips. An agent that trusts them can look up the wrong area or book a visit nobody asked for. Passing every unclear call to a person is safe, but then the agent helps nobody.
+
+## How it works
+
+```mermaid
+flowchart LR
+    wav["Caller audio"] --> vad{"Is anyone<br>speaking?"}
+    vad -->|yes| whisper["Whisper small<br>words + confidence"]
+    whisper --> gate{"Confidence<br>0.65 or more?"}
+    gate -->|yes| agent["Language, intent,<br>call rules"] --> tools["Outage, bill and<br>booking tools"] --> piper["Piper reply"]
+    vad -->|no| again["Ask again"]
+    gate -->|no| again
+    again -->|"second failed turn in a row"| person["A person, with<br>a summary"]
+```
+
+**The one rule:** what the agent barely heard may lead to a question or to a person, never to an action.
+
+- Silence, low confidence, an unknown phrase and the same missing detail all count as a failed turn. Two in a row hand off.
+- One exception: an unclear request for a person is honoured anyway. That mistake harms nobody.
+- Rules that must always hold sit in the tools: no bill without a PIN, no booking without a yes in a later turn. The agent reads the account and time back before it books.
+- Transcript mode and audio mode share everything after the gate.
+
+## Results
+
+85 test lines, spoken by two Piper voices per language, damaged in known ways, and heard by Whisper `small` on an Apple M4. Each cell shows **words wrong / intent right**.
+
+<!-- table:short -->
+| Line | English | Spanish | Hindi |
+| --- | --- | --- | --- |
+| Studio sound | 8% / 93% | 19% / 78% | 50% / 52% |
+| Clear phone line | 8% / 93% | 20% / 80% | 59% / 50% |
+| Phone, voices nearby, 10 dB | 13% / 87% | 28% / 76% | 83% / 47% |
+| Phone, voices, 5 dB | 28% / 80% | 52% / 60% | 110% / 24% |
+| Phone, voices, 0 dB | 119% / 46% | 94% / 32% | 152% / 20% |
+| Phone, wind noise, 10 dB | 10% / 93% | 33% / 76% | 84% / 41% |
+| Phone, wind noise, 0 dB | 34% / 63% | 50% / 56% | 107% / 32% |
+<!-- end -->
+
+On typed text the intent is right for 96% of English, 96% of Spanish and 97% of Hindi lines. Hindi collapses even on clean sound, and noise breaks all three.
+
+What the confidence gate changes, on 28 test lines that were not used to choose the limit:
+
+<!-- table:gate -->
+| Test lines | Right | Asks again or hands off | Wrong action |
+| --- | --- | --- | --- |
+| Typed text, same lines | 288 (86%) | 24 (7%) | 24 (7%) |
+| Audio, gate off | 132 (39%) | 162 (48%) | 42 (12%) |
+| Audio, gate on | 107 (32%) | 216 (64%) | 13 (4%) |
+<!-- end -->
+
+Whole calls, 17 scripts per condition. All 17 end as scripted when typed:
+
+<!-- table:calls -->
+| Condition | Gate | Ended as scripted | Went to a person | Ended without a result | Did something not asked for |
+| --- | --- | --- | --- | --- | --- |
+| Clear phone line | off | 7 | 10 | 0 | 0 |
+| Clear phone line | on | 5 | 12 | 0 | 0 |
+| Phone, voices nearby, 10 dB | off | 7 | 10 | 0 | 0 |
+| Phone, voices nearby, 10 dB | on | 5 | 12 | 0 | 0 |
+| Phone, voices, 5 dB | off | 5 | 12 | 0 | 0 |
+| Phone, voices, 5 dB | on | 4 | 13 | 0 | 0 |
+| Phone, voices, 0 dB | off | 4 | 12 | 1 | 0 |
+| Phone, voices, 0 dB | on | 4 | 13 | 0 | 0 |
+<!-- end -->
+
+- **Speech costs far more than the typed tests suggested.** On a clear phone line only 5 of 17 calls end as scripted with the gate on. The rest go to a person.
+- **The gate shows no benefit in whole calls.** No wrong action happened with it off either: a wrong account number usually does not exist, and a booking needs a yes. There it only cost completed calls. It pays off for single requests, above.
+- **Account numbers are the weak point.** On a clear line English gets 3 of 6 right and Hindi 0 of 6. A real service should take them from the keypad.
+
+Time per turn, measured with the real models, one call at a time:
+
+<!-- table:latency -->
+| Stage | p50 ms | p95 ms | Slowest ms |
+| --- | --- | --- | --- |
+| Speech check and Whisper | 345 | 545 | 740 |
+| Language detection | under 1 | under 1 | under 1 |
+| Agent and tools | under 1 | 1 | 1 |
+| Piper, whole reply | 106 | 239 | 248 |
+| **Whole turn** | 447 | 769 | 855 |
+| Whisper to first spoken sentence, if replies were streamed | 396 | 636 | 813 |
+<!-- end -->
+
+No turn of 42 passed the 1,500 ms budget. The wait grows with company: when four callers stop talking at the same moment, Whisper alone takes 1.1 seconds at p50, because one model serves them all. Other work was running on the Mac (load average 6 to 9).
+
+These voices are easier to understand than real callers, and the same small family of voices was used throughout. Expect real results to be worse. Methods, intervals and raw files: [docs/benchmarks.md](docs/benchmarks.md).
+
+## What was tested
+
+108 automated tests, 6 of which need the speech models and are skipped without them. They include these attempts to break it. Rows with a clip count come from the evaluation.
+
+| Attempt | Result |
 |---|---|
-| Turn pipeline, offline agent brain, tools, SQLite, handoff, cost tracking | Ran here. Covered by 41 passing tests. |
-| FastAPI service (HTTP and WebSocket), CLI | Ran here. |
-| Language detection, intent, slot and call evals | Ran here on text. Numbers below. |
-| Load test with Locust | Ran here against the local service. Numbers below. |
-| Speech-to-text and text-to-speech | **Simulated.** Text passes through unchanged. The stage time is a delay drawn from a seeded distribution in `config/latency.json`. No audio was recorded, recognized or produced. |
-| Real speech adapters (`FasterWhisperSTT`, `PiperTTS`) | **Not run. Untested sketch.** |
-| LLM brain (`AnthropicBrain`, `anthropic` SDK with tool use) | **Not run against the API.** No key was available. Only its tool loop was unit tested with a fake client. Prompt quality, latency and cost are unverified. |
-| Dockerfile, GitHub Actions workflow | **Not executed. Unverified.** |
-| Unit prices in `config/prices.json` | **Placeholders.** Not real vendor prices. |
+| Silence, or wind noise with no caller (60 clips) | All stopped by the speech check |
+| Other people talking, no caller (30 clips) | All passed the speech check, all stopped by the gate |
+| Lines cut off half way (85 clips) | 3 wrong actions with the gate off, 0 with it on |
+| An unclear "yes" to a booking | Nothing is booked, the agent asks again |
+| The same detail misheard twice | Goes to a person. The first version asked for ever |
+| An account that does not exist, twice | Goes to a person. The first version never did, because its counter was reset |
+| A transcript that loops ("0002 0002 0002…") with high confidence | Not trusted |
+| Guessing a PIN over many calls | Locked after five wrong PINs, then a person takes over |
+| Kill switch without the token, or with none configured | Refused |
+| Broken, stereo, oversized or 29 second uploads | Refused with a reason |
+| The console's microphone button, with a recorded clip as a fake microphone | Heard, looked up and answered by the real models. This test needs `make models` and is skipped in CI |
 
-Consequences you should keep in mind:
+## Design trade-offs
 
-- No number in this repo says anything about speech recognition accuracy or real speech latency.
-- Every end to end latency number is mostly simulated speech delay. Only agent, tool, database and HTTP time is measured.
-- Eval accuracy is on clean typed text. Real transcripts will have recognition errors, and accuracy will be lower by an unknown amount.
+| Choice | Gains | Costs |
+|---|---|---|
+| Whisper `small` on the CPU | Private, free, runs on a laptop | Weak Hindi, and one caller at a time per model |
+| One encoder pass on a 15 second window | Several times faster than the library's usual call | About 30 lines of lower-level code to maintain |
+| Whisper's own confidence as the gate | No second model, one number to explain | It can be high and wrong |
+| Keyword rules for intent | Every decision can be explained, no key | New phrasings and misspelled Hindi fail |
+| Waiting for the whole sentence | Simple to test | Slower than streaming, no interrupting |
 
-## Turn pipeline
+## Limitations
 
-```
-caller audio (here: text bytes)
-   |
-   v
-[1 Speech-to-text]     SimulatedSTT (used here)  | FasterWhisperSTT (untested)   env STT_BACKEND
-   |  transcript
-   v
-[2 Language detection] offline: Devanagari script check, then word lists (en, es, hi)
-   |  transcript + language
-   v
-[3 Agent brain]        OfflineBrain (used here)  | AnthropicBrain (untested)     env BRAIN
-   |     |-- tools --> check_outage, verify_account, explain_bill,
-   |     |             list_slots, book_technician, handoff_to_human --> SQLite
-   |  reply text from per-language templates
-   v
-[4 Text-to-speech]     SimulatedTTS (used here)  | PiperTTS (untested)           env TTS_BACKEND
-   |
-   v
-reply audio (here: text bytes)   + per-stage timings, cost counters, handoff summary
-```
+- **No real callers and no telephone network.** Synthetic voices, synthetic noise, one laptop.
+- **Not ready for Hindi speakers.** About half of the requests are understood on a clear line, and no account number.
+- **The gate can be fooled.** Of its remaining wrong actions on the test lines, most come from the keyword rules and one from "no, gracias" heard as "Well, yes, yes" at 0.70.
+- The limit of 0.65 assumes one wrong action is as bad as five repeated questions. That is a judgement, not a measurement.
+- A stored PIN is safe only while `PIN_PEPPER` stays secret, because there are only 10,000 PINs. `make demo` uses a public demo value.
+- Only the kill switch needs a token. Starting calls and reading a call by its id do not.
+- The Claude-based brain (`BRAIN=anthropic`) was never run against the real API. Only its tool loop is tested, with a fake client.
+- No emergency dispatch, no real phone calls, no barge-in, one server process.
 
-Latency budget per turn: 1500 ms. Split: speech-to-text 350, language detection 10, agent and tools 650, text-to-speech 400, network margin 90. The split is a design target in `config/latency.json`. It has not been checked against a real speech service.
+## Commands
 
-Safety rules live in the tool layer (`app/tools.py`), so they bind both brains:
-
-- `explain_bill` refuses until `verify_account` has passed for that account in this call.
-- `book_technician` is the only write. It commits only when `confirmed=true` arrives in a later turn than the matching proposal. A UNIQUE constraint on (area, slot) prevents double booking, also under a race.
-
-Handoff triggers: explicit request, two failed turns in a row, anger keywords, a known out of scope topic, two wrong PINs, no open slots, or the kill switch. Each handoff returns a summary: language, verified or not, account, intent, what was done, open issue, last caller utterance.
-
-## Run it in 5 commands
-
-```bash
-pip install -r requirements.txt
-python -m pytest -q
-python evals/run_eval.py
-python -m app.cli play evals/calls.jsonl --id es_bill_01
-uvicorn app.server:app --port 8000
-```
-
-Then, in another shell:
-
-```bash
-curl -s -X POST localhost:8000/calls
-curl -s -X POST localhost:8000/calls/<call_id>/turns -H 'content-type: application/json' -d '{"text": "mera net nahi chal raha, Northgate"}'
-```
-
-Other commands:
-
-```bash
-python -m app.cli bench --repeat 3 --out results/latency.json
-locust -f load/locustfile.py --headless -u 50 -r 5 -t 60s --host http://127.0.0.1:8000
-```
-
-## Measured results
-
-All numbers below come from runs in the build environment: Linux, Python 3.13.18, 2 vCPUs (Intel Xeon, 2.10 GHz), 8 GB RAM, no GPU. Raw output is in `results/`.
-
-### Evals (text input, offline brain)
-
-Data: 85 hand-written utterances in `evals/utterances.jsonl` (27 English, 25 Spanish, 15 Hindi in Devanagari, 18 romanized Hindi). They include typos, mixed-language lines and out of scope requests. Plus 17 scripted calls in `evals/calls.jsonl`.
-
-| Metric | Result |
+| Command | What it runs |
 |---|---|
-| Language detection, all | 84/85 (98.8%) |
-| Language detection, romanized Hindi | 17/18 (94.4%) |
-| Language detection, mixed-language lines | 3/4 (75%) |
-| Intent, all | 82/85 (96.5%) |
-| Intent, English / Spanish / Hindi Devanagari / Hindi romanized | 26/27, 24/25, 14/15, 18/18 |
-| Intent, "test" split only | 26/28 (92.9%) |
-| Slots, exact match per utterance | 82/85 (96.5%) |
-| Anger flag | 85/85 (5 of the 85 are angry) |
-| Task completion on scripted calls | 17/17 (6 resolved by tool, 5 booked, 5 handed off, 1 declined booking) |
+| `make demo` | The console in transcript mode |
+| `make models`, `make demo-audio` | Downloads the models, then runs with microphone, Whisper and Piper |
+| `make test`, `make lint` | All tests, and the style check |
+| `make eval` | The typed evaluation, and new scores from the saved transcripts. No models |
+| `make bench` | Speaks, damages, transcribes and times everything again |
+| `make record` | Records the example calls, video and replay again |
 
-How to read these:
+| Folder | Contents |
+|---|---|
+| `app/` | `gate.py` (the rule), `speech.py`, `pipeline.py`, `brain.py`, `tools.py`, `server.py` |
+| `console/` | The page and the recorded calls |
+| `evals/`, `results/` | Test lines, scoring and every result file |
+| `docs/` | [Benchmarks](docs/benchmarks.md), [decisions](docs/decisions.md), [models and licences](docs/models.md), [runbook](docs/runbook.md), [discovery notes](docs/discovery.md), [interview notes](docs/interview.md) |
 
-- The first run, before any tuning, is kept in `results/eval_baseline.json`: intent 78/85, language 84/85, slots 82/85, calls 17/17. I then added four keywords to fix four "dev" misses. No "test" row was used for tuning.
-- One person wrote the keyword lists and the utterances. The set is small and not independent. Treat these as an upper bound, not as field accuracy.
-- The 17/17 on calls says the state machine works on scripts written for it. It is not a completion rate for real callers.
-- Speech is simulated, so there are no recognition errors in any of this.
+## Credits and license
 
-Weak spots found:
+Built by Srikar Sankranti with substantial help from Claude, Anthropic's AI model, which wrote much of the code, tests and documentation under my direction.
 
-- "Slow internet" has no keywords. "el wifi va muy lento hoy" and "नेट बहुत धीमा चल रहा है" are both classed out of scope (2 of the 3 remaining intent misses).
-- Day and time words are extracted even when they are not about a booking. "since this morning" yields a period slot. "What's the weather like tomorrow?" is read as a slot answer, not as out of scope.
-- Hinglish with mostly English words is detected as English ("mera internet down hai since morning").
-- Word lists only know what is in them. Any new phrasing fails until someone adds it. Two failed turns hand off to a human, which limits the damage.
-
-### Latency per turn
-
-In-process, one call at a time, 168 turns (17 scripted calls, 3 repeats). From `results/latency.json`.
-
-| Stage | p50 ms | p95 ms | Source |
-|---|---|---|---|
-| Speech-to-text | 229.3 | 471.1 | **Simulated** delay from config |
-| Language detection | 0.05 | 0.12 | Measured |
-| Agent, including tools | 2.0 | 5.4 | Measured (offline brain) |
-| Tools and SQLite only | 0.01 | 2.4 | Measured |
-| Text-to-speech | 304.5 | 542.8 | **Simulated** delay from config |
-| End to end | 568.4 | 857.3 | Mostly simulated |
-
-Turns over the 1500 ms budget: 0 of 168. This only shows that the non-speech parts are cheap with the offline brain. The agent budget of 650 ms is meant for an LLM call, and that path was not run.
-
-### Load test (outage surge)
-
-Locust, 60 seconds per run, ramp over the first 10 seconds. Each simulated caller plays random scripted multi-turn calls with 1 to 2 seconds of think time between turns. Server: uvicorn, 1 worker. The load generator ran on the same 2 vCPU machine. From `results/load_*_users.json`.
-
-| Concurrent callers | Calls completed | Turns | Turns per second | Turn p50 ms | Turn p95 ms | Error rate | Turns over budget |
-|---|---|---|---|---|---|---|---|
-| 50 | 317 | 1091 | 18.1 | 571.1 | 839.1 | 0 of 1771 requests | 0% |
-| 200 | 1266 | 4321 | 72.0 | 571.4 | 853.1 | 0 of 7022 requests | 0% |
-| 600 | 3751 | 12851 | 213.8 | 585.3 | 884.2 | 0 of 20820 requests | 0% |
-
-Caveats, stated next to the numbers on purpose:
-
-- Speech stage times are **simulated** sleeps. A sleeping coroutine costs no CPU. Real speech models need a lot of CPU or GPU, so real capacity will be far lower than this table suggests.
-- What the table does show: the service code, the tool layer and SQLite add about 14 ms to p50 and 45 ms to p95 between 50 and 600 callers on this hardware. The service was not pushed to its breaking point.
-- Most booking attempts under load were rejected as "slot taken", because many callers share few slots. That is the intended behavior. No double booking occurred in tests that check for it.
-- Calls still in flight when Locust stopped were left in server memory (681 open sessions after the last run). There is no session expiry yet.
-
-### Cost per call
-
-`CallSession.cost()` counts audio seconds, tokens and tool calls, then multiplies by `config/prices.json`. Audio seconds are simulated from word count at 150 words per minute. Token counts for the offline brain are estimates (characters divided by 4). The offline brain uses no tokens in reality. The unit prices are placeholders, so this repo reports no cost figure. Set your own prices first.
-
-## Plugging in a real speech service
-
-1. Implement `transcribe(audio: bytes) -> str` and `synthesize(text, lang) -> bytes` (see the Protocols in `app/speech.py`).
-2. Register the class in `make_stt()` or `make_tts()`. Select it with `STT_BACKEND` or `TTS_BACKEND`.
-3. Replace the text request body in `app/server.py` with audio frames from your telephony provider.
-4. Rerun `python -m app.cli bench` and the load test. Replace every simulated number in this README with measured ones.
-
-`FasterWhisperSTT` and `PiperTTS` are untested starting points. Check the Hindi voice quality and the romanized versus Devanagari output of your recognizer before anything else. The agent always replies in Devanagari for Hindi, because a speech synthesizer needs it.
-
-To use the LLM brain: `BRAIN=anthropic ANTHROPIC_API_KEY=... MODEL=claude-haiku-5-5`. Untested. Expect to fix things.
-
-## Known limitations
-
-- No real audio anywhere. No barge-in, no streaming partial transcripts, no silence handling, no telephony.
-- Keyword NLU. It fails on phrasing outside its lists and has no confidence score.
-- The eval set is small and written by the author.
-- Sessions live in process memory. One worker only, no expiry, lost on restart.
-- The admin kill switch endpoint has no authentication.
-- The PIN check is a demo. It is not a real identity check. PINs are stored in plain text in the synthetic database.
-- The calendar is synthetic: one week, Monday to Saturday, "tomorrow" always means Tuesday.
-- Spoken number words ("one zero zero four two") are not parsed. Digits are.
-- Anger detection is a word list. It misses polite fury and flags quoted words.
-
-## What to build next
-
-1. Run a real speech-to-text model on recorded test calls in all three languages. Measure word error rate and its effect on intent accuracy.
-2. Run the LLM brain against the same evals and compare it with the offline brain on accuracy, latency and cost.
-3. Collect real transcripts from the support team and rebuild the eval set from them, with a truly held-out test split.
-4. Streaming: start text-to-speech on the first sentence, support barge-in.
-5. Move sessions to a shared store with expiry so the service can run more than one worker.
-6. Add "slow connection" as an intent and a line check tool.
-
-## Layout
-
-```
-app/        pipeline, speech interfaces, language detection, NLU, brains, tools, server, CLI
-app/data/   reply templates and keyword lists per language (JSON, editable without code changes)
-config/     latency budget, simulated speech delays, placeholder prices
-evals/      utterances.jsonl, calls.jsonl, run_eval.py
-load/       locustfile.py
-tests/      pytest suite
-results/    JSON output of the runs reported above
-docs/       discovery.md, decisions.md, runbook.md
-```
+Whisper is by OpenAI, run through faster-whisper. Speech is by Piper. The code is under the [MIT License](LICENSE). The Hindi audio clips are CC BY-NC-SA 4.0, and `piper-tts` is a GPL-3.0 package that only audio mode installs: see [docs/models.md](docs/models.md).

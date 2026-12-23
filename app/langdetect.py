@@ -12,23 +12,26 @@ from .config import LEXICON
 
 _PUNCT = re.compile(r"[.,!?¿¡;:\"'()\-।/]+")
 _DEVA_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+# Hindi spelling pairs that sound alike or nearly so. Recognizers mix them freely, so they are folded together.
+_HINDI_FOLD = str.maketrans({"\u0901": "\u0902", "\u093c": None, "\u0940": "\u093f", "\u0942": "\u0941", "\u0937": "\u0936"})
 _SPANISH_MARKS = set("ñ¿¡áéíóúü")
-
-
-def normalize(text: str) -> str:
-    """Lowercase, map Devanagari digits, strip Latin accents, drop punctuation."""
-    text = unicodedata.normalize("NFC", text.lower()).translate(_DEVA_DIGITS)
-    text = text.replace("ñ", "\x00")  # keep ñ: "año" is not "ano", "mañana" stays distinct
-    text = "".join(c for c in unicodedata.normalize("NFD", text) if not "\u0300" <= c <= "\u036f")
-    text = unicodedata.normalize("NFC", text).replace("\x00", "ñ")
-    return " ".join(_PUNCT.sub(" ", text).split())
-
-
-_WORDS = {lang: {normalize(w) for w in words} for lang, words in LEXICON["lang_words"].items()}
 
 
 def _is_deva(c: str) -> bool:
     return "\u0900" <= c <= "\u097f"
+
+
+def normalize(text: str) -> str:
+    """Lowercase, map Devanagari digits, strip Latin accents, drop punctuation, fold Hindi spellings."""
+    text = unicodedata.normalize("NFC", text.lower()).translate(_DEVA_DIGITS)
+    text = text.replace("ñ", "\x00")  # keep ñ: "año" is not "ano", "mañana" stays distinct
+    text = "".join(c for c in unicodedata.normalize("NFD", text) if not "\u0300" <= c <= "\u036f")
+    text = unicodedata.normalize("NFC", text).replace("\x00", "ñ")
+    text = unicodedata.normalize("NFD", text).translate(_HINDI_FOLD) if any(map(_is_deva, text)) else text
+    return " ".join(_PUNCT.sub(" ", text).split())
+
+
+_WORDS = {lang: {normalize(w) for w in words} for lang, words in LEXICON["lang_words"].items()}
 
 
 def detect(text: str, prior: str | None = None) -> dict:

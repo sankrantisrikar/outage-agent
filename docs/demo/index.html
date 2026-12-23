@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="console-mode" content="replay">
+<title>Outage Agent</title>
+<meta name="description" content="A phone support agent for internet outages that shows what was said, what it heard, and what it decided.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="console.css">
+</head>
+<body>
+<p class="replay-notice" id="notice">Loading the recorded calls…</p>
+<header class="top">
+  <h1>Outage Agent</h1>
+  <p>A phone agent for internet outages in English, Spanish and Hindi. It acts only on what it heard clearly, and brings in a person when it did not.</p>
+  <button class="primary" id="guide-start" disabled>Start guided demo</button>
+</header>
+
+<main id="main" aria-busy="true">
+  <section class="call" aria-labelledby="call-title">
+    <div class="tabs" id="tabs" role="group" aria-label="Recorded calls"></div>
+    <div class="call-head">
+      <div>
+        <h2 id="call-title">Loading…</h2>
+        <p id="call-about"></p>
+      </div>
+      <div class="rerun">
+        <button id="rerun" disabled>Run this call again</button>
+        <p id="rerun-note" role="status"></p>
+      </div>
+    </div>
+    <div class="cols" aria-hidden="true"><span>Said</span><span>Heard</span><span>Decided</span></div>
+    <ol class="line" id="timeline"></ol>
+    <div id="ending"></div>
+    <p class="key"><span><mark class="changed">word</mark> misheard</span><span><mark class="missed">word</mark> not heard</span><span><mark class="added">word</mark> never said</span></p>
+  </section>
+
+  <section class="try" aria-labelledby="try-title">
+    <h2 id="try-title">Try your own call</h2>
+    <p id="try-mode"></p>
+    <form id="try-form">
+      <label for="try-text">What the caller says</label>
+      <div class="try-row">
+        <input id="try-text" maxlength="200" autocomplete="off" placeholder="My internet is down in Northgate" disabled>
+        <button id="try-send" disabled>Send</button>
+        <button type="button" id="try-mic" hidden>Record</button>
+        <button type="button" id="try-new" disabled>New call</button>
+      </div>
+      <p id="try-status" role="status"></p>
+    </form>
+    <ol class="line" id="try-line"></ol>
+  </section>
+
+  <section class="evidence" aria-labelledby="evidence-title">
+    <h2 id="evidence-title">How often it mishears</h2>
+    <p id="evidence-intro"></p>
+    <div class="scroll"><table id="recognition"></table></div>
+    <h3>What the confidence gate changes</h3>
+    <div id="gate"></div>
+  </section>
+</main>
+
+<aside class="guide" id="guide" hidden aria-labelledby="guide-count">
+  <p id="guide-count"></p>
+  <p id="guide-text" aria-live="polite"></p>
+  <div class="guide-buttons">
+    <button class="primary" id="guide-next">Next</button>
+    <button id="guide-play" hidden>Play the clip</button>
+    <button id="guide-back">Back</button>
+    <button id="guide-close">Close</button>
+  </div>
+</aside>
+<script src="console.js" type="module"></script>
+</body>
+</html>

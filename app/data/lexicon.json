@@ -41,6 +41,18 @@
     "afternoon": ["afternoon", "tarde", "dopahar", "dopeher", "दोपहर"],
     "evening": ["evening", "noche", "shaam", "sham", "शाम"]
   },
+  "digits": {
+    "0": ["zero", "oh", "cero", "शून्य", "shunya"],
+    "1": ["one", "uno", "una", "un", "एक", "ek"],
+    "2": ["two", "dos", "दो", "do"],
+    "3": ["three", "tres", "तीन", "teen"],
+    "4": ["four", "cuatro", "चार", "char"],
+    "5": ["five", "cinco", "पाँच", "paanch"],
+    "6": ["six", "seis", "छह", "छः", "chhah"],
+    "7": ["seven", "siete", "सात", "saat"],
+    "8": ["eight", "ocho", "आठ", "aath"],
+    "9": ["nine", "nueve", "नौ", "nau"]
+  },
   "areas": {
     "Northgate": ["northgate", "north gate", "नॉर्थगेट"],
     "Riverside": ["riverside", "river side", "रिवरसाइड"],

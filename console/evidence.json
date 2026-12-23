@@ -1,0 +1,70 @@
+{
+ "intro": "Each cell shows words wrong / request understood. Synthetic voices with added noise, two voices per language. Real callers are harder. More than 100% is possible, because a recognizer can also add words nobody said.",
+ "table": {
+  "head": [
+   "Line",
+   "English",
+   "Spanish",
+   "Hindi"
+  ],
+  "rows": [
+   [
+    "Studio sound",
+    "8% / 93%",
+    "19% / 78%",
+    "50% / 52%"
+   ],
+   [
+    "Clear phone line",
+    "8% / 93%",
+    "20% / 80%",
+    "59% / 50%"
+   ],
+   [
+    "Phone, voices nearby, 10 dB",
+    "13% / 87%",
+    "28% / 76%",
+    "83% / 47%"
+   ],
+   [
+    "Phone, voices, 5 dB",
+    "28% / 80%",
+    "52% / 60%",
+    "110% / 24%"
+   ],
+   [
+    "Phone, voices, 0 dB",
+    "119% / 46%",
+    "94% / 32%",
+    "152% / 20%"
+   ],
+   [
+    "Phone, wind noise, 10 dB",
+    "10% / 93%",
+    "33% / 76%",
+    "84% / 41%"
+   ],
+   [
+    "Phone, wind noise, 0 dB",
+    "34% / 63%",
+    "50% / 56%",
+    "107% / 32%"
+   ]
+  ]
+ },
+ "gate": {
+  "off": {
+   "right": 132,
+   "safe_miss": 162,
+   "wrong": 42,
+   "clips": 336
+  },
+  "on": {
+   "right": 107,
+   "safe_miss": 216,
+   "wrong": 13,
+   "clips": 336
+  },
+  "text": "336 clips of the test lines over a phone line, with and without noise. The confidence limit of 0.65 was chosen on other lines. The gate removes 29 of 42 wrong actions and costs 25 right ones. 13 remain, mostly from the agent's own keyword rules. In 68 whole calls the gate prevented nothing, because no wrong action happened without it either."
+ }
+}

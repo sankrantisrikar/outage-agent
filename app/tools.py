@@ -2,17 +2,18 @@
 
 Safety rules enforced here (not in the brain, so they also bind the LLM brain):
 - explain_bill refuses until verify_account has passed for that account in this call.
-- book_technician is the only write. It commits only when confirmed=True arrives in a
+- verify_account locks an account after five wrong PINs, counted across calls.
+- book_technician is the only booking write. It commits only when confirmed=True arrives in a
   LATER turn than the matching proposal, so one model turn cannot propose and commit.
 """
 import re
 import sqlite3
 import time
 
-from .db import AREAS, SLOT_KEYS, connect
+from .db import AREAS, MAX_PIN_FAILURES, SLOT_KEYS, connect, pin_matches
 
 HANDOFF_REASONS = ("explicit_request", "repeated_misunderstanding", "anger", "out_of_scope",
-                   "verification_failed", "agent_disabled", "no_slots", "other")
+                   "verification_failed", "agent_disabled", "no_slots", "silence", "low_confidence", "other")
 _ACCT = re.compile(r"^\d{5}$")
 
 
@@ -34,7 +35,8 @@ class ToolBox:
             result = {"ok": False, "error": "bad_arguments"}
         except sqlite3.Error as exc:
             result = {"ok": False, "error": "database_error", "detail": str(exc)}
-        self.log.append({"turn": self.turn_no, "name": name, "args": args, "result": result,
+        shown = args | {"pin": "****"} if "pin" in args else args
+        self.log.append({"turn": self.turn_no, "name": name, "args": shown, "result": result,
                          "ms": (time.perf_counter() - t0) * 1000})
         return result
 
@@ -67,8 +69,14 @@ class ToolBox:
             row, err = self._account(conn, account_id)
             if err:
                 return err
-            if not isinstance(pin, str) or row["pin"] != pin:
+            # Take one attempt before checking, in one statement, so parallel calls cannot share an attempt.
+            attempt = conn.execute("UPDATE accounts SET pin_failures = pin_failures + 1 "
+                                   "WHERE account_id=? AND pin_failures < ?", (account_id, MAX_PIN_FAILURES))
+            if attempt.rowcount == 0:
+                return {"ok": False, "error": "account_locked"}
+            if not isinstance(pin, str) or not pin_matches(pin, row["pin_salt"], row["pin_hash"]):
                 return {"ok": False, "error": "pin_mismatch"}
+            conn.execute("UPDATE accounts SET pin_failures = 0 WHERE account_id=?", (account_id,))
             self.verified.add(account_id)
             return {"ok": True, "verified": True}
         finally:

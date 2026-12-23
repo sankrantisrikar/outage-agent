@@ -1,0 +1,176 @@
+{"setup": {"date": "2026-12-23T21:24:39+00:00", "commit": "2557a34", "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O", "cpu": "Apple M4", "python": "3.13.5", "load_average_start": [5.7, 6.8, 7.0], "packages": {"faster-whisper": "1.2.1", "ctranslate2": "4.9.4", "piper-tts": "1.9.2", "onnxruntime": "1.32.0", "numpy": "2.5.5"}, "voices": {"en": "en/en_US/kristin/medium", "es": "es/es_MX/ald/medium", "hi": "hi/hi_IN/priyamvada/medium"}, "load_average_end": [7.9, 7.2, 7.2]}}
+{"id": "u001", "condition": "cut_off", "heard": "my internet", "confidence": 0.5276, "speech": true, "lang": "en", "seconds": 0.77, "stt_ms": 922}
+{"id": "u002", "condition": "cut_off", "heard": "Is there an outage in", "confidence": 0.6856, "speech": true, "lang": "en", "seconds": 0.91, "stt_ms": 619}
+{"id": "u003", "condition": "cut_off", "heard": "The wife I stopped working since", "confidence": 0.7402, "speech": true, "lang": "en", "seconds": 1.67, "stt_ms": 512}
+{"id": "u004", "condition": "cut_off", "heard": "Why is my bill so-", "confidence": 0.6304, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 509}
+{"id": "u005", "condition": "cut_off", "heard": "I was charged twice. Account", "confidence": 0.6405, "speech": true, "lang": "en", "seconds": 2.12, "stt_ms": 653}
+{"id": "u006", "condition": "cut_off", "heard": "Can you send a technician on", "confidence": 0.7123, "speech": true, "lang": "en", "seconds": 1.33, "stt_ms": 619}
+{"id": "u007", "condition": "cut_off", "heard": "I need an engineer to come out, my account number is", "confidence": 0.6492, "speech": true, "lang": "en", "seconds": 2.62, "stt_ms": 840}
+{"id": "u008", "condition": "cut_off", "heard": "Book a visit for Friday.", "confidence": 0.8042, "speech": true, "lang": "en", "seconds": 1.23, "stt_ms": 720}
+{"id": "u009", "condition": "cut_off", "heard": "I want to talk to you.", "confidence": 0.8815, "speech": true, "lang": "en", "seconds": 1.09, "stt_ms": 715}
+{"id": "u010", "condition": "cut_off", "heard": "Get me your super", "confidence": 0.5794, "speech": true, "lang": "en", "seconds": 0.73, "stt_ms": 530}
+{"id": "u011", "condition": "cut_off", "heard": "This is ridiculous.", "confidence": 0.6263, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 577}
+{"id": "u012", "condition": "cut_off", "heard": "I want to cancel my", "confidence": 0.833, "speech": true, "lang": "en", "seconds": 1.03, "stt_ms": 539}
+{"id": "u013", "condition": "cut_off", "heard": "What's the weather like?", "confidence": 0.7322, "speech": true, "lang": "en", "seconds": 0.91, "stt_ms": 663}
+{"id": "u014", "condition": "cut_off", "heard": "Can I agree to a", "confidence": 0.4634, "speech": true, "lang": "en", "seconds": 1.12, "stt_ms": 544}
+{"id": "u015", "condition": "cut_off", "heard": "Yes, please.", "confidence": 0.8031, "speech": true, "lang": "en", "seconds": 0.75, "stt_ms": 551}
+{"id": "u016", "condition": "cut_off", "heard": "No, that's...", "confidence": 0.6374, "speech": true, "lang": "en", "seconds": 0.7, "stt_ms": 556}
+{"id": "u017", "condition": "cut_off", "heard": "My pain is fourth.", "confidence": 0.6653, "speech": true, "lang": "en", "seconds": 1.09, "stt_ms": 575}
+{"id": "u018", "condition": "cut_off", "heard": "to the", "confidence": 0.0664, "speech": true, "lang": "en", "seconds": 0.33, "stt_ms": 539}
+{"id": "u019", "condition": "cut_off", "heard": "Thanks for watching.", "confidence": 0.5324, "speech": true, "lang": "en", "seconds": 0.67, "stt_ms": 603}
+{"id": "u020", "condition": "cut_off", "heard": "Internet not working.", "confidence": 0.6626, "speech": true, "lang": "en", "seconds": 1.07, "stt_ms": 600}
+{"id": "u021", "condition": "cut_off", "heard": "Technician needed", "confidence": 0.3071, "speech": true, "lang": "en", "seconds": 1.0, "stt_ms": 691}
+{"id": "u022", "condition": "cut_off", "heard": "My connection keeps dropping.", "confidence": 0.8027, "speech": true, "lang": "en", "seconds": 1.38, "stt_ms": 555}
+{"id": "u023", "condition": "cut_off", "heard": "How much do I owe you?", "confidence": 0.8796, "speech": true, "lang": "en", "seconds": 0.86, "stt_ms": 536}
+{"id": "u024", "condition": "cut_off", "heard": "Do you sell mobile phones?", "confidence": 0.5367, "speech": true, "lang": "en", "seconds": 0.77, "stt_ms": 671}
+{"id": "u025", "condition": "cut_off", "heard": "It's one zero zero zero seven", "confidence": 0.6608, "speech": true, "lang": "en", "seconds": 2.44, "stt_ms": 603}
+{"id": "u026", "condition": "cut_off", "heard": "Nobody is helping me.", "confidence": 0.7906, "speech": true, "lang": "en", "seconds": 1.7, "stt_ms": 668}
+{"id": "u027", "condition": "cut_off", "heard": "is a networked out.", "confidence": 0.4871, "speech": true, "lang": "en", "seconds": 1.05, "stt_ms": 718}
+{"id": "u028", "condition": "cut_off", "heard": "no tengo internet", "confidence": 0.3817, "speech": true, "lang": "es", "seconds": 0.83, "stt_ms": 620}
+{"id": "u029", "condition": "cut_off", "heard": "I am now with you and we", "confidence": 0.389, "speech": true, "lang": "en", "seconds": 0.93, "stt_ms": 600}
+{"id": "u030", "condition": "cut_off", "heard": "seca yo el internet", "confidence": 0.3465, "speech": true, "lang": "es", "seconds": 1.03, "stt_ms": 547}
+{"id": "u031", "condition": "cut_off", "heard": "पूर के मिख़ तो राव", "confidence": 0.4817, "speech": true, "lang": "hi", "seconds": 1.06, "stt_ms": 827}
+{"id": "u032", "condition": "cut_off", "heard": "me cobraron de más este mes en mi cuerpo.", "confidence": 0.7619, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 599}
+{"id": "u033", "condition": "cut_off", "heard": "que va a sendar un tequico pa'", "confidence": 0.486, "speech": true, "lang": "es", "seconds": 1.49, "stt_ms": 682}
+{"id": "u034", "condition": "cut_off", "heard": "Necesito una cita", "confidence": 0.5182, "speech": true, "lang": "es", "seconds": 1.7, "stt_ms": 585}
+{"id": "u035", "condition": "cut_off", "heard": "pueden mandar al lleno", "confidence": 0.4259, "speech": true, "lang": "es", "seconds": 1.22, "stt_ms": 546}
+{"id": "u036", "condition": "cut_off", "heard": "यह आदलर को नुच्छा", "confidence": 0.3819, "speech": true, "lang": "hi", "seconds": 0.81, "stt_ms": 825}
+{"id": "u037", "condition": "cut_off", "heard": "pasé me con un super", "confidence": 0.3451, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 557}
+{"id": "u038", "condition": "cut_off", "heard": "estoy harto esto", "confidence": 0.4068, "speech": true, "lang": "es", "seconds": 1.31, "stt_ms": 471}
+{"id": "u039", "condition": "cut_off", "heard": "quiero dar de baja", "confidence": 0.5942, "speech": true, "lang": "es", "seconds": 0.86, "stt_ms": 549}
+{"id": "u040", "condition": "cut_off", "heard": "¿Cuál es la contrastación?", "confidence": 0.5284, "speech": true, "lang": "es", "seconds": 1.14, "stt_ms": 652}
+{"id": "u041", "condition": "cut_off", "heard": "secret", "confidence": 0.051, "speech": true, "lang": "en", "seconds": 0.75, "stt_ms": 502}
+{"id": "u042", "condition": "cut_off", "heard": "No, we are", "confidence": 0.3716, "speech": true, "lang": "en", "seconds": 0.56, "stt_ms": 538}
+{"id": "u043", "condition": "cut_off", "heard": "Mi número de cuentas son", "confidence": 0.578, "speech": true, "lang": "es", "seconds": 1.4, "stt_ms": 602}
+{"id": "u044", "condition": "cut_off", "heard": "voy a buen", "confidence": 0.1241, "speech": true, "lang": "es", "seconds": 0.49, "stt_ms": 578}
+{"id": "u045", "condition": "cut_off", "heard": "gracias", "confidence": 0.3803, "speech": true, "lang": "es", "seconds": 0.74, "stt_ms": 582}
+{"id": "u046", "condition": "cut_off", "heard": "el internet no funcione.", "confidence": 0.6402, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 730}
+{"id": "u047", "condition": "cut_off", "heard": "necesito un", "confidence": 0.389, "speech": true, "lang": "es", "seconds": 1.04, "stt_ms": 684}
+{"id": "u048", "condition": "cut_off", "heard": "y reciba mucho.", "confidence": 0.2991, "speech": true, "lang": "es", "seconds": 0.8, "stt_ms": 739}
+{"id": "u049", "condition": "cut_off", "heard": "cuánto tengo que", "confidence": 0.5805, "speech": true, "lang": "es", "seconds": 0.86, "stt_ms": 662}
+{"id": "u050", "condition": "cut_off", "heard": "बन दें तलिएं", "confidence": 0.5384, "speech": true, "lang": "hi", "seconds": 0.68, "stt_ms": 755}
+{"id": "u051", "condition": "cut_off", "heard": "mi internet no funciona.", "confidence": 0.6329, "speech": true, "lang": "es", "seconds": 1.62, "stt_ms": 645}
+{"id": "u052", "condition": "cut_off", "heard": "que ronda chinicia.", "confidence": 0.2751, "speech": true, "lang": "es", "seconds": 1.19, "stt_ms": 690}
+{"id": "u053", "condition": "cut_off", "heard": "मेरा अंटिन्ट निट ने", "confidence": 0.42, "speech": true, "lang": "hi", "seconds": 1.0, "stt_ms": 876}
+{"id": "u054", "condition": "cut_off", "heard": "अद्रद बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ बाद़ �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.16, "stt_ms": 2037}
+{"id": "u055", "condition": "cut_off", "heard": "मीरा बेल इतनाज्या", "confidence": 0.5615, "speech": true, "lang": "hi", "seconds": 1.41, "stt_ms": 707}
+{"id": "u056", "condition": "cut_off", "heard": "मेरा खाता, धमवर एक सब वागा, अगर वागा वागा वागा वागा वागा वागा वागा वागा वागा वागा वागा", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 1911}
+{"id": "u057", "condition": "cut_off", "heard": "शुक्रवार सुबहा तेक्ने पाद्दागाँ पाद्दागाँ पाद्दागाँ पाद्दागाँ पाद्दागाँ पाद", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.51, "stt_ms": 2311}
+{"id": "u058", "condition": "cut_off", "heard": "वजी किसी अन्सान ज़ाएगा वगाईगा वगाईगा वगाईगा वगाईगा वगाईगा वगाईगा वगाईगा वग", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.38, "stt_ms": 2204}
+{"id": "u059", "condition": "cut_off", "heard": "यह है बक्वाश", "confidence": 0.5668, "speech": true, "lang": "hi", "seconds": 0.88, "stt_ms": 805}
+{"id": "u060", "condition": "cut_off", "heard": "ha t", "confidence": 0.0697, "speech": false, "lang": "en", "seconds": 0.59, "stt_ms": 616}
+{"id": "u061", "condition": "cut_off", "heard": "नहीं रहने", "confidence": 0.5914, "speech": true, "lang": "hi", "seconds": 0.78, "stt_ms": 1036}
+{"id": "u062", "condition": "cut_off", "heard": "बच्छाँवाँ बाँगाई बाँगाई बाँगाई बाँगाई बाँगाई बाँगाई बाँगाई बाँगाई बाँ", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 3518}
+{"id": "u063", "condition": "cut_off", "heard": "Thank you very much.", "confidence": 0.5518, "speech": true, "lang": "en", "seconds": 0.88, "stt_ms": 1007}
+{"id": "u064", "condition": "cut_off", "heard": "मेरा Wifi का", "confidence": 0.5248, "speech": true, "lang": "hi", "seconds": 1.23, "stt_ms": 1232}
+{"id": "u065", "condition": "cut_off", "heard": "अप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 4099}
+{"id": "u066", "condition": "cut_off", "heard": "नेट बहाद दीः प्रद लगाँगगगगगगगगगगगगगगगगगगगगगगगगगगगगगगगगगगग�", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.03, "stt_ms": 4441}
+{"id": "u067", "condition": "cut_off", "heard": "Namaste.", "confidence": 0.4932, "speech": true, "lang": "en", "seconds": 0.39, "stt_ms": 910}
+{"id": "u068", "condition": "cut_off", "heard": "मेरा नेट नहीं", "confidence": 0.7665, "speech": true, "lang": "hi", "seconds": 0.96, "stt_ms": 1130}
+{"id": "u069", "condition": "cut_off", "heard": "इंटनेट बन्द हो गया है", "confidence": 0.6319, "speech": true, "lang": "hi", "seconds": 1.49, "stt_ms": 1090}
+{"id": "u070", "condition": "cut_off", "heard": "मेरा दिल इतना जाएद प्रादा", "confidence": 0.3776, "speech": true, "lang": "hi", "seconds": 1.34, "stt_ms": 1219}
+{"id": "u071", "condition": "cut_off", "heard": "बिल की बारे में जाना है.", "confidence": 0.7596, "speech": true, "lang": "hi", "seconds": 2.4, "stt_ms": 1039}
+{"id": "u072", "condition": "cut_off", "heard": "the", "confidence": 0.0102, "speech": false, "lang": "en", "seconds": 1.04, "stt_ms": 802}
+{"id": "u073", "condition": "cut_off", "heard": "शनीवार दोपह को अदिए", "confidence": 0.4655, "speech": true, "lang": "hi", "seconds": 1.42, "stt_ms": 1752}
+{"id": "u074", "condition": "cut_off", "heard": "मुझी किसी अन्सान", "confidence": 0.5743, "speech": true, "lang": "hi", "seconds": 1.31, "stt_ms": 1294}
+{"id": "u075", "condition": "cut_off", "heard": "Customer Care", "confidence": 0.2306, "speech": true, "lang": "en", "seconds": 0.99, "stt_ms": 964}
+{"id": "u076", "condition": "cut_off", "heard": "बक्वास सर्विस", "confidence": 0.6852, "speech": true, "lang": "hi", "seconds": 1.0, "stt_ms": 922}
+{"id": "u077", "condition": "cut_off", "heard": "अनजी", "confidence": 0.4251, "speech": true, "lang": "hi", "seconds": 0.54, "stt_ms": 755}
+{"id": "u078", "condition": "cut_off", "heard": "Nahide.", "confidence": 0.5734, "speech": true, "lang": "en", "seconds": 0.55, "stt_ms": 708}
+{"id": "u079", "condition": "cut_off", "heard": "वूजी प्लान जेएँ", "confidence": 0.444, "speech": true, "lang": "hi", "seconds": 0.95, "stt_ms": 957}
+{"id": "u080", "condition": "cut_off", "heard": "Thank you.", "confidence": 0.3164, "speech": true, "lang": "en", "seconds": 0.93, "stt_ms": 689}
+{"id": "u081", "condition": "cut_off", "heard": "मेरा हैंटनेट डान्ची", "confidence": 0.4793, "speech": true, "lang": "hi", "seconds": 1.24, "stt_ms": 1212}
+{"id": "u082", "condition": "cut_off", "heard": "Wi-Fi", "confidence": 0.2962, "speech": true, "lang": "en", "seconds": 0.87, "stt_ms": 788}
+{"id": "u083", "condition": "cut_off", "heard": "मेरा अकाँँज नमबर एक शूने-शूनेद.", "confidence": 0.5975, "speech": true, "lang": "hi", "seconds": 3.11, "stt_ms": 1546}
+{"id": "u084", "condition": "cut_off", "heard": "अप हिंदी में बद्वाँ प्रद्वाँ प्रद्वाँ प्रद्वाँ प्रद्वाँ प्रद्वाँ प्रद्वाँ प्र�", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.16, "stt_ms": 2323}
+{"id": "u085", "condition": "cut_off", "heard": "Never", "confidence": 0.0805, "speech": true, "lang": "en", "seconds": 0.41, "stt_ms": 651}
+{"id": "n00", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 662}
+{"id": "n00", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0553, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 661}
+{"id": "n00", "condition": "babble_only", "heard": "अगर बाज़ा जाएज़ा इस्टे नाएज़ा", "confidence": 0.3422, "speech": true, "lang": "hi", "seconds": 2.0, "stt_ms": 1467}
+{"id": "n01", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 732}
+{"id": "n01", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0667, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 763}
+{"id": "n01", "condition": "babble_only", "heard": "the", "confidence": 0.0042, "speech": true, "lang": "en", "seconds": 3.0, "stt_ms": 833}
+{"id": "n02", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 898}
+{"id": "n02", "condition": "pink_noise_only", "heard": "you", "confidence": 0.04, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 794}
+{"id": "n02", "condition": "babble_only", "heard": "y", "confidence": 0.0073, "speech": true, "lang": "es", "seconds": 4.0, "stt_ms": 743}
+{"id": "n03", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 678}
+{"id": "n03", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0696, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 720}
+{"id": "n03", "condition": "babble_only", "heard": "I wonder where", "confidence": 0.1358, "speech": true, "lang": "en", "seconds": 5.0, "stt_ms": 967}
+{"id": "n04", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 896}
+{"id": "n04", "condition": "pink_noise_only", "heard": "you", "confidence": 0.034, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1019}
+{"id": "n04", "condition": "babble_only", "heard": "to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine to the number nine", "confidence": 0.0, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 2927}
+{"id": "n05", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 740}
+{"id": "n05", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0583, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 814}
+{"id": "n05", "condition": "babble_only", "heard": "अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 3.0, "stt_ms": 2997}
+{"id": "n06", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 724}
+{"id": "n06", "condition": "pink_noise_only", "heard": "you", "confidence": 0.035, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 835}
+{"id": "n06", "condition": "babble_only", "heard": "I want to be a part of this.", "confidence": 0.2179, "speech": true, "lang": "en", "seconds": 4.0, "stt_ms": 1180}
+{"id": "n07", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1358}
+{"id": "n07", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0501, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 2065}
+{"id": "n07", "condition": "babble_only", "heard": "the", "confidence": 0.0067, "speech": true, "lang": "en", "seconds": 5.0, "stt_ms": 3214}
+{"id": "n08", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1130}
+{"id": "n08", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0462, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 970}
+{"id": "n08", "condition": "babble_only", "heard": "right-right-right,", "confidence": 0.1201, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1571}
+{"id": "n09", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 953}
+{"id": "n09", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0517, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 816}
+{"id": "n09", "condition": "babble_only", "heard": "I want one.", "confidence": 0.1537, "speech": true, "lang": "en", "seconds": 3.0, "stt_ms": 951}
+{"id": "n10", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 741}
+{"id": "n10", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0416, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 938}
+{"id": "n10", "condition": "babble_only", "heard": "अगर बाजे लेई जागे लेई वगा वो वगा वो वगा वो वगा वो वगा वो वगा वो वगा वो वगा वो वगा वो �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 4.0, "stt_ms": 2596}
+{"id": "n11", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 839}
+{"id": "n11", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0813, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 893}
+{"id": "n11", "condition": "babble_only", "heard": "अगर बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़ा बाद़", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 5.0, "stt_ms": 2707}
+{"id": "n12", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 731}
+{"id": "n12", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0449, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1006}
+{"id": "n12", "condition": "babble_only", "heard": "Thank you for joining us.", "confidence": 0.3302, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1005}
+{"id": "n13", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 989}
+{"id": "n13", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0556, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 741}
+{"id": "n13", "condition": "babble_only", "heard": "बदाशनोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नोग नो�", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 3.0, "stt_ms": 2326}
+{"id": "n14", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 672}
+{"id": "n14", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0473, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 797}
+{"id": "n14", "condition": "babble_only", "heard": "अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अप", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 4.0, "stt_ms": 4061}
+{"id": "n15", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1191}
+{"id": "n15", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0628, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1214}
+{"id": "n15", "condition": "babble_only", "heard": "We are the great Gisborne, we are the great Gisborne.", "confidence": 0.2178, "speech": true, "lang": "en", "seconds": 5.0, "stt_ms": 1809}
+{"id": "n16", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1023}
+{"id": "n16", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0432, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1241}
+{"id": "n16", "condition": "babble_only", "heard": "Bye bye.", "confidence": 0.1559, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1260}
+{"id": "n17", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 1006}
+{"id": "n17", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0459, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 1127}
+{"id": "n17", "condition": "babble_only", "heard": "अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 3.0, "stt_ms": 4566}
+{"id": "n18", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 1089}
+{"id": "n18", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0426, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 1097}
+{"id": "n18", "condition": "babble_only", "heard": "the", "confidence": 0.0028, "speech": true, "lang": "en", "seconds": 4.0, "stt_ms": 1124}
+{"id": "n19", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1032}
+{"id": "n19", "condition": "pink_noise_only", "heard": "you", "confidence": 0.055, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1067}
+{"id": "n19", "condition": "babble_only", "heard": "and", "confidence": 0.0053, "speech": true, "lang": "en", "seconds": 5.0, "stt_ms": 1190}
+{"id": "n20", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1122}
+{"id": "n20", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0582, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1120}
+{"id": "n20", "condition": "babble_only", "heard": "I'm sorry.", "confidence": 0.2273, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1261}
+{"id": "n21", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 951}
+{"id": "n21", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0611, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 1100}
+{"id": "n21", "condition": "babble_only", "heard": "I don't know why you might have to write in the", "confidence": 0.2117, "speech": true, "lang": "en", "seconds": 3.0, "stt_ms": 1486}
+{"id": "n22", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 993}
+{"id": "n22", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0449, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 1088}
+{"id": "n22", "condition": "babble_only", "heard": "I'm", "confidence": 0.0359, "speech": true, "lang": "en", "seconds": 4.0, "stt_ms": 1092}
+{"id": "n23", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1121}
+{"id": "n23", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0536, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 986}
+{"id": "n23", "condition": "babble_only", "heard": "अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अपना अप", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 5.0, "stt_ms": 4986}
+{"id": "n24", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1104}
+{"id": "n24", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0674, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1059}
+{"id": "n24", "condition": "babble_only", "heard": "Thank you.", "confidence": 0.3007, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1188}
+{"id": "n25", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 1212}
+{"id": "n25", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0447, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 1249}
+{"id": "n25", "condition": "babble_only", "heard": "अपना बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज़ा बाज�", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 3.0, "stt_ms": 3786}
+{"id": "n26", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 824}
+{"id": "n26", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0466, "speech": false, "lang": "en", "seconds": 4.0, "stt_ms": 994}
+{"id": "n26", "condition": "babble_only", "heard": "a la", "confidence": 0.0352, "speech": true, "lang": "es", "seconds": 4.0, "stt_ms": 1100}
+{"id": "n27", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1050}
+{"id": "n27", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0557, "speech": false, "lang": "en", "seconds": 5.0, "stt_ms": 1102}
+{"id": "n27", "condition": "babble_only", "heard": "बवणन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्हिडिन्ह", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 5.0, "stt_ms": 4305}
+{"id": "n28", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1130}
+{"id": "n28", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0539, "speech": false, "lang": "en", "seconds": 2.0, "stt_ms": 1218}
+{"id": "n28", "condition": "babble_only", "heard": "I've been told why is it", "confidence": 0.1677, "speech": true, "lang": "en", "seconds": 2.0, "stt_ms": 1168}
+{"id": "n29", "condition": "digital_silence", "heard": "you", "confidence": 0.4166, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 772}
+{"id": "n29", "condition": "pink_noise_only", "heard": "you", "confidence": 0.0691, "speech": false, "lang": "en", "seconds": 3.0, "stt_ms": 775}
+{"id": "n29", "condition": "babble_only", "heard": "you", "confidence": 0.0307, "speech": true, "lang": "en", "seconds": 3.0, "stt_ms": 956}
