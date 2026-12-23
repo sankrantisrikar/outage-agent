@@ -184,7 +184,7 @@
       [
        "added",
        null,
-       "how"
+       "How"
       ],
       [
        "added",
@@ -224,7 +224,7 @@
       [
        "changed",
        "riverside",
-       "science"
+       "science?"
       ]
      ],
      "meaning": null
@@ -389,7 +389,7 @@
       [
        "same",
        "is",
-       "is"
+       "Is"
       ],
       [
        "same",
@@ -414,7 +414,7 @@
       [
        "same",
        "riverside",
-       "riverside"
+       "Riverside?"
       ]
      ],
      "meaning": null
@@ -772,7 +772,7 @@
       [
        "same",
        "no",
-       "no"
+       "No"
       ],
       [
        "same",
@@ -782,7 +782,7 @@
       [
        "same",
        "internet",
-       "internet"
+       "internet."
       ]
      ],
      "meaning": "I have no internet"
@@ -1324,7 +1324,7 @@
       [
        "same",
        "the",
-       "the"
+       "The"
       ],
       [
        "added",
@@ -1334,7 +1334,7 @@
       [
        "changed",
        "wifi",
-       "i"
+       "I"
       ],
       [
        "same",
@@ -1369,7 +1369,7 @@
       [
        "same",
        "riverside",
-       "riverside"
+       "Riverside."
       ]
      ],
      "meaning": null
@@ -1747,7 +1747,7 @@
       [
        "same",
        "no",
-       "no"
+       "No,"
       ],
       [
        "same",
@@ -1757,7 +1757,7 @@
       [
        "same",
        "now",
-       "now"
+       "now."
       ]
      ],
      "meaning": null
@@ -1932,7 +1932,7 @@
       [
        "same",
        "quiero",
-       "quiero"
+       "Quiero"
       ],
       [
        "same",
@@ -1947,7 +1947,7 @@
       [
        "same",
        "tecnico",
-       "tecnico"
+       "técnico."
       ]
      ],
      "meaning": "I want to book a technician"
@@ -2490,7 +2490,7 @@
       [
        "same",
        "si",
-       "si"
+       "¡Sí!"
       ]
      ],
      "meaning": "yes"
@@ -2655,12 +2655,12 @@
       [
        "same",
        "si",
-       "si"
+       "Sí,"
       ],
       [
        "same",
        "confirmo",
-       "confirmo"
+       "confirmo."
       ]
      ],
      "meaning": "yes, I confirm"
@@ -2845,7 +2845,7 @@
       [
        "same",
        "नहिं",
-       "नहिं"
+       "नहीं"
       ],
       [
        "same",

@@ -109,6 +109,7 @@ thead th { color: var(--soft); font-weight: 600; }
   .handoff dd { margin-bottom: var(--s2); }
   table { font-size: .8125rem; }
   th, td { padding: .5rem .25rem; }
+  td { white-space: nowrap; }
   .guide { bottom: var(--s2); width: calc(100vw - 1rem); }
   .guide button { padding-inline: .625rem; }
   .guided main { padding-bottom: 20rem; }
