@@ -58,10 +58,28 @@ _PERIODS = {k: _prep(v) for k, v in LEXICON["periods"].items()}
 _AREAS = {k: _prep(v) for k, v in LEXICON["areas"].items()}
 
 
+_DIGITS = {normalize(word): digit for digit, words in LEXICON["digits"].items() for word in words}
+
+
+def spoken_numbers(toks: list[str]) -> list[str]:
+    """Numbers as callers read them out: "one zero zero zero two", "1 0002" and "10002" are the same.
+
+    A run of digits and digit words is joined. Nine in a row is an account number and then a PIN.
+    Anything that is not four or five digits long is returned as heard, and no rule accepts it."""
+    runs, run = [], ""
+    for tok in [*toks, ""]:
+        digit = tok if tok.isdecimal() else _DIGITS.get(tok)
+        if digit:
+            run += digit
+        elif run:
+            runs += [run[:5], run[5:]] if len(run) == 9 else [run]
+            run = ""
+    return runs
+
+
 def _slots(norm: str, toks: list[str]) -> dict:
     slots = {}
-    digits = re.sub(r"\b(\d)\s+(?=\d\b)", r"\1", norm)  # "1 0 0 4 2" -> "10042"
-    for num in re.findall(r"\b\d+\b", digits):
+    for num in spoken_numbers(toks):
         if len(num) == 5:
             slots.setdefault("account_id", num)
         elif len(num) == 4:
@@ -84,7 +102,9 @@ def _slots(norm: str, toks: list[str]) -> dict:
 
 def mask_pin(text: str) -> str:
     """Hide every digit when a line contains a PIN, for anything that is stored or shown."""
-    return re.sub(r"\d", "*", text) if "pin" in parse(text).slots else text
+    if "pin" not in parse(text).slots:
+        return text
+    return " ".join("*" if normalize(w) in _DIGITS else re.sub(r"\d", "*", w) for w in text.split())
 
 
 def parse(text: str) -> NLU:

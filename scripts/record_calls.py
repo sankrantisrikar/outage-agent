@@ -1,0 +1,98 @@
+"""Record the example calls shown in the console, from the real models.
+
+  python -m scripts.record_calls
+
+Writes console/calls.json and short WAV clips in console/clips/. The calls were picked to show different
+endings, including a mistake. They illustrate; the measured rates are in results/audio/.
+"""
+import asyncio
+import json
+import shutil
+import subprocess
+from dataclasses import asdict
+from datetime import datetime
+
+import numpy as np
+
+from app.audio import read_wav, resample, write_wav
+from app.brain import OfflineBrain
+from app.cli import fresh_db
+from app.config import ROOT
+from app.gate import MIN_CONFIDENCE
+from app.pipeline import CallSession
+from app.speech import VOICES, PiperTTS, WhisperSTT
+from evals.spoken import spoken
+from evals.transcribe import damage
+from evals.wer import align, words
+
+CONSOLE = ROOT / "console"
+LINES = {"phone": "Clear phone line", "babble_10db": "People talking nearby (10 dB)", "babble_5db": "Busy room (5 dB)",
+         "babble_0db": "Crowd as loud as the caller (0 dB)", "pink_0db": "Wind as loud as the caller (0 dB)",
+         "silence": "Open line, nobody speaks"}
+
+
+def peaks(samples: np.ndarray, bars: int = 56) -> list[float]:
+    tallest = max(float(np.abs(samples).max()), 0.05)
+    return [round(float(np.abs(part).max()) / tallest, 2) for part in np.array_split(samples, bars)]
+
+
+def save(name: str, samples: np.ndarray) -> tuple[str, bytes]:
+    """Phone-rate WAV: small, plays everywhere, and is the exact file Whisper hears."""
+    data = write_wav(resample(samples, 16_000, 8_000), 8_000)
+    (CONSOLE / "clips" / name).write_bytes(data)
+    return f"clips/{name}", data
+
+
+class Listener:
+    """Keeps the recognizer's raw answer next to the call, so transcript mode can use it later."""
+
+    def __init__(self, stt):
+        self.stt, self.last = stt, None
+
+    async def transcribe(self, audio, call_lang=None):
+        self.last = await self.stt.transcribe(audio, call_lang)
+        return self.last
+
+
+def record(script: dict, stt: Listener, caller: PiperTTS, agent: PiperTTS, others: list, seed: int) -> dict:
+    call, turns = CallSession(script["id"], stt, agent, OfflineBrain(), fresh_db()), []
+    for n, (say, line) in enumerate(script["turns"], start=1):
+        if call.state.ended:
+            break
+        if line == "silence":
+            sound = np.random.default_rng(seed + n).normal(0, 0.0005, 32_000).astype(np.float32)
+        else:
+            sound = damage(caller.speak(spoken(say, script["lang"]), script["lang"]), line, seed + n, others)
+        clip, wav = save(f"{script['id']}-{n}-caller.wav", sound)
+        turn = asyncio.run(call.turn(wav))
+        reply = read_wav(call.last_audio)
+        reply_clip, _ = save(f"{script['id']}-{n}-agent.wav", reply)
+        turns.append(turn | {"said": spoken(say, script["lang"]) if say else "", "line": LINES[line], "clip": clip,
+                             "peaks": peaks(sound), "reply_clip": reply_clip, "reply_peaks": peaks(reply),
+                             "heard_raw": asdict(stt.last),
+                             "words": align(words(spoken(say, script["lang"])), words(turn["user_text"]))})
+    return {k: script[k] for k in ("id", "tab", "title", "about", "ending", "lang")} | {"outcome": call.outcome(), "turns": turns}
+
+
+def main() -> None:
+    plan = json.loads((ROOT / "scripts" / "example_calls.json").read_text(encoding="utf-8"))
+    shutil.rmtree(CONSOLE / "clips", ignore_errors=True)
+    (CONSOLE / "clips").mkdir(parents=True)
+    stt, caller, agent = Listener(WhisperSTT()), PiperTTS("b"), PiperTTS("a")
+    crowd = [("en", "I told them the parcel would arrive before the weekend"), ("es", "Mañana vamos al mercado con mis primos"),
+             ("en", "The bus was late again so we walked to the station"), ("hi", "आज मौसम बहुत अच्छा है और हम बाहर जा रहे हैं"),
+             ("es", "No sé dónde dejé las llaves del coche"), ("en", "She said the meeting moved to the second floor")]
+    others = [caller.speak(text, lang) for lang, text in crowd]
+    calls = [record(s, stt, caller, agent, others, 900 + 50 * i) for i, s in enumerate(plan["calls"])]
+    for call in calls:
+        print(f"\n{call['id']} -> {call['outcome']}")
+        for t in call["turns"]:
+            print(f"  {t['heard']['confidence']:.2f} {t['said']!r} -> {t['user_text']!r} | {t['heard']['problem']} {t['tools']} | {t['reply_text']}")
+    commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    data = {"recorded_at": datetime.now().astimezone().isoformat(timespec="seconds"), "commit": commit, "threshold": MIN_CONFIDENCE,
+            "voices": VOICES, "calls": calls, "guide": plan["guide"]}
+    (CONSOLE / "calls.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

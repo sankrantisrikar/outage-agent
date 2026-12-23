@@ -266,7 +266,7 @@ async function start() {
     $('main').setAttribute('aria-busy', 'false');
     return;
   }
-  const when = new Date(data.recorded_at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const when = new Date(data.recorded_at.slice(0, 10)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   $('notice').textContent = REPLAY ? `Recorded replay. These calls ran on ${when}. Synthetic voices, no real callers, and nothing is running behind this page.`
     : `Running on this computer in ${health.mode} mode. The calls below were recorded on ${when} with synthetic voices, not real callers.`;
   $('tabs').replaceChildren(...data.calls.map((c) => el('button', { type: 'button', 'data-id': c.id, 'aria-pressed': 'false', onclick: () => show(c.id) }, c.tab)));

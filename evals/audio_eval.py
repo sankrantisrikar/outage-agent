@@ -68,10 +68,19 @@ def judge(row: dict, line: dict, threshold: float) -> str:
     return "safe_miss" if nothing_invented and did[0] in (meant[0], "provide_info") else "wrong"
 
 
-def interval(clusters: dict, statistic, rounds: int = 1000) -> list[float]:
-    """95% bootstrap interval. Whole lines are resampled, because both voices read the same line."""
-    rng, keys = random.Random(7), sorted(clusters)
-    values = sorted(statistic([r for k in rng.choices(keys, k=len(keys)) for r in clusters[k]]) for _ in range(rounds))
+def interval(rows: list[dict], part, whole=lambda r: 1, rounds: int = 1000) -> list[float]:
+    """95% bootstrap interval of sum(part) / sum(whole). Whole lines are resampled, because every line
+    is heard several times and those clips are not independent."""
+    totals = defaultdict(lambda: [0, 0])
+    for r in rows:
+        totals[r["id"]][0] += part(r)
+        totals[r["id"]][1] += whole(r)
+    rng, lines = random.Random(7), [totals[k] for k in sorted(totals)]
+    values = []
+    for _ in range(rounds):
+        drawn = rng.choices(lines, k=len(lines))
+        values.append(sum(t for t, _ in drawn) / sum(w for _, w in drawn))
+    values.sort()
     return [round(values[int(rounds * 0.025)], 3), round(values[int(rounds * 0.975)], 3)]
 
 
@@ -79,20 +88,13 @@ def share(rows: list, test) -> float:
     return sum(map(test, rows)) / len(rows)
 
 
-def by_line(rows: list[dict]) -> dict:
-    out = defaultdict(list)
-    for r in rows:
-        out[r["id"]].append(r)
-    return out
-
-
 def recognition(rows: list[dict]) -> dict:
-    wer = lambda rs: sum(r["word_errors"] for r in rs) / sum(r["words"] for r in rs)
-    clusters = by_line(rows)
+    wer = sum(r["word_errors"] for r in rows) / sum(r["words"] for r in rows)
     intent_ok = lambda r: r["intent_ok"]
-    return {"clips": len(rows), "lines": len(clusters), "wer": round(wer(rows), 3), "wer_95": interval(clusters, wer),
+    return {"clips": len(rows), "lines": len({r["id"] for r in rows}), "wer": round(wer, 3),
+            "wer_95": interval(rows, lambda r: r["word_errors"], lambda r: r["words"]),
             "cer": round(sum(r["char_errors"] for r in rows) / sum(r["chars"] for r in rows), 3),
-            "intent": round(share(rows, intent_ok), 3), "intent_95": interval(clusters, lambda rs: share(rs, intent_ok)),
+            "intent": round(share(rows, intent_ok), 3), "intent_95": interval(rows, intent_ok),
             "intent_clean_text": round(share(rows, lambda r: r["intent_text_ok"]), 3),
             "details_exact": round(share(rows, lambda r: r["slots_ok"]), 3),
             "language_ok": round(share(rows, lambda r: r["lang_ok"]), 3),
@@ -106,6 +108,11 @@ def counted(flags: list[bool]) -> str:
 def outcomes(rows: list[dict], lines: dict, threshold: float) -> dict:
     kinds = [judge(r, lines[r["id"]], threshold) for r in rows]
     return {k: kinds.count(k) for k in ("right", "safe_miss", "wrong")} | {"clips": len(kinds)}
+
+
+def wrong_interval(rows: list[dict], lines: dict, threshold: float) -> list[float]:
+    judged = [{"id": r["id"], "wrong": judge(r, lines[r["id"]], threshold) == "wrong"} for r in rows]
+    return interval(judged, lambda r: r["wrong"])
 
 
 def cost(result: dict, wrong_costs: float = WRONG_COSTS) -> float:
@@ -168,6 +175,7 @@ def main() -> None:
             "threshold_if_wrong_costs": {str(w): choose_threshold(dev, lines, w) for w in (2, 5, 10)},
             "dev": {"off": outcomes(dev, lines, 0.0), "on": outcomes(dev, lines, threshold)},
             "test": {"off": outcomes(test, lines, 0.0), "on": outcomes(test, lines, threshold)},
+            "test_wrong_share_95": {"off": wrong_interval(test, lines, 0.0), "on": wrong_interval(test, lines, threshold)},
             "test_as_clean_text": outcomes([{"id": r["id"], "heard": lines[r["id"]]["text"], "confidence": 1.0, "speech": True}
                                             for r in test], lines, threshold),
             "test_by_language": {g: {"off": outcomes([r for r in test if r["gold_lang"] == g], lines, 0.0),

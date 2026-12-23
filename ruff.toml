@@ -1,4 +1,4 @@
-line-length = 130
+line-length = 155
 target-version = "py313"
 [lint]
 select = ["E", "F", "I", "B", "UP"]

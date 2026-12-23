@@ -20,17 +20,18 @@ def words(text: str) -> list[str]:
 def align(said: list[str], heard: list[str]) -> list[tuple]:
     """Cheapest edit path as (operation, said word, heard word). Operations: same, changed, missed, added."""
     rows, cols = len(said) + 1, len(heard) + 1
-    cost = [[i + j if i * j == 0 else 0 for j in range(cols)] for i in range(rows)]
+    gap, change = 1000, 1001  # nearly equal, so the count is the usual one but ties keep more words matched
+    step = lambda i, j: 0 if said[i - 1] == heard[j - 1] else change
+    cost = [[(i + j) * gap if i * j == 0 else 0 for j in range(cols)] for i in range(rows)]
     for i in range(1, rows):
         for j in range(1, cols):
-            change = cost[i - 1][j - 1] + (said[i - 1] != heard[j - 1])
-            cost[i][j] = min(change, cost[i - 1][j] + 1, cost[i][j - 1] + 1)
+            cost[i][j] = min(cost[i - 1][j - 1] + step(i, j), cost[i - 1][j] + gap, cost[i][j - 1] + gap)
     path, i, j = [], rows - 1, cols - 1
     while i or j:
-        if i and j and cost[i][j] == cost[i - 1][j - 1] + (said[i - 1] != heard[j - 1]):
+        if i and j and cost[i][j] == cost[i - 1][j - 1] + step(i, j):
             i, j = i - 1, j - 1
             path.append(("same" if said[i] == heard[j] else "changed", said[i], heard[j]))
-        elif i and cost[i][j] == cost[i - 1][j] + 1:
+        elif i and cost[i][j] == cost[i - 1][j] + gap:
             i -= 1
             path.append(("missed", said[i], None))
         else:

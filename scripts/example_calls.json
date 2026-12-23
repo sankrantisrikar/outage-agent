@@ -1,0 +1,13 @@
+{"calls": [
+ {"id": "second-try", "tab": "Unclear, then clear", "lang": "en", "title": "x", "about": "x", "ending": "x",
+  "turns": [["My internet is down in Northgate", "babble_0db"], ["My internet is down in Northgate", "babble_10db"], ["no thanks, that's all", "phone"]]},
+ {"id": "never-clear", "tab": "Never clear", "lang": "es", "title": "x", "about": "x", "ending": "x",
+  "turns": [["No tengo internet en Riverside", "babble_0db"], ["No tengo internet en Riverside", "babble_0db"]]},
+ {"id": "booking", "tab": "Booking", "lang": "es", "title": "x", "about": "x", "ending": "x",
+  "turns": [["Quiero agendar un técnico", "phone"], ["mi cuenta es 10008", "phone"], ["mañana por la tarde", "phone"], ["sí", "phone"], ["no, gracias", "phone"]]},
+ {"id": "hindi", "tab": "Hindi", "lang": "hi", "title": "x", "about": "x", "ending": "x",
+  "turns": [["मेरा इंटरनेट नहीं चल रहा है", "phone"], ["मैं रिवरसाइड में हूँ", "phone"], ["रिवरसाइड", "phone"], ["नहीं, धन्यवाद", "phone"]]},
+ {"id": "silent", "tab": "Silent line", "lang": "en", "title": "x", "about": "x", "ending": "x", "turns": [["", "silence"], ["", "silence"]]},
+ {"id": "wrong", "tab": "Mistake", "lang": "en", "title": "x", "about": "x", "ending": "x",
+  "turns": [["Is there an outage in Hillcrest?", "babble_0db"], ["Is there an outage in Hillcrest?", "babble_5db"], ["yes please", "babble_5db"], ["10003", "babble_5db"], ["wednesday morning", "babble_5db"], ["yes", "babble_5db"]]}
+], "guide": []}

@@ -3,7 +3,7 @@ person. It may never lead to an action."""
 from .nlu import parse
 from .speech import Heard
 
-MIN_CONFIDENCE = 0.5  # chosen on the dev lines by evals/audio_eval.py, never on the test lines
+MIN_CONFIDENCE = 0.65  # chosen on the dev lines by evals/audio_eval.py, never on the test lines
 
 
 def problem_with(heard: Heard) -> str | None:

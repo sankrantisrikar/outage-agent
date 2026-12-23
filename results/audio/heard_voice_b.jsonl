@@ -1,0 +1,596 @@
+{"setup": {"date": "2026-12-23T21:14:53+00:00", "commit": "8eac911", "machine": "macOS-27.0.1-arm64-arm-64bit-Mach-O", "cpu": "Apple M4", "python": "3.13.5", "load_average_start": [7.5, 8.3, 7.3], "packages": {"faster-whisper": "1.2.1", "ctranslate2": "4.9.4", "piper-tts": "1.9.2", "onnxruntime": "1.32.0", "numpy": "2.5.5"}, "voices": {"en": "en/en_US/norman/medium", "es": "es/es_ES/davefx/medium", "hi": "hi/hi_IN/pratham/medium"}, "load_average_end": [5.7, 6.8, 7.0]}}
+{"id": "u001", "voice": "b", "condition": "studio", "heard": "My internet is down.", "confidence": 0.826, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 1701}
+{"id": "u002", "voice": "b", "condition": "studio", "heard": "Is there an outage in Northgate?", "confidence": 0.8576, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 1414}
+{"id": "u003", "voice": "b", "condition": "studio", "heard": "The Wi-Fi stopped working since this morning in Riverside.", "confidence": 0.817, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 824}
+{"id": "u004", "voice": "b", "condition": "studio", "heard": "Why is mine bill so high this month?", "confidence": 0.9235, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 807}
+{"id": "u005", "voice": "b", "condition": "studio", "heard": "I was charged twice.", "confidence": 0.6241, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 694}
+{"id": "u006", "voice": "b", "condition": "studio", "heard": "Continue send a technician on Tuesday afternoon.", "confidence": 0.751, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 821}
+{"id": "u007", "voice": "b", "condition": "studio", "heard": "I need an engineer to come out. My count number is 10004.", "confidence": 0.8537, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 1055}
+{"id": "u008", "voice": "b", "condition": "studio", "heard": "Book a visit for Friday evening please.", "confidence": 0.7441, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 1175}
+{"id": "u009", "voice": "b", "condition": "studio", "heard": "I want to talk to a real person.", "confidence": 0.9535, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 1282}
+{"id": "u010", "voice": "b", "condition": "studio", "heard": "Get meet your supervisor.", "confidence": 0.7654, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 776}
+{"id": "u011", "voice": "b", "condition": "studio", "heard": "This is ridiculous, three days with no internet.", "confidence": 0.8194, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 1012}
+{"id": "u012", "voice": "b", "condition": "studio", "heard": "I want to cancel my subscription.", "confidence": 0.9433, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 999}
+{"id": "u013", "voice": "b", "condition": "studio", "heard": "Let's the weather like tomorrow.", "confidence": 0.6581, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 1060}
+{"id": "u014", "voice": "b", "condition": "studio", "heard": "Can I upgrade to a faster plan?", "confidence": 0.9577, "speech": true, "lang": "en", "seconds": 2.05, "stt_ms": 1058}
+{"id": "u015", "voice": "b", "condition": "studio", "heard": "Yes please go ahead.", "confidence": 0.7933, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 1313}
+{"id": "u016", "voice": "b", "condition": "studio", "heard": "No, that's wrong.", "confidence": 0.8889, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 1268}
+{"id": "u017", "voice": "b", "condition": "studio", "heard": "By Pennis4321", "confidence": 0.4959, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 996}
+{"id": "u018", "voice": "b", "condition": "studio", "heard": "Hello.", "confidence": 0.2928, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 781}
+{"id": "u019", "voice": "b", "condition": "studio", "heard": "Thanks. That's all.", "confidence": 0.8477, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 1154}
+{"id": "u020", "voice": "b", "condition": "studio", "heard": "Internet not working in Hillcrest.", "confidence": 0.8299, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 1159}
+{"id": "u021", "voice": "b", "condition": "studio", "heard": "Technician needed Wednesday morning.", "confidence": 0.8647, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 991}
+{"id": "u022", "voice": "b", "condition": "studio", "heard": "My connection keeps dropping every few minutes.", "confidence": 0.937, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 940}
+{"id": "u023", "voice": "b", "condition": "studio", "heard": "How much do I owe you guys?", "confidence": 0.9539, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 862}
+{"id": "u024", "voice": "b", "condition": "studio", "heard": "to use cell mobile phones.", "confidence": 0.6592, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 1055}
+{"id": "u025", "voice": "b", "condition": "studio", "heard": "It's 1-0-0-0-7 and the pin is 1-7-2-5.", "confidence": 0.8385, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 1393}
+{"id": "u026", "voice": "b", "condition": "studio", "heard": "Nobody is helping me. You people were useless.", "confidence": 0.8672, "speech": true, "lang": "en", "seconds": 3.07, "stt_ms": 1060}
+{"id": "u027", "voice": "b", "condition": "studio", "heard": "is the network down in Lakeview.", "confidence": 0.7475, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 1950}
+{"id": "u028", "voice": "b", "condition": "studio", "heard": "No tengo internet desde allá.", "confidence": 0.8938, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 942}
+{"id": "u029", "voice": "b", "condition": "studio", "heard": "Hay una vería en Riverside", "confidence": 0.5584, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 1592}
+{"id": "u030", "voice": "b", "condition": "studio", "heard": "se cayó el internet en mi casa.", "confidence": 0.8475, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 1182}
+{"id": "u031", "voice": "b", "condition": "studio", "heard": "¿Por qué mi factura vino tan alta?", "confidence": 0.9309, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 1130}
+{"id": "u032", "voice": "b", "condition": "studio", "heard": "Me cobraron de más este mes, mi cuenta es 1.0003.", "confidence": 0.8334, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 888}
+{"id": "u033", "voice": "b", "condition": "studio", "heard": "Quiero agendar un técnico para el jueves por la tarde.", "confidence": 0.9296, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 813}
+{"id": "u034", "voice": "b", "condition": "studio", "heard": "Necesito una cita mañana por la mañana.", "confidence": 0.9626, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 802}
+{"id": "u035", "voice": "b", "condition": "studio", "heard": "puede mandar a alguien el sábado por la noche.", "confidence": 0.8448, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 938}
+{"id": "u036", "voice": "b", "condition": "studio", "heard": "Quiero hablar con una persona.", "confidence": 0.9313, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 976}
+{"id": "u037", "voice": "b", "condition": "studio", "heard": "Pásenme con un supervisor, por favor.", "confidence": 0.8246, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 1107}
+{"id": "u038", "voice": "b", "condition": "studio", "heard": "Estoy harto, esto es inaceptable.", "confidence": 0.8996, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 972}
+{"id": "u039", "voice": "b", "condition": "studio", "heard": "Quiero dar de baja al servicio.", "confidence": 0.8661, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 897}
+{"id": "u040", "voice": "b", "condition": "studio", "heard": "¿Cuál es la contraseña de mi wifi?", "confidence": 0.8778, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 1094}
+{"id": "u041", "voice": "b", "condition": "studio", "heard": "Sí, correcto.", "confidence": 0.8595, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 1575}
+{"id": "u042", "voice": "b", "condition": "studio", "heard": "¡No, gracias!", "confidence": 0.8168, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 984}
+{"id": "u043", "voice": "b", "condition": "studio", "heard": "Mi número de cuenta es 1.0008.", "confidence": 0.7628, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 1104}
+{"id": "u044", "voice": "b", "condition": "studio", "heard": "Hola, buenas tardes.", "confidence": 0.8159, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 910}
+{"id": "u045", "voice": "b", "condition": "studio", "heard": "Gracias, eso es todo.", "confidence": 0.8435, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 752}
+{"id": "u046", "voice": "b", "condition": "studio", "heard": "El internet no funciona en astfiel.", "confidence": 0.5572, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 1274}
+{"id": "u047", "voice": "b", "condition": "studio", "heard": "Necesito un técnico el lunes.", "confidence": 0.9082, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 1121}
+{"id": "u048", "voice": "b", "condition": "studio", "heard": "El vicio iba muy lento hoy.", "confidence": 0.5747, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 929}
+{"id": "u049", "voice": "b", "condition": "studio", "heard": "¿Cuánto tengo que pagar este mes?", "confidence": 0.9445, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 1252}
+{"id": "u050", "voice": "b", "condition": "studio", "heard": "Vende en televisores.", "confidence": 0.672, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 967}
+{"id": "u051", "voice": "b", "condition": "studio", "heard": "Mi internet no funciona, estoy en el Tone.", "confidence": 0.6259, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 887}
+{"id": "u052", "voice": "b", "condition": "studio", "heard": "Quiero un Texnician para el viernes.", "confidence": 0.7523, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 860}
+{"id": "u053", "voice": "b", "condition": "studio", "heard": "मेरा इंटरनेत नहीं चल रहा है", "confidence": 0.751, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1195}
+{"id": "u054", "voice": "b", "condition": "studio", "heard": "क्या नोर्द़गित में आउतेच है?", "confidence": 0.6255, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 1382}
+{"id": "u055", "voice": "b", "condition": "studio", "heard": "मेरा बिल इतना जीआदा क्यों माया है", "confidence": 0.6597, "speech": true, "lang": "hi", "seconds": 2.09, "stt_ms": 1314}
+{"id": "u056", "voice": "b", "condition": "studio", "heard": "मेरा खाता नमबर एक शुने शुने शुने पाच है", "confidence": 0.7255, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1725}
+{"id": "u057", "voice": "b", "condition": "studio", "heard": "शुक्रवार सुबहा टेकनिष्यां भेज दीजीए.", "confidence": 0.6731, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1608}
+{"id": "u058", "voice": "b", "condition": "studio", "heard": "मुझे किसी इंसान से बात करनी है", "confidence": 0.7185, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1385}
+{"id": "u059", "voice": "b", "condition": "studio", "heard": "यह बक्वास सर्विस है", "confidence": 0.7536, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1126}
+{"id": "u060", "voice": "b", "condition": "studio", "heard": "hot tk", "confidence": 0.4271, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 737}
+{"id": "u061", "voice": "b", "condition": "studio", "heard": "नहीं रहने दीजी ए", "confidence": 0.6452, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 1226}
+{"id": "u062", "voice": "b", "condition": "studio", "heard": "मुछ ही नया कनेक्षन चाहीए", "confidence": 0.6254, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 1793}
+{"id": "u063", "voice": "b", "condition": "studio", "heard": "द्हानेवाद बसित नहीं", "confidence": 0.5962, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 1105}
+{"id": "u064", "voice": "b", "condition": "studio", "heard": "मेरा Wifi काम नहीं करहा है", "confidence": 0.7439, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 1054}
+{"id": "u065", "voice": "b", "condition": "studio", "heard": "कल शाम को इंजीनेर आसता है क्या?", "confidence": 0.6792, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 1231}
+{"id": "u066", "voice": "b", "condition": "studio", "heard": "नेट बहुत दीमा चल रहा है", "confidence": 0.7438, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 1117}
+{"id": "u067", "voice": "b", "condition": "studio", "heard": "नमस्ते", "confidence": 0.6359, "speech": true, "lang": "hi", "seconds": 0.77, "stt_ms": 956}
+{"id": "u068", "voice": "b", "condition": "studio", "heard": "मेरा निएट नहीं चव रहा है", "confidence": 0.7127, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 1279}
+{"id": "u069", "voice": "b", "condition": "studio", "heard": "इंटनेद बन्द होगया हे रिवर साइजने.", "confidence": 0.6522, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 1601}
+{"id": "u070", "voice": "b", "condition": "studio", "heard": "मेरा बिल यतना जीादा क्यु माया है", "confidence": 0.6374, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1384}
+{"id": "u071", "voice": "b", "condition": "studio", "heard": "बिल के बारे में जानना है, अकाँँड एक शुन्ने शुन्ने शुन्ने चा.", "confidence": 0.7313, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 2010}
+{"id": "u072", "voice": "b", "condition": "studio", "heard": "तेकनिशियन भीज दू कल सुभहा", "confidence": 0.6335, "speech": true, "lang": "hi", "seconds": 1.94, "stt_ms": 1071}
+{"id": "u073", "voice": "b", "condition": "studio", "heard": "शनिवार दोपहर को इंजीनिर भीजीए", "confidence": 0.686, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1207}
+{"id": "u074", "voice": "b", "condition": "studio", "heard": "मुझे किसी इनसान से बातकरनी है", "confidence": 0.7138, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1272}
+{"id": "u075", "voice": "b", "condition": "studio", "heard": "कस्ट्ट्मर केर से बात कराओ.", "confidence": 0.6153, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 1156}
+{"id": "u076", "voice": "b", "condition": "studio", "heard": "बक्वास सर्विस है तुम्हारी", "confidence": 0.7683, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1248}
+{"id": "u077", "voice": "b", "condition": "studio", "heard": "एक जी कर दो.", "confidence": 0.4211, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 904}
+{"id": "u078", "voice": "b", "condition": "studio", "heard": "No irás neto.", "confidence": 0.3491, "speech": true, "lang": "es", "seconds": 1.1, "stt_ms": 769}
+{"id": "u079", "voice": "b", "condition": "studio", "heard": "मुझे प्लान चेंज करना है", "confidence": 0.7206, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1114}
+{"id": "u080", "voice": "b", "condition": "studio", "heard": "दन्नेवाद बसितनाही", "confidence": 0.6286, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1431}
+{"id": "u081", "voice": "b", "condition": "studio", "heard": "मेरा अंटरनेच ताँन है सुबह से", "confidence": 0.656, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 2098}
+{"id": "u082", "voice": "b", "condition": "studio", "heard": "वाई पाई नहीं चलाः", "confidence": 0.6333, "speech": true, "lang": "hi", "seconds": 1.6, "stt_ms": 1018}
+{"id": "u083", "voice": "b", "condition": "studio", "heard": "मेरा काुच नमवर एक शुनी शुनी एक एक है और पिन चे चे चे एक.", "confidence": 0.647, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 1727}
+{"id": "u084", "voice": "b", "condition": "studio", "heard": "अप हिंदी में बात कर सकते हैं?", "confidence": 0.6895, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1014}
+{"id": "u085", "voice": "b", "condition": "studio", "heard": "नमस्ते", "confidence": 0.6002, "speech": true, "lang": "hi", "seconds": 0.8, "stt_ms": 656}
+{"id": "u001", "voice": "b", "condition": "phone", "heard": "My internet is down.", "confidence": 0.8044, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 661}
+{"id": "u002", "voice": "b", "condition": "phone", "heard": "Is there an outage in Northgate?", "confidence": 0.8625, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 662}
+{"id": "u003", "voice": "b", "condition": "phone", "heard": "The Wi-Fi stopped working since this morning in Riverside.", "confidence": 0.838, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 693}
+{"id": "u004", "voice": "b", "condition": "phone", "heard": "Why is mine bill so high this month?", "confidence": 0.8803, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 646}
+{"id": "u005", "voice": "b", "condition": "phone", "heard": "I was charged twice. But how 1002", "confidence": 0.6068, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 693}
+{"id": "u006", "voice": "b", "condition": "phone", "heard": "Continue Send a Technician on Tuesday Afternoon.", "confidence": 0.6433, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 754}
+{"id": "u007", "voice": "b", "condition": "phone", "heard": "I need an engineer to come out. My count number is 10004.", "confidence": 0.8592, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 761}
+{"id": "u008", "voice": "b", "condition": "phone", "heard": "Book a visit for Friday evening please.", "confidence": 0.7767, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 765}
+{"id": "u009", "voice": "b", "condition": "phone", "heard": "I want to talk to a real person.", "confidence": 0.9478, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 708}
+{"id": "u010", "voice": "b", "condition": "phone", "heard": "Get meet your supervisor.", "confidence": 0.7294, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 606}
+{"id": "u011", "voice": "b", "condition": "phone", "heard": "This is ridiculous, three days with no internet.", "confidence": 0.796, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 768}
+{"id": "u012", "voice": "b", "condition": "phone", "heard": "I want to cancel my subscription.", "confidence": 0.9503, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 629}
+{"id": "u013", "voice": "b", "condition": "phone", "heard": "Lex the weather like tomorrow.", "confidence": 0.7628, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 583}
+{"id": "u014", "voice": "b", "condition": "phone", "heard": "Can I upgrade to a faster plan?", "confidence": 0.959, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 646}
+{"id": "u015", "voice": "b", "condition": "phone", "heard": "Yes please go ahead.", "confidence": 0.7723, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 636}
+{"id": "u016", "voice": "b", "condition": "phone", "heard": "No, that's wrong.", "confidence": 0.8331, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 780}
+{"id": "u017", "voice": "b", "condition": "phone", "heard": "by PINNES 4321.", "confidence": 0.4402, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 876}
+{"id": "u018", "voice": "b", "condition": "phone", "heard": "Aloha.", "confidence": 0.3198, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 792}
+{"id": "u019", "voice": "b", "condition": "phone", "heard": "Thanks. That's all.", "confidence": 0.8424, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 662}
+{"id": "u020", "voice": "b", "condition": "phone", "heard": "Internet not working in Hillcrest.", "confidence": 0.8477, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 706}
+{"id": "u021", "voice": "b", "condition": "phone", "heard": "Technician needed Wednesday morning.", "confidence": 0.8839, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 686}
+{"id": "u022", "voice": "b", "condition": "phone", "heard": "My connection keeps dropping every few minutes.", "confidence": 0.8845, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 871}
+{"id": "u023", "voice": "b", "condition": "phone", "heard": "How much do I owe you guys?", "confidence": 0.9575, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 706}
+{"id": "u024", "voice": "b", "condition": "phone", "heard": "to use cell mobile phones.", "confidence": 0.7611, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 590}
+{"id": "u025", "voice": "b", "condition": "phone", "heard": "It's 1-0-0-0-7 and the pin is 1-7-2-5.", "confidence": 0.8459, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 910}
+{"id": "u026", "voice": "b", "condition": "phone", "heard": "Nobody is helping me. You people were useless.", "confidence": 0.8855, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 622}
+{"id": "u027", "voice": "b", "condition": "phone", "heard": "is the network down in Lakeview.", "confidence": 0.7466, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 618}
+{"id": "u028", "voice": "b", "condition": "phone", "heard": "No tengo internet desde allá.", "confidence": 0.648, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 569}
+{"id": "u029", "voice": "b", "condition": "phone", "heard": "Hay una vería en ruidos sides.", "confidence": 0.4841, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 640}
+{"id": "u030", "voice": "b", "condition": "phone", "heard": "se cayó el internet en mi casa.", "confidence": 0.8464, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 649}
+{"id": "u031", "voice": "b", "condition": "phone", "heard": "¿Por qué mi factura vino tan alta?", "confidence": 0.9408, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 778}
+{"id": "u032", "voice": "b", "condition": "phone", "heard": "Me cobraron de más este mes, mi cuenta es 1.0003.", "confidence": 0.8448, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 864}
+{"id": "u033", "voice": "b", "condition": "phone", "heard": "Quiero agendar un técnico para el jueves por la tarde.", "confidence": 0.9411, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 946}
+{"id": "u034", "voice": "b", "condition": "phone", "heard": "Necesito una cita mañana por la mañana.", "confidence": 0.9505, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 769}
+{"id": "u035", "voice": "b", "condition": "phone", "heard": "puede mandar a alguien ensarrodo por la noche.", "confidence": 0.7712, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 869}
+{"id": "u036", "voice": "b", "condition": "phone", "heard": "Quiero hablar con una persona.", "confidence": 0.9136, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 930}
+{"id": "u037", "voice": "b", "condition": "phone", "heard": "Pásenme con un supervisor por favor.", "confidence": 0.8118, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 775}
+{"id": "u038", "voice": "b", "condition": "phone", "heard": "Estoy harto, esto es inaceptable.", "confidence": 0.8515, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 900}
+{"id": "u039", "voice": "b", "condition": "phone", "heard": "Quiero dar de baja al servicio.", "confidence": 0.8379, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 1274}
+{"id": "u040", "voice": "b", "condition": "phone", "heard": "¿Cuál es la contraseña de mi wifi?", "confidence": 0.8936, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 954}
+{"id": "u041", "voice": "b", "condition": "phone", "heard": "Sí, correcto.", "confidence": 0.8192, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 586}
+{"id": "u042", "voice": "b", "condition": "phone", "heard": "¡No, gracias!", "confidence": 0.7198, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 559}
+{"id": "u043", "voice": "b", "condition": "phone", "heard": "Mi número de cuenta es 1.0008.", "confidence": 0.7696, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 963}
+{"id": "u044", "voice": "b", "condition": "phone", "heard": "¡Hola, buenas tardes!", "confidence": 0.8076, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 1592}
+{"id": "u045", "voice": "b", "condition": "phone", "heard": "Gracias, eso es todo.", "confidence": 0.8481, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 1317}
+{"id": "u046", "voice": "b", "condition": "phone", "heard": "El Internet no funciona en el Ciel.", "confidence": 0.6745, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 1058}
+{"id": "u047", "voice": "b", "condition": "phone", "heard": "Necesito un técnico el lunes.", "confidence": 0.919, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 805}
+{"id": "u048", "voice": "b", "condition": "phone", "heard": "El vifiba muy lento hoy.", "confidence": 0.4945, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 722}
+{"id": "u049", "voice": "b", "condition": "phone", "heard": "¿Cuánto tengo que pagar este mes?", "confidence": 0.8843, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 758}
+{"id": "u050", "voice": "b", "condition": "phone", "heard": "Vende en televisores.", "confidence": 0.6639, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 713}
+{"id": "u051", "voice": "b", "condition": "phone", "heard": "Mi internet no funciona, estoy en altone.", "confidence": 0.667, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 830}
+{"id": "u052", "voice": "b", "condition": "phone", "heard": "Quiero un testinicien para el viernes.", "confidence": 0.7482, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 741}
+{"id": "u053", "voice": "b", "condition": "phone", "heard": "मेरा इंटरनेत नहीं चल रहा है", "confidence": 0.7386, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1087}
+{"id": "u054", "voice": "b", "condition": "phone", "heard": "क्या नोर्द़गिट में आव्टेच है?", "confidence": 0.6186, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 1307}
+{"id": "u055", "voice": "b", "condition": "phone", "heard": "मेरा बिल इतना जीआदा च्यूम आया है", "confidence": 0.6515, "speech": true, "lang": "hi", "seconds": 2.09, "stt_ms": 1291}
+{"id": "u056", "voice": "b", "condition": "phone", "heard": "मेरा खाता नमबर एक शुने शुने शुने पाच है", "confidence": 0.7395, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1297}
+{"id": "u057", "voice": "b", "condition": "phone", "heard": "शुक्रवार सुबहा टेकनिष्यान देजीए शुग्र्वार सुभहा तेकनिष्यान देश देजीए", "confidence": 0.6629, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1967}
+{"id": "u058", "voice": "b", "condition": "phone", "heard": "मुझे किसी इंसान से बात करनी है", "confidence": 0.7249, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1109}
+{"id": "u059", "voice": "b", "condition": "phone", "heard": "यह बक्वा सर्विस है", "confidence": 0.7448, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 948}
+{"id": "u060", "voice": "b", "condition": "phone", "heard": "hot TK", "confidence": 0.4682, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 773}
+{"id": "u061", "voice": "b", "condition": "phone", "heard": "नहीं रहने दीजी ए", "confidence": 0.6426, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 1152}
+{"id": "u062", "voice": "b", "condition": "phone", "heard": "मुछ ही नया कनेक्षन चाहीए", "confidence": 0.6121, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 984}
+{"id": "u063", "voice": "b", "condition": "phone", "heard": "द्हाम्येवाद बसित नहीं", "confidence": 0.579, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 1009}
+{"id": "u064", "voice": "b", "condition": "phone", "heard": "मेरा Wifi काम नहीं करहा है", "confidence": 0.7482, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 862}
+{"id": "u065", "voice": "b", "condition": "phone", "heard": "कल शाम को इंजीनेर आसता है क्या?", "confidence": 0.6587, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 1003}
+{"id": "u066", "voice": "b", "condition": "phone", "heard": "नेट बहुत दिमा चल रहा है", "confidence": 0.7216, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 885}
+{"id": "u067", "voice": "b", "condition": "phone", "heard": "Namaste.", "confidence": 0.7397, "speech": true, "lang": "en", "seconds": 0.77, "stt_ms": 557}
+{"id": "u068", "voice": "b", "condition": "phone", "heard": "मेरा नेट मही चवरहा है", "confidence": 0.7073, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 854}
+{"id": "u069", "voice": "b", "condition": "phone", "heard": "इंटनेद बन्द होगया हे रिवर साइज में", "confidence": 0.6635, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 1126}
+{"id": "u070", "voice": "b", "condition": "phone", "heard": "मेरा बिल यतना जीआदा क्यु माया है", "confidence": 0.6549, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1254}
+{"id": "u071", "voice": "b", "condition": "phone", "heard": "बिल के बारे में जानना है, अकाँँड एक शुन्ने शुन्ने शुन्ने चा", "confidence": 0.7227, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 2054}
+{"id": "u072", "voice": "b", "condition": "phone", "heard": "तेकनिश्यन भीज्दो कल सुभहा", "confidence": 0.647, "speech": true, "lang": "hi", "seconds": 1.94, "stt_ms": 1400}
+{"id": "u073", "voice": "b", "condition": "phone", "heard": "शनिवार दोपहर को इंजीनिर भीजीए शनिवार दोपहर को इंजीनिर भीजीए शनिवार दोपहर को इंजीनिर भीजी", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 2682}
+{"id": "u074", "voice": "b", "condition": "phone", "heard": "मुझे किसी अनसान से बात करनी है", "confidence": 0.6785, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1185}
+{"id": "u075", "voice": "b", "condition": "phone", "heard": "कस्ट्मर केया से बाखर आव.", "confidence": 0.5623, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 1098}
+{"id": "u076", "voice": "b", "condition": "phone", "heard": "बक्वास सर्विस है तुमहारी", "confidence": 0.7677, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1038}
+{"id": "u077", "voice": "b", "condition": "phone", "heard": "अ, जी कर दो.", "confidence": 0.5343, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 986}
+{"id": "u078", "voice": "b", "condition": "phone", "heard": "नहीं रहने दो", "confidence": 0.6571, "speech": true, "lang": "hi", "seconds": 1.1, "stt_ms": 930}
+{"id": "u079", "voice": "b", "condition": "phone", "heard": "मुझे प्लान चेंच करना है", "confidence": 0.7046, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1033}
+{"id": "u080", "voice": "b", "condition": "phone", "heard": "दन्यवाद बसितनाही", "confidence": 0.6485, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 870}
+{"id": "u081", "voice": "b", "condition": "phone", "heard": "मेरा इंटरनेच ताँन है सुबह से", "confidence": 0.6695, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 1159}
+{"id": "u082", "voice": "b", "condition": "phone", "heard": "वाई पाई नहीं चलाः", "confidence": 0.6546, "speech": true, "lang": "hi", "seconds": 1.6, "stt_ms": 1028}
+{"id": "u083", "voice": "b", "condition": "phone", "heard": "मेरा काूंच नमवर एक शुनी शुनी एक एक है और पिन चाचाचाचाए", "confidence": 0.6171, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 1751}
+{"id": "u084", "voice": "b", "condition": "phone", "heard": "अप हिंदी में बात कर सकते हैं?", "confidence": 0.7046, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1243}
+{"id": "u085", "voice": "b", "condition": "phone", "heard": "नमस्ते", "confidence": 0.5723, "speech": true, "lang": "hi", "seconds": 0.8, "stt_ms": 789}
+{"id": "u001", "voice": "b", "condition": "babble_10db", "heard": "my internet is down.", "confidence": 0.7157, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 644}
+{"id": "u002", "voice": "b", "condition": "babble_10db", "heard": "Is there an outage in Northgate?", "confidence": 0.694, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 688}
+{"id": "u003", "voice": "b", "condition": "babble_10db", "heard": "the Wi-Fi stopped working since this morning in Riverside.", "confidence": 0.8612, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 801}
+{"id": "u004", "voice": "b", "condition": "babble_10db", "heard": "Why is my bill so high this month?", "confidence": 0.9598, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 907}
+{"id": "u005", "voice": "b", "condition": "babble_10db", "heard": "I was charged twice. About 1002.", "confidence": 0.4956, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 680}
+{"id": "u006", "voice": "b", "condition": "babble_10db", "heard": "Can you send a technician on Tuesday afternoon?", "confidence": 0.6941, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 725}
+{"id": "u007", "voice": "b", "condition": "babble_10db", "heard": "I need an engineer to come out. My count number is 100004.", "confidence": 0.7811, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 806}
+{"id": "u008", "voice": "b", "condition": "babble_10db", "heard": "book a visit for Friday evening please.", "confidence": 0.7095, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 712}
+{"id": "u009", "voice": "b", "condition": "babble_10db", "heard": "I want to talk to a real person.", "confidence": 0.9162, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 646}
+{"id": "u010", "voice": "b", "condition": "babble_10db", "heard": "get me your supervisor", "confidence": 0.457, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 576}
+{"id": "u011", "voice": "b", "condition": "babble_10db", "heard": "This is ridiculous. Three days with no internet.", "confidence": 0.8643, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 684}
+{"id": "u012", "voice": "b", "condition": "babble_10db", "heard": "I want to cancel my subscription.", "confidence": 0.8962, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 681}
+{"id": "u013", "voice": "b", "condition": "babble_10db", "heard": "Like the weather like tomorrow.", "confidence": 0.792, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 711}
+{"id": "u014", "voice": "b", "condition": "babble_10db", "heard": "can I afraid to a faster plant?", "confidence": 0.629, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 737}
+{"id": "u015", "voice": "b", "condition": "babble_10db", "heard": "Yes, please go ahead.", "confidence": 0.8344, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 616}
+{"id": "u016", "voice": "b", "condition": "babble_10db", "heard": "No, that's wrong.", "confidence": 0.7926, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 640}
+{"id": "u017", "voice": "b", "condition": "babble_10db", "heard": "by Tennis4321.", "confidence": 0.5514, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 626}
+{"id": "u018", "voice": "b", "condition": "babble_10db", "heard": "of well", "confidence": 0.0894, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 569}
+{"id": "u019", "voice": "b", "condition": "babble_10db", "heard": "famous. That's all.", "confidence": 0.3904, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 657}
+{"id": "u020", "voice": "b", "condition": "babble_10db", "heard": "Internet not working in Hillcrest.", "confidence": 0.7033, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 595}
+{"id": "u021", "voice": "b", "condition": "babble_10db", "heard": "if you needed Wednesday morning.", "confidence": 0.7089, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 736}
+{"id": "u022", "voice": "b", "condition": "babble_10db", "heard": "My connection keeps dropping every few minutes.", "confidence": 0.8292, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 558}
+{"id": "u023", "voice": "b", "condition": "babble_10db", "heard": "How much do I owe you guys?", "confidence": 0.8869, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 603}
+{"id": "u024", "voice": "b", "condition": "babble_10db", "heard": "to use cell mobile phone.", "confidence": 0.4983, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 635}
+{"id": "u025", "voice": "b", "condition": "babble_10db", "heard": "is 1 0 0 0 7.", "confidence": 0.3803, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 760}
+{"id": "u026", "voice": "b", "condition": "babble_10db", "heard": "Nobody is helping me. You people were useless.", "confidence": 0.8642, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 732}
+{"id": "u027", "voice": "b", "condition": "babble_10db", "heard": "is the network down in Lakeview.", "confidence": 0.7479, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 804}
+{"id": "u028", "voice": "b", "condition": "babble_10db", "heard": "No tengo internet desde allá.", "confidence": 0.7279, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 873}
+{"id": "u029", "voice": "b", "condition": "babble_10db", "heard": "Hay una vería en Redor Cider.", "confidence": 0.3437, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 739}
+{"id": "u030", "voice": "b", "condition": "babble_10db", "heard": "Se cayó el internet en mi casa.", "confidence": 0.809, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 765}
+{"id": "u031", "voice": "b", "condition": "babble_10db", "heard": "¿Por qué mi factura vino tan alta?", "confidence": 0.8816, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 822}
+{"id": "u032", "voice": "b", "condition": "babble_10db", "heard": "Me cobraron de más este mes mi cuenta es 1.0003", "confidence": 0.7512, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 876}
+{"id": "u033", "voice": "b", "condition": "babble_10db", "heard": "Quiero agentar un técnico para el jueves por la tarde.", "confidence": 0.8038, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 1060}
+{"id": "u034", "voice": "b", "condition": "babble_10db", "heard": "Necesito una cita mañana por la mañana.", "confidence": 0.8924, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 912}
+{"id": "u035", "voice": "b", "condition": "babble_10db", "heard": "Puede mandar a alguien que se ha desarrollado por la noche.", "confidence": 0.6514, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 1388}
+{"id": "u036", "voice": "b", "condition": "babble_10db", "heard": "Quiero hablar con una persona.", "confidence": 0.8381, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 920}
+{"id": "u037", "voice": "b", "condition": "babble_10db", "heard": "Pásenme con su corvisor por favor.", "confidence": 0.5715, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 733}
+{"id": "u038", "voice": "b", "condition": "babble_10db", "heard": "Estoy en todo, esto es inaceptable.", "confidence": 0.6266, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 648}
+{"id": "u039", "voice": "b", "condition": "babble_10db", "heard": "Quiero dar de baja al servicio.", "confidence": 0.7815, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 627}
+{"id": "u040", "voice": "b", "condition": "babble_10db", "heard": "¿Cuál es la contraseña de mi wifi?", "confidence": 0.7341, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 690}
+{"id": "u041", "voice": "b", "condition": "babble_10db", "heard": "Si, correcto.", "confidence": 0.6089, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 637}
+{"id": "u042", "voice": "b", "condition": "babble_10db", "heard": "No, gracias.", "confidence": 0.6592, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 593}
+{"id": "u043", "voice": "b", "condition": "babble_10db", "heard": "Mi número de cuenta es 1.0008.", "confidence": 0.7765, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 764}
+{"id": "u044", "voice": "b", "condition": "babble_10db", "heard": "Hola, buenas tardes.", "confidence": 0.7067, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 637}
+{"id": "u045", "voice": "b", "condition": "babble_10db", "heard": "Gracias, eso es todo.", "confidence": 0.8226, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 631}
+{"id": "u046", "voice": "b", "condition": "babble_10db", "heard": "El internet no funciona en la sociedad.", "confidence": 0.7059, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 685}
+{"id": "u047", "voice": "b", "condition": "babble_10db", "heard": "en este sitio un técnico elómetro.", "confidence": 0.4105, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 694}
+{"id": "u048", "voice": "b", "condition": "babble_10db", "heard": "El bici va muy lento.", "confidence": 0.6842, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 666}
+{"id": "u049", "voice": "b", "condition": "babble_10db", "heard": "¿Cuánto tengo que parar esta mes?", "confidence": 0.8502, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 723}
+{"id": "u050", "voice": "b", "condition": "babble_10db", "heard": "Vienen televisores.", "confidence": 0.4432, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 708}
+{"id": "u051", "voice": "b", "condition": "babble_10db", "heard": "Mi internet no funciona, estoy en el tome.", "confidence": 0.6047, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 770}
+{"id": "u052", "voice": "b", "condition": "babble_10db", "heard": "Quiero un transmisión para el viernes.", "confidence": 0.7061, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 752}
+{"id": "u053", "voice": "b", "condition": "babble_10db", "heard": "नेरा अंटर्मिप नहीं चल रहा है", "confidence": 0.6334, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1178}
+{"id": "u054", "voice": "b", "condition": "babble_10db", "heard": "या नापवेख में आवदे चेए", "confidence": 0.4417, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 1004}
+{"id": "u055", "voice": "b", "condition": "babble_10db", "heard": "मेरा बिल्गिषना जीआदा खुमाया है", "confidence": 0.6269, "speech": true, "lang": "hi", "seconds": 2.09, "stt_ms": 1164}
+{"id": "u056", "voice": "b", "condition": "babble_10db", "heard": "मेरा खादा नमबरक एक शुनी शुनी शुनी पाज है", "confidence": 0.728, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1416}
+{"id": "u057", "voice": "b", "condition": "babble_10db", "heard": "शुक्रवार सबहातेकनीश्यन लेज़ीजीए.", "confidence": 0.573, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1250}
+{"id": "u058", "voice": "b", "condition": "babble_10db", "heard": "मुझे किसी अंसान से वाथ करनी है", "confidence": 0.6381, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1040}
+{"id": "u059", "voice": "b", "condition": "babble_10db", "heard": "यह बख्वाज सर्बिष है", "confidence": 0.6035, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 896}
+{"id": "u060", "voice": "b", "condition": "babble_10db", "heard": "I think", "confidence": 0.0305, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 638}
+{"id": "u061", "voice": "b", "condition": "babble_10db", "heard": "अपने बाजा नहीं तहने दीजी ये", "confidence": 0.4069, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 1079}
+{"id": "u062", "voice": "b", "condition": "babble_10db", "heard": "अगर बच्छाँ तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 2366}
+{"id": "u063", "voice": "b", "condition": "babble_10db", "heard": "दम्यवार बस्थ नहीं", "confidence": 0.5665, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 1245}
+{"id": "u064", "voice": "b", "condition": "babble_10db", "heard": "मेरा वाईफाई काम नहीं करहा है", "confidence": 0.6848, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 1158}
+{"id": "u065", "voice": "b", "condition": "babble_10db", "heard": "अगिर तर शाम को इंजीनेर आसेत है कि", "confidence": 0.4269, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 1177}
+{"id": "u066", "voice": "b", "condition": "babble_10db", "heard": "बेट बहुत दिही मा चल गा है", "confidence": 0.5806, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 1032}
+{"id": "u067", "voice": "b", "condition": "babble_10db", "heard": "आमस्ते", "confidence": 0.568, "speech": true, "lang": "hi", "seconds": 0.77, "stt_ms": 643}
+{"id": "u068", "voice": "b", "condition": "babble_10db", "heard": "मेरा नीट मही चब रहा है", "confidence": 0.6894, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 956}
+{"id": "u069", "voice": "b", "condition": "babble_10db", "heard": "इंटनेद बन्द हुगया हे रिवर साइटने", "confidence": 0.5895, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 1238}
+{"id": "u070", "voice": "b", "condition": "babble_10db", "heard": "मेरा बिल इतना जीादा क्यों आया है", "confidence": 0.6394, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1073}
+{"id": "u071", "voice": "b", "condition": "babble_10db", "heard": "बिल के बारे में जानना है, अकाून इक शुन्ने शुन्ने शुन्ने चाए.", "confidence": 0.7028, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 1718}
+{"id": "u072", "voice": "b", "condition": "babble_10db", "heard": "Technician", "confidence": 0.197, "speech": true, "lang": "en", "seconds": 1.94, "stt_ms": 501}
+{"id": "u073", "voice": "b", "condition": "babble_10db", "heard": "शनिवार दोपहर को इंजीन्यर भीजीए", "confidence": 0.631, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1272}
+{"id": "u074", "voice": "b", "condition": "babble_10db", "heard": "मुझे किसी अंकान से बात करनी है", "confidence": 0.6869, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1093}
+{"id": "u075", "voice": "b", "condition": "babble_10db", "heard": "अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 2467}
+{"id": "u076", "voice": "b", "condition": "babble_10db", "heard": "बक्वास सर्विष है तुम्हारी", "confidence": 0.7208, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1069}
+{"id": "u077", "voice": "b", "condition": "babble_10db", "heard": "आजी कर दो", "confidence": 0.5136, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 772}
+{"id": "u078", "voice": "b", "condition": "babble_10db", "heard": "Mejira Hmedo.", "confidence": 0.5321, "speech": true, "lang": "es", "seconds": 1.1, "stt_ms": 746}
+{"id": "u079", "voice": "b", "condition": "babble_10db", "heard": "मुझे प्लान चेंच करना है", "confidence": 0.7118, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1340}
+{"id": "u080", "voice": "b", "condition": "babble_10db", "heard": "Thank you.", "confidence": 0.3723, "speech": true, "lang": "en", "seconds": 1.96, "stt_ms": 578}
+{"id": "u081", "voice": "b", "condition": "babble_10db", "heard": "मेरा अंटरनेच ताँन है सुबहदे", "confidence": 0.5292, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 1352}
+{"id": "u082", "voice": "b", "condition": "babble_10db", "heard": "बाई भाई नहीं चलाँ", "confidence": 0.5962, "speech": true, "lang": "hi", "seconds": 1.6, "stt_ms": 988}
+{"id": "u083", "voice": "b", "condition": "babble_10db", "heard": "मेराकाूंट नमबर एक सुमी सुमी एक एक यह और पिं चाचाचाचाए एक", "confidence": 0.5654, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 1854}
+{"id": "u084", "voice": "b", "condition": "babble_10db", "heard": "या आप हिंडी में बाद कर सकते हैं", "confidence": 0.6624, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1151}
+{"id": "u085", "voice": "b", "condition": "babble_10db", "heard": "नमस्तेख", "confidence": 0.4301, "speech": true, "lang": "hi", "seconds": 0.8, "stt_ms": 903}
+{"id": "u001", "voice": "b", "condition": "babble_5db", "heard": "My internet is down.", "confidence": 0.7664, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 811}
+{"id": "u002", "voice": "b", "condition": "babble_5db", "heard": "Is there an Ali Jalaki?", "confidence": 0.3846, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 958}
+{"id": "u003", "voice": "b", "condition": "babble_5db", "heard": "Her wife I stopped working to see this morning in Riverside.", "confidence": 0.614, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 1164}
+{"id": "u004", "voice": "b", "condition": "babble_5db", "heard": "Why is mine bill so high this month?", "confidence": 0.6665, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 946}
+{"id": "u005", "voice": "b", "condition": "babble_5db", "heard": "I was charged twice. The Pound 1002.", "confidence": 0.4202, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 1054}
+{"id": "u006", "voice": "b", "condition": "babble_5db", "heard": "sending the mission on Tuesday afternoon and", "confidence": 0.3089, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 937}
+{"id": "u007", "voice": "b", "condition": "babble_5db", "heard": "I need an engineer to come up. My count number is 100004.", "confidence": 0.6977, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 972}
+{"id": "u008", "voice": "b", "condition": "babble_5db", "heard": "book, a visit for Friday, Monday, and three years.", "confidence": 0.3614, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 855}
+{"id": "u009", "voice": "b", "condition": "babble_5db", "heard": "I want to talk to a real person.", "confidence": 0.8742, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 731}
+{"id": "u010", "voice": "b", "condition": "babble_5db", "heard": "Get need your supervisor.", "confidence": 0.4991, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 707}
+{"id": "u011", "voice": "b", "condition": "babble_5db", "heard": "This is ridiculous. Three days with no internet.", "confidence": 0.8674, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 1043}
+{"id": "u012", "voice": "b", "condition": "babble_5db", "heard": "I want to cancel my subscription.", "confidence": 0.8506, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 671}
+{"id": "u013", "voice": "b", "condition": "babble_5db", "heard": "Select the weather like tomorrow.", "confidence": 0.7043, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 483}
+{"id": "u014", "voice": "b", "condition": "babble_5db", "heard": "and I upgrade to a faster plane.", "confidence": 0.7825, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 467}
+{"id": "u015", "voice": "b", "condition": "babble_5db", "heard": "Yes, please go ahead.", "confidence": 0.8375, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 413}
+{"id": "u016", "voice": "b", "condition": "babble_5db", "heard": "No, that's wrong.", "confidence": 0.8388, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 401}
+{"id": "u017", "voice": "b", "condition": "babble_5db", "heard": "by PINNAS 4321.", "confidence": 0.4004, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 459}
+{"id": "u018", "voice": "b", "condition": "babble_5db", "heard": "a long", "confidence": 0.0657, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 406}
+{"id": "u019", "voice": "b", "condition": "babble_5db", "heard": "Thanks.", "confidence": 0.137, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 403}
+{"id": "u020", "voice": "b", "condition": "babble_5db", "heard": "Internet not working in Hillgrave.", "confidence": 0.6176, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 584}
+{"id": "u021", "voice": "b", "condition": "babble_5db", "heard": "The mission needed Wednesday morning.", "confidence": 0.4891, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 749}
+{"id": "u022", "voice": "b", "condition": "babble_5db", "heard": "My connection keeps dropping every two minutes.", "confidence": 0.75, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 843}
+{"id": "u023", "voice": "b", "condition": "babble_5db", "heard": "How much do I owe you guys?", "confidence": 0.9265, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 925}
+{"id": "u024", "voice": "b", "condition": "babble_5db", "heard": "and so mobile phone", "confidence": 0.3778, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 777}
+{"id": "u025", "voice": "b", "condition": "babble_5db", "heard": "It's 1007. And the pin is 1725.", "confidence": 0.5941, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 884}
+{"id": "u026", "voice": "b", "condition": "babble_5db", "heard": "Nobody is helping them. These people were useless.", "confidence": 0.7209, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 803}
+{"id": "u027", "voice": "b", "condition": "babble_5db", "heard": "is the network down in Lakeview, TN.", "confidence": 0.4068, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 807}
+{"id": "u028", "voice": "b", "condition": "babble_5db", "heard": "No tengo internet desde allá para...", "confidence": 0.6341, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 714}
+{"id": "u029", "voice": "b", "condition": "babble_5db", "heard": "Hay una pelilla en Río Ciles, no hay más.", "confidence": 0.3647, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 790}
+{"id": "u030", "voice": "b", "condition": "babble_5db", "heard": "Se cañó el Incañete en la castanet.", "confidence": 0.4471, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 759}
+{"id": "u031", "voice": "b", "condition": "babble_5db", "heard": "porque mi factura vino tan así.", "confidence": 0.5258, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 653}
+{"id": "u032", "voice": "b", "condition": "babble_5db", "heard": "Me cobraron de más este mes, mi cuenta es un 0003.", "confidence": 0.6569, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 781}
+{"id": "u033", "voice": "b", "condition": "babble_5db", "heard": "Quiero agendar un técnico para el Vueves por la Tabla y con telenovela.", "confidence": 0.5722, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 863}
+{"id": "u034", "voice": "b", "condition": "babble_5db", "heard": "Necesito una cita mañana por la mañana.", "confidence": 0.8485, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 675}
+{"id": "u035", "voice": "b", "condition": "babble_5db", "heard": "puede mandar a alguien salvado por la noche", "confidence": 0.4962, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 598}
+{"id": "u036", "voice": "b", "condition": "babble_5db", "heard": "de la", "confidence": 0.086, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 488}
+{"id": "u037", "voice": "b", "condition": "babble_5db", "heard": "Pase en el escondidor por favor.", "confidence": 0.3353, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 589}
+{"id": "u038", "voice": "b", "condition": "babble_5db", "heard": "Estoy harto, esto es inevitable.", "confidence": 0.5598, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 570}
+{"id": "u039", "voice": "b", "condition": "babble_5db", "heard": "Quiero dar de bajarse en BGN", "confidence": 0.2697, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 632}
+{"id": "u040", "voice": "b", "condition": "babble_5db", "heard": "¿Cuál es la contraseña de mi bici?", "confidence": 0.5583, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 708}
+{"id": "u041", "voice": "b", "condition": "babble_5db", "heard": "5", "confidence": 0.028, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 535}
+{"id": "u042", "voice": "b", "condition": "babble_5db", "heard": "No te la quiero.", "confidence": 0.3327, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 561}
+{"id": "u043", "voice": "b", "condition": "babble_5db", "heard": "Mi número de cuentas es 1.0008.", "confidence": 0.636, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 616}
+{"id": "u044", "voice": "b", "condition": "babble_5db", "heard": "Hola, buenas tardes.", "confidence": 0.6231, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 547}
+{"id": "u045", "voice": "b", "condition": "babble_5db", "heard": "Gracias, eso es todo.", "confidence": 0.815, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 535}
+{"id": "u046", "voice": "b", "condition": "babble_5db", "heard": "el internet no funciona en espiel.", "confidence": 0.53, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 812}
+{"id": "u047", "voice": "b", "condition": "babble_5db", "heard": "Necesito un técnico de luna.", "confidence": 0.6289, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 1426}
+{"id": "u048", "voice": "b", "condition": "babble_5db", "heard": "El vicio iba muy lento.", "confidence": 0.4968, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 2529}
+{"id": "u049", "voice": "b", "condition": "babble_5db", "heard": "¿Cuánto tengo que parar este medio?", "confidence": 0.7436, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 1327}
+{"id": "u050", "voice": "b", "condition": "babble_5db", "heard": "Vienen televisores.", "confidence": 0.4728, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 2003}
+{"id": "u051", "voice": "b", "condition": "babble_5db", "heard": "Mi internet no funciona, estoy en el todo.", "confidence": 0.5693, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 1497}
+{"id": "u052", "voice": "b", "condition": "babble_5db", "heard": "Quiero un desnizen para el viernes.", "confidence": 0.5884, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 1081}
+{"id": "u053", "voice": "b", "condition": "babble_5db", "heard": "मेरा इंकिण्नेथ नहीं चल रहा है", "confidence": 0.5917, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1276}
+{"id": "u054", "voice": "b", "condition": "babble_5db", "heard": "या नाफ़ुदित्नी आउटिज्या", "confidence": 0.4599, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 1471}
+{"id": "u055", "voice": "b", "condition": "babble_5db", "heard": "era de un verdad que maia.", "confidence": 0.1886, "speech": true, "lang": "es", "seconds": 2.09, "stt_ms": 759}
+{"id": "u056", "voice": "b", "condition": "babble_5db", "heard": "मेरा खादा नमवर तीख सुने सुने शुने पास है", "confidence": 0.6166, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1358}
+{"id": "u057", "voice": "b", "condition": "babble_5db", "heard": "Thank you for watching.", "confidence": 0.3053, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 633}
+{"id": "u058", "voice": "b", "condition": "babble_5db", "heard": "मुझें किसी इंटान से बाट करने हैं।", "confidence": 0.6375, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1250}
+{"id": "u059", "voice": "b", "condition": "babble_5db", "heard": "यह बक्वाँद तरबिस हैं", "confidence": 0.5423, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1110}
+{"id": "u060", "voice": "b", "condition": "babble_5db", "heard": "भाग तीके", "confidence": 0.3748, "speech": true, "lang": "hi", "seconds": 1.17, "stt_ms": 977}
+{"id": "u061", "voice": "b", "condition": "babble_5db", "heard": "अपने लाँ बदीजी यहाँ बदीजी तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो तो वो �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 2569}
+{"id": "u062", "voice": "b", "condition": "babble_5db", "heard": "बच्छ बद्वाँ बच्छ बद्वाँ बच्छ बद्वाँ बच्छ बद्वाँ बच्छ बद्वाँ बच्छ बद्वा", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 2560}
+{"id": "u063", "voice": "b", "condition": "babble_5db", "heard": "द्हमेवार पस्ट नाहीवाँ", "confidence": 0.4624, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 1165}
+{"id": "u064", "voice": "b", "condition": "babble_5db", "heard": "मेरा बाईदाय काम लिए करहा है", "confidence": 0.5853, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 1180}
+{"id": "u065", "voice": "b", "condition": "babble_5db", "heard": "अपकल शाम्पू इंजीने रासबागा गये", "confidence": 0.4494, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 1340}
+{"id": "u066", "voice": "b", "condition": "babble_5db", "heard": "need", "confidence": 0.011, "speech": true, "lang": "en", "seconds": 2.02, "stt_ms": 715}
+{"id": "u067", "voice": "b", "condition": "babble_5db", "heard": "नमज्ते", "confidence": 0.3433, "speech": true, "lang": "hi", "seconds": 0.77, "stt_ms": 806}
+{"id": "u068", "voice": "b", "condition": "babble_5db", "heard": "वेरान देद लहीच बहाई", "confidence": 0.5198, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 1048}
+{"id": "u069", "voice": "b", "condition": "babble_5db", "heard": "अदिए बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बाद बा", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 2219}
+{"id": "u070", "voice": "b", "condition": "babble_5db", "heard": "मेरा बल इतिना जातक फुम आया हैं।", "confidence": 0.5565, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1139}
+{"id": "u071", "voice": "b", "condition": "babble_5db", "heard": "अगाँँग एक शुँशुशुशुशुशुशुशुशुशुशुशुशुशुशुशुशुशुशुशुशु", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 2229}
+{"id": "u072", "voice": "b", "condition": "babble_5db", "heard": "take mention of these two calls", "confidence": 0.1794, "speech": true, "lang": "en", "seconds": 1.94, "stt_ms": 686}
+{"id": "u073", "voice": "b", "condition": "babble_5db", "heard": "अप्रशानिबार दोगेर कुंजीन्यर दिजी", "confidence": 0.4819, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1262}
+{"id": "u074", "voice": "b", "condition": "babble_5db", "heard": "मुझे किसी अनसान से बाद कबनी रों", "confidence": 0.5156, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1059}
+{"id": "u075", "voice": "b", "condition": "babble_5db", "heard": "तद्स्मर केएशी बाख रावंबर", "confidence": 0.4532, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 960}
+{"id": "u076", "voice": "b", "condition": "babble_5db", "heard": "बक्वास सरविष है तुम्हारी", "confidence": 0.6734, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 892}
+{"id": "u077", "voice": "b", "condition": "babble_5db", "heard": "तो आजी करतो", "confidence": 0.4711, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 796}
+{"id": "u078", "voice": "b", "condition": "babble_5db", "heard": "I'm not here to help you.", "confidence": 0.2122, "speech": true, "lang": "en", "seconds": 1.1, "stt_ms": 656}
+{"id": "u079", "voice": "b", "condition": "babble_5db", "heard": "बच्छे प्लान चीज करना है", "confidence": 0.4672, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 885}
+{"id": "u080", "voice": "b", "condition": "babble_5db", "heard": "अपने वार बस थना है", "confidence": 0.4747, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 854}
+{"id": "u081", "voice": "b", "condition": "babble_5db", "heard": "येरा इंटनिज ताँ है सुबहा से", "confidence": 0.5594, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 1042}
+{"id": "u082", "voice": "b", "condition": "babble_5db", "heard": "बाई पाई नहीं जला", "confidence": 0.6088, "speech": true, "lang": "hi", "seconds": 1.6, "stt_ms": 810}
+{"id": "u083", "voice": "b", "condition": "babble_5db", "heard": "अपनेराकाुच नमबर एक शुने शुने एक गर और फिन चाचाचाचाए नुए आप आप आप आप आप आप आप आप", "confidence": 0.5115, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 1792}
+{"id": "u084", "voice": "b", "condition": "babble_5db", "heard": "या आप ही ने निबात करते हैं?", "confidence": 0.5186, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 844}
+{"id": "u085", "voice": "b", "condition": "babble_5db", "heard": "Namaste.", "confidence": 0.7808, "speech": true, "lang": "en", "seconds": 0.8, "stt_ms": 534}
+{"id": "u001", "voice": "b", "condition": "babble_0db", "heard": "My internet is down.", "confidence": 0.6447, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 545}
+{"id": "u002", "voice": "b", "condition": "babble_0db", "heard": "Okay.", "confidence": 0.0989, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 498}
+{"id": "u003", "voice": "b", "condition": "babble_0db", "heard": "the Wi-Fi domed at work scene this morning in Riverside.", "confidence": 0.3814, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 723}
+{"id": "u004", "voice": "b", "condition": "babble_0db", "heard": "Why is my bill so high?", "confidence": 0.6576, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 662}
+{"id": "u005", "voice": "b", "condition": "babble_0db", "heard": "I was trying to make white no money, but how one zero zero zero two", "confidence": 0.3257, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 785}
+{"id": "u006", "voice": "b", "condition": "babble_0db", "heard": "the", "confidence": 0.004, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 546}
+{"id": "u007", "voice": "b", "condition": "babble_0db", "heard": "I need it and you can air it to my mom. What's your number? It's 10000. Give it to me.", "confidence": 0.4346, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 924}
+{"id": "u008", "voice": "b", "condition": "babble_0db", "heard": "Please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please, please,", "confidence": 0.0, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 1931}
+{"id": "u009", "voice": "b", "condition": "babble_0db", "heard": "I wouldn't talk to a real person like that.", "confidence": 0.6751, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 658}
+{"id": "u010", "voice": "b", "condition": "babble_0db", "heard": "get these for super high amount of milk.", "confidence": 0.3185, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 629}
+{"id": "u011", "voice": "b", "condition": "babble_0db", "heard": "The", "confidence": 0.0018, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 566}
+{"id": "u012", "voice": "b", "condition": "babble_0db", "heard": "I will answer my subscribers.", "confidence": 0.4038, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 599}
+{"id": "u013", "voice": "b", "condition": "babble_0db", "heard": "What do you like tomorrow?", "confidence": 0.3376, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 593}
+{"id": "u014", "voice": "b", "condition": "babble_0db", "heard": "Great to assess you.", "confidence": 0.291, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 632}
+{"id": "u015", "voice": "b", "condition": "babble_0db", "heard": "Yes please go ahead.", "confidence": 0.4548, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 630}
+{"id": "u016", "voice": "b", "condition": "babble_0db", "heard": "It opens the screen.", "confidence": 0.2984, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 589}
+{"id": "u017", "voice": "b", "condition": "babble_0db", "heard": "by the National Sports Regiment.", "confidence": 0.2269, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 652}
+{"id": "u018", "voice": "b", "condition": "babble_0db", "heard": "my god", "confidence": 0.1131, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 577}
+{"id": "u019", "voice": "b", "condition": "babble_0db", "heard": "I think that's all.", "confidence": 0.2702, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 642}
+{"id": "u020", "voice": "b", "condition": "babble_0db", "heard": "Internet's out working with Oprah.", "confidence": 0.3402, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 651}
+{"id": "u021", "voice": "b", "condition": "babble_0db", "heard": "Thank you very much.", "confidence": 0.4291, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 661}
+{"id": "u022", "voice": "b", "condition": "babble_0db", "heard": "My connection to the internet is...", "confidence": 0.1718, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 638}
+{"id": "u023", "voice": "b", "condition": "babble_0db", "heard": "How much do you want?", "confidence": 0.3925, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 599}
+{"id": "u024", "voice": "b", "condition": "babble_0db", "heard": "You sell more while I wait for help.", "confidence": 0.2846, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 630}
+{"id": "u025", "voice": "b", "condition": "babble_0db", "heard": "1007", "confidence": 0.1579, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 522}
+{"id": "u026", "voice": "b", "condition": "babble_0db", "heard": "Nobody is hoping that we can be more useful.", "confidence": 0.5926, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 669}
+{"id": "u027", "voice": "b", "condition": "babble_0db", "heard": "Yeah, the network's down, I'll write you a name.", "confidence": 0.47, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 730}
+{"id": "u028", "voice": "b", "condition": "babble_0db", "heard": "no tengo interviene por allá", "confidence": 0.3513, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 617}
+{"id": "u029", "voice": "b", "condition": "babble_0db", "heard": "We are", "confidence": 0.0225, "speech": true, "lang": "en", "seconds": 1.88, "stt_ms": 583}
+{"id": "u030", "voice": "b", "condition": "babble_0db", "heard": "Se cayó el internet.", "confidence": 0.5006, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 617}
+{"id": "u031", "voice": "b", "condition": "babble_0db", "heard": "I'm going to leave my link in the description.", "confidence": 0.2979, "speech": true, "lang": "en", "seconds": 2.02, "stt_ms": 621}
+{"id": "u032", "voice": "b", "condition": "babble_0db", "heard": "Me cobraron de más este mes y cuesta el 1003.", "confidence": 0.447, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 689}
+{"id": "u033", "voice": "b", "condition": "babble_0db", "heard": "y quiero agendar un teléfono para el nuevo es por latar", "confidence": 0.2881, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 637}
+{"id": "u034", "voice": "b", "condition": "babble_0db", "heard": "necesito una fija mañana por la mañana.", "confidence": 0.6284, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 721}
+{"id": "u035", "voice": "b", "condition": "babble_0db", "heard": "Puede mandar a alguien que se arrolo con un anual de derecho.", "confidence": 0.4958, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 1005}
+{"id": "u036", "voice": "b", "condition": "babble_0db", "heard": "quiero hablar", "confidence": 0.2072, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 693}
+{"id": "u037", "voice": "b", "condition": "babble_0db", "heard": "Pásenle con que me disuelvan, por favor.", "confidence": 0.519, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 885}
+{"id": "u038", "voice": "b", "condition": "babble_0db", "heard": "y", "confidence": 0.0033, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 1283}
+{"id": "u039", "voice": "b", "condition": "babble_0db", "heard": "You know that's the only thing that we're going to do.", "confidence": 0.2983, "speech": true, "lang": "en", "seconds": 1.94, "stt_ms": 1416}
+{"id": "u040", "voice": "b", "condition": "babble_0db", "heard": "¿Cuál es la contraseña de mi vía izquierda?", "confidence": 0.534, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 1073}
+{"id": "u041", "voice": "b", "condition": "babble_0db", "heard": "y", "confidence": 0.0058, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 947}
+{"id": "u042", "voice": "b", "condition": "babble_0db", "heard": "que ven otra", "confidence": 0.08, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 720}
+{"id": "u043", "voice": "b", "condition": "babble_0db", "heard": "La minura de cuenta es 0.010.", "confidence": 0.2962, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 1206}
+{"id": "u044", "voice": "b", "condition": "babble_0db", "heard": "con la vuelta también.", "confidence": 0.3182, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 709}
+{"id": "u045", "voice": "b", "condition": "babble_0db", "heard": "Gracias, eso es todo.", "confidence": 0.6269, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 804}
+{"id": "u046", "voice": "b", "condition": "babble_0db", "heard": "El internet no funciona en esa fiesta.", "confidence": 0.5085, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 711}
+{"id": "u047", "voice": "b", "condition": "babble_0db", "heard": "necesitamos un tecnico", "confidence": 0.5216, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 636}
+{"id": "u048", "voice": "b", "condition": "babble_0db", "heard": "en muy frío y muy bien.", "confidence": 0.2398, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 633}
+{"id": "u049", "voice": "b", "condition": "babble_0db", "heard": "Cuánto tengo que pararse?", "confidence": 0.3483, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 695}
+{"id": "u050", "voice": "b", "condition": "babble_0db", "heard": "de la", "confidence": 0.0339, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 552}
+{"id": "u051", "voice": "b", "condition": "babble_0db", "heard": "y mi internet no funciona.", "confidence": 0.5529, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 598}
+{"id": "u052", "voice": "b", "condition": "babble_0db", "heard": "Quiero una definición para la abierta.", "confidence": 0.4099, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 629}
+{"id": "u053", "voice": "b", "condition": "babble_0db", "heard": "I'm going to be in my internet on the hot internet.", "confidence": 0.405, "speech": true, "lang": "en", "seconds": 2.21, "stt_ms": 642}
+{"id": "u054", "voice": "b", "condition": "babble_0db", "heard": "the", "confidence": 0.0034, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 499}
+{"id": "u055", "voice": "b", "condition": "babble_0db", "heard": "We are going to put them in the corner.", "confidence": 0.2012, "speech": true, "lang": "en", "seconds": 2.09, "stt_ms": 663}
+{"id": "u056", "voice": "b", "condition": "babble_0db", "heard": "I'm going to be a part of the next one.", "confidence": 0.2663, "speech": true, "lang": "en", "seconds": 3.47, "stt_ms": 643}
+{"id": "u057", "voice": "b", "condition": "babble_0db", "heard": "तुक्रभार स्वहात इक्श्या जबरी जाएश्वा", "confidence": 0.496, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1056}
+{"id": "u058", "voice": "b", "condition": "babble_0db", "heard": "अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अपने अप", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 2123}
+{"id": "u059", "voice": "b", "condition": "babble_0db", "heard": "This is a mess.", "confidence": 0.1729, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 554}
+{"id": "u060", "voice": "b", "condition": "babble_0db", "heard": "Ha, it's a TV job.", "confidence": 0.1868, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 609}
+{"id": "u061", "voice": "b", "condition": "babble_0db", "heard": "the", "confidence": 0.0054, "speech": true, "lang": "en", "seconds": 1.74, "stt_ms": 506}
+{"id": "u062", "voice": "b", "condition": "babble_0db", "heard": "I think we have a better connection here.", "confidence": 0.3098, "speech": true, "lang": "en", "seconds": 1.85, "stt_ms": 656}
+{"id": "u063", "voice": "b", "condition": "babble_0db", "heard": "भज़्िए बाद्शिखनादी तो यो तर वाँवावावावावावावावावावावावावावावावावावावावा", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 2780}
+{"id": "u064", "voice": "b", "condition": "babble_0db", "heard": "तुरेरा वाईपाई कामने भी ज़राए आप दुरे", "confidence": 0.4289, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 1598}
+{"id": "u065", "voice": "b", "condition": "babble_0db", "heard": "So,", "confidence": 0.0242, "speech": true, "lang": "en", "seconds": 1.89, "stt_ms": 716}
+{"id": "u066", "voice": "b", "condition": "babble_0db", "heard": "de", "confidence": 0.01, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 675}
+{"id": "u067", "voice": "b", "condition": "babble_0db", "heard": "आमक्ते बैं", "confidence": 0.408, "speech": true, "lang": "hi", "seconds": 0.77, "stt_ms": 814}
+{"id": "u068", "voice": "b", "condition": "babble_0db", "heard": "We are in the Hanon Jabba High.", "confidence": 0.214, "speech": true, "lang": "en", "seconds": 1.73, "stt_ms": 949}
+{"id": "u069", "voice": "b", "condition": "babble_0db", "heard": "Internet funding will be acting first time this year.", "confidence": 0.2625, "speech": true, "lang": "en", "seconds": 2.31, "stt_ms": 853}
+{"id": "u070", "voice": "b", "condition": "babble_0db", "heard": "अदर बिल्या किना दियालत्का आयाद", "confidence": 0.3538, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1249}
+{"id": "u071", "voice": "b", "condition": "babble_0db", "heard": "अपने बारे याना है वेर खाँचाई कों शुल्विज अव्वेर वाए वेर वाए वेर वेर खाँचाई कों शुल्वि�", "confidence": 0.449, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 2108}
+{"id": "u072", "voice": "b", "condition": "babble_0db", "heard": "I think my view is a little too big for the job.", "confidence": 0.2288, "speech": true, "lang": "en", "seconds": 1.94, "stt_ms": 818}
+{"id": "u073", "voice": "b", "condition": "babble_0db", "heard": "अपने अद्वाँ बिल्ठारा विंगी लिए तुम्मादिन", "confidence": 0.3173, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1553}
+{"id": "u074", "voice": "b", "condition": "babble_0db", "heard": "the", "confidence": 0.0053, "speech": true, "lang": "en", "seconds": 2.38, "stt_ms": 790}
+{"id": "u075", "voice": "b", "condition": "babble_0db", "heard": "अदे आप ये अप ये बाग तर आफर बज्यान", "confidence": 0.3415, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 2535}
+{"id": "u076", "voice": "b", "condition": "babble_0db", "heard": "बद्वाज तरदिस लेग तिम्हारी", "confidence": 0.4637, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1270}
+{"id": "u077", "voice": "b", "condition": "babble_0db", "heard": "What do you want your family to do?", "confidence": 0.3344, "speech": true, "lang": "en", "seconds": 1.02, "stt_ms": 871}
+{"id": "u078", "voice": "b", "condition": "babble_0db", "heard": "y", "confidence": 0.0074, "speech": false, "lang": "es", "seconds": 1.1, "stt_ms": 779}
+{"id": "u079", "voice": "b", "condition": "babble_0db", "heard": "यह ज़े प्लान शीथ करना है", "confidence": 0.438, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1313}
+{"id": "u080", "voice": "b", "condition": "babble_0db", "heard": "अपना में बार पक्वाँद लिनाया आदु", "confidence": 0.4421, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1212}
+{"id": "u081", "voice": "b", "condition": "babble_0db", "heard": "made an internet stall and had to be handled by the public.", "confidence": 0.3819, "speech": true, "lang": "en", "seconds": 2.3, "stt_ms": 733}
+{"id": "u082", "voice": "b", "condition": "babble_0db", "heard": "I", "confidence": 0.0205, "speech": true, "lang": "en", "seconds": 1.6, "stt_ms": 1236}
+{"id": "u083", "voice": "b", "condition": "babble_0db", "heard": "अपने बावाँवान नमर खेण बारुनी सुभगे के खिखिखिखिखिखिखिखिखिखिखिखिखिखिखिखिखिखि�", "confidence": 0.5567, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 2385}
+{"id": "u084", "voice": "b", "condition": "babble_0db", "heard": "या आदिन्या बिनल्ये बाज़्त्ते के लिए लिए आदिन्या आदिन्या आदिन्या आदिन्या आदिन्या आदिन्या आ", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 2055}
+{"id": "u085", "voice": "b", "condition": "babble_0db", "heard": "of the", "confidence": 0.0382, "speech": true, "lang": "en", "seconds": 0.8, "stt_ms": 579}
+{"id": "u001", "voice": "b", "condition": "pink_10db", "heard": "my internet is down.", "confidence": 0.6882, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 503}
+{"id": "u002", "voice": "b", "condition": "pink_10db", "heard": "Is there an outage in Northgate?", "confidence": 0.6688, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 625}
+{"id": "u003", "voice": "b", "condition": "pink_10db", "heard": "the Wi-Fi stopped working since this morning in Riverside.", "confidence": 0.8445, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 675}
+{"id": "u004", "voice": "b", "condition": "pink_10db", "heard": "Why is mine bill so high this month?", "confidence": 0.8984, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 656}
+{"id": "u005", "voice": "b", "condition": "pink_10db", "heard": "I was church twice. About 1002", "confidence": 0.3843, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 682}
+{"id": "u006", "voice": "b", "condition": "pink_10db", "heard": "Can you send a technician on Tuesday afternoon?", "confidence": 0.7684, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 725}
+{"id": "u007", "voice": "b", "condition": "pink_10db", "heard": "I need an engineer to come up. My count number is 100004.", "confidence": 0.8584, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 769}
+{"id": "u008", "voice": "b", "condition": "pink_10db", "heard": "book a visit for Friday evening please.", "confidence": 0.7588, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 487}
+{"id": "u009", "voice": "b", "condition": "pink_10db", "heard": "I want to talk to a real person.", "confidence": 0.9477, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 412}
+{"id": "u010", "voice": "b", "condition": "pink_10db", "heard": "Get need your supervisor.", "confidence": 0.6121, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 373}
+{"id": "u011", "voice": "b", "condition": "pink_10db", "heard": "This is ridiculous. Three days with no internet.", "confidence": 0.828, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 427}
+{"id": "u012", "voice": "b", "condition": "pink_10db", "heard": "I want to cancel my subscription.", "confidence": 0.9087, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 421}
+{"id": "u013", "voice": "b", "condition": "pink_10db", "heard": "Like the weather like tomorrow.", "confidence": 0.7965, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 465}
+{"id": "u014", "voice": "b", "condition": "pink_10db", "heard": "What can I afraid to a faster plan?", "confidence": 0.7859, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 439}
+{"id": "u015", "voice": "b", "condition": "pink_10db", "heard": "Yes, please go ahead.", "confidence": 0.8186, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 426}
+{"id": "u016", "voice": "b", "condition": "pink_10db", "heard": "No, that's wrong.", "confidence": 0.8624, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 437}
+{"id": "u017", "voice": "b", "condition": "pink_10db", "heard": "by PIN is 4321.", "confidence": 0.4922, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 473}
+{"id": "u018", "voice": "b", "condition": "pink_10db", "heard": "Hello.", "confidence": 0.327, "speech": true, "lang": "en", "seconds": 0.66, "stt_ms": 381}
+{"id": "u019", "voice": "b", "condition": "pink_10db", "heard": "thinks that's all.", "confidence": 0.6582, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 428}
+{"id": "u020", "voice": "b", "condition": "pink_10db", "heard": "Internet not working in Hillcrest.", "confidence": 0.6565, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 460}
+{"id": "u021", "voice": "b", "condition": "pink_10db", "heard": "technician needed Wednesday morning.", "confidence": 0.8006, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 408}
+{"id": "u022", "voice": "b", "condition": "pink_10db", "heard": "My connection keeps dropping every few minutes.", "confidence": 0.885, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 451}
+{"id": "u023", "voice": "b", "condition": "pink_10db", "heard": "How much do I owe you guys?", "confidence": 0.9322, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 491}
+{"id": "u024", "voice": "b", "condition": "pink_10db", "heard": "to use cell mobile phones.", "confidence": 0.6262, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 556}
+{"id": "u025", "voice": "b", "condition": "pink_10db", "heard": "It's 1007 and the pin is 1725.", "confidence": 0.7171, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 599}
+{"id": "u026", "voice": "b", "condition": "pink_10db", "heard": "Nobody is helping me. You people were useless.", "confidence": 0.8843, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 682}
+{"id": "u027", "voice": "b", "condition": "pink_10db", "heard": "is the network down in Lakeview,", "confidence": 0.6823, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 623}
+{"id": "u028", "voice": "b", "condition": "pink_10db", "heard": "No tengo internet desde allá.", "confidence": 0.7811, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 613}
+{"id": "u029", "voice": "b", "condition": "pink_10db", "heard": "Hay una vería en Riverside", "confidence": 0.5169, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 661}
+{"id": "u030", "voice": "b", "condition": "pink_10db", "heard": "se cayó el internet en mi casa", "confidence": 0.87, "speech": true, "lang": "es", "seconds": 2.08, "stt_ms": 640}
+{"id": "u031", "voice": "b", "condition": "pink_10db", "heard": "¿Por qué mi factura vino tan alta?", "confidence": 0.9028, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 793}
+{"id": "u032", "voice": "b", "condition": "pink_10db", "heard": "Me cobraron de más este mes mi cuenta es 1.0003", "confidence": 0.7969, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 780}
+{"id": "u033", "voice": "b", "condition": "pink_10db", "heard": "Quiero agendar un técnico para el jueves por la tarde.", "confidence": 0.8872, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 874}
+{"id": "u034", "voice": "b", "condition": "pink_10db", "heard": "Necesito una cita mañana por la mañana.", "confidence": 0.8391, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 622}
+{"id": "u035", "voice": "b", "condition": "pink_10db", "heard": "puede mandar a alguien en el sárado por la noche.", "confidence": 0.7158, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 752}
+{"id": "u036", "voice": "b", "condition": "pink_10db", "heard": "Quiero hablar con una persona.", "confidence": 0.8563, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 603}
+{"id": "u037", "voice": "b", "condition": "pink_10db", "heard": "Pásenme con un supervisor por favor.", "confidence": 0.7466, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 682}
+{"id": "u038", "voice": "b", "condition": "pink_10db", "heard": "Estoy ato, esto es inaceptable.", "confidence": 0.7505, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 698}
+{"id": "u039", "voice": "b", "condition": "pink_10db", "heard": "Quiero dar de baja al servicio.", "confidence": 0.7896, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 668}
+{"id": "u040", "voice": "b", "condition": "pink_10db", "heard": "¿Cuál es la contraseña de mi bici?", "confidence": 0.7814, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 756}
+{"id": "u041", "voice": "b", "condition": "pink_10db", "heard": "Sí, correcto.", "confidence": 0.6504, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 555}
+{"id": "u042", "voice": "b", "condition": "pink_10db", "heard": "No, gracias.", "confidence": 0.7477, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 604}
+{"id": "u043", "voice": "b", "condition": "pink_10db", "heard": "Mi número de cuenta es 1.0008.", "confidence": 0.7507, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 628}
+{"id": "u044", "voice": "b", "condition": "pink_10db", "heard": "Hola, buenas tardes.", "confidence": 0.787, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 636}
+{"id": "u045", "voice": "b", "condition": "pink_10db", "heard": "Gracias, eso es todo.", "confidence": 0.8592, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 642}
+{"id": "u046", "voice": "b", "condition": "pink_10db", "heard": "el internet no funciona en las fiel.", "confidence": 0.6284, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 702}
+{"id": "u047", "voice": "b", "condition": "pink_10db", "heard": "Necesito un técnico el lunes.", "confidence": 0.8305, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 689}
+{"id": "u048", "voice": "b", "condition": "pink_10db", "heard": "El vicio iba muy lento hoy.", "confidence": 0.6111, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 687}
+{"id": "u049", "voice": "b", "condition": "pink_10db", "heard": "¿Cuánto tengo que parar este mes?", "confidence": 0.8731, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 676}
+{"id": "u050", "voice": "b", "condition": "pink_10db", "heard": "Vienen televisores.", "confidence": 0.5166, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 618}
+{"id": "u051", "voice": "b", "condition": "pink_10db", "heard": "Mi internet no funciona, estoy en alto.", "confidence": 0.7047, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 653}
+{"id": "u052", "voice": "b", "condition": "pink_10db", "heard": "y era un desinicien para el viernes.", "confidence": 0.7277, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 785}
+{"id": "u053", "voice": "b", "condition": "pink_10db", "heard": "मेरा अंटर्मित नहीं चल रहा है", "confidence": 0.648, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 894}
+{"id": "u054", "voice": "b", "condition": "pink_10db", "heard": "या नाच़गित में आउतिच है", "confidence": 0.508, "speech": true, "lang": "hi", "seconds": 1.58, "stt_ms": 912}
+{"id": "u055", "voice": "b", "condition": "pink_10db", "heard": "बेरा बिल तितने जीआदा च्माया", "confidence": 0.5841, "speech": true, "lang": "hi", "seconds": 2.09, "stt_ms": 840}
+{"id": "u056", "voice": "b", "condition": "pink_10db", "heard": "मेरा खादा नमबर एक शूनी शूनी शूनी पाच है", "confidence": 0.7095, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1153}
+{"id": "u057", "voice": "b", "condition": "pink_10db", "heard": "और चुक्रभार स्वबहत एकनीश्यन देजी एक।", "confidence": 0.5383, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1163}
+{"id": "u058", "voice": "b", "condition": "pink_10db", "heard": "मुझे किसी अंधान से बाद कर मी है", "confidence": 0.5789, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1050}
+{"id": "u059", "voice": "b", "condition": "pink_10db", "heard": "यह बक्वाख सरभिष हैं", "confidence": 0.6266, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 843}
+{"id": "u060", "voice": "b", "condition": "pink_10db", "heard": "hot TK.", "confidence": 0.2443, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 548}
+{"id": "u061", "voice": "b", "condition": "pink_10db", "heard": "नहीं रहने दीजी आए", "confidence": 0.6092, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 779}
+{"id": "u062", "voice": "b", "condition": "pink_10db", "heard": "मुछी नया क्तनेक्षन चाही", "confidence": 0.5953, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 886}
+{"id": "u063", "voice": "b", "condition": "pink_10db", "heard": "दम्यवाद बस्ट्नाही", "confidence": 0.5762, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 802}
+{"id": "u064", "voice": "b", "condition": "pink_10db", "heard": "मेरा वाईभाई काम नहीं करहा है", "confidence": 0.7416, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 1003}
+{"id": "u065", "voice": "b", "condition": "pink_10db", "heard": "अगर शाम को अजीनिर आसकता है क्या?", "confidence": 0.549, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 978}
+{"id": "u066", "voice": "b", "condition": "pink_10db", "heard": "लेएद बहुत भीमा चल रहा है", "confidence": 0.6149, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 887}
+{"id": "u067", "voice": "b", "condition": "pink_10db", "heard": "नमस्ते", "confidence": 0.5296, "speech": true, "lang": "hi", "seconds": 0.77, "stt_ms": 563}
+{"id": "u068", "voice": "b", "condition": "pink_10db", "heard": "मेरा नीज मही चब रहा है", "confidence": 0.7376, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 841}
+{"id": "u069", "voice": "b", "condition": "pink_10db", "heard": "अदर नेद बन्द होगया हे रिवर साइजने", "confidence": 0.5437, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 1271}
+{"id": "u070", "voice": "b", "condition": "pink_10db", "heard": "मेरा बिल रिए दियादा क्यु माया है", "confidence": 0.5738, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1168}
+{"id": "u071", "voice": "b", "condition": "pink_10db", "heard": "बिल के बारे में जानना है, अकाून्त एक शुन्ने शुन्ने शुन्ने चाए.", "confidence": 0.7289, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 1712}
+{"id": "u072", "voice": "b", "condition": "pink_10db", "heard": "तेकनिश्यन भीज्दू कल सुभहा", "confidence": 0.6114, "speech": true, "lang": "hi", "seconds": 1.94, "stt_ms": 1087}
+{"id": "u073", "voice": "b", "condition": "pink_10db", "heard": "शनिवार दोपहर को इंजीनिर भीजीए", "confidence": 0.6462, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1180}
+{"id": "u074", "voice": "b", "condition": "pink_10db", "heard": "मुझे है किसी अन्सान से बात कर मी हैं", "confidence": 0.6221, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1225}
+{"id": "u075", "voice": "b", "condition": "pink_10db", "heard": "अगर अच्स्मर केएके बाखर आव", "confidence": 0.4703, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 1237}
+{"id": "u076", "voice": "b", "condition": "pink_10db", "heard": "बक्वाज सर्विज है तुम्हारी", "confidence": 0.7199, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 1078}
+{"id": "u077", "voice": "b", "condition": "pink_10db", "heard": "आजी कर दो", "confidence": 0.5216, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 752}
+{"id": "u078", "voice": "b", "condition": "pink_10db", "heard": "अगी रह्ने दो", "confidence": 0.4827, "speech": true, "lang": "hi", "seconds": 1.1, "stt_ms": 833}
+{"id": "u079", "voice": "b", "condition": "pink_10db", "heard": "मुझे प्लान चेंज करना है", "confidence": 0.6733, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1155}
+{"id": "u080", "voice": "b", "condition": "pink_10db", "heard": "द्हान्यवाद बसित्नाही", "confidence": 0.5923, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1296}
+{"id": "u081", "voice": "b", "condition": "pink_10db", "heard": "मेरा अंटरनेच ताँन है सुबह से", "confidence": 0.6052, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 1213}
+{"id": "u082", "voice": "b", "condition": "pink_10db", "heard": "बाई पाई नहीं चलाहा", "confidence": 0.6663, "speech": true, "lang": "hi", "seconds": 1.6, "stt_ms": 942}
+{"id": "u083", "voice": "b", "condition": "pink_10db", "heard": "अगर नावाच्च नमबर एक शुनी शुनी एक एक है और पिन चाचाचाचा एक आप आप आप आप आप आप आप आप �", "confidence": 0.5674, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 2223}
+{"id": "u084", "voice": "b", "condition": "pink_10db", "heard": "अगर था आप लिए आप लिए बाद कर सकते हैं?", "confidence": 0.4683, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1319}
+{"id": "u085", "voice": "b", "condition": "pink_10db", "heard": "नमसे", "confidence": 0.4478, "speech": true, "lang": "hi", "seconds": 0.8, "stt_ms": 749}
+{"id": "u001", "voice": "b", "condition": "pink_0db", "heard": "My internet is down.", "confidence": 0.8259, "speech": true, "lang": "en", "seconds": 1.34, "stt_ms": 719}
+{"id": "u002", "voice": "b", "condition": "pink_0db", "heard": "Is there an added jamoff cake?", "confidence": 0.3739, "speech": true, "lang": "en", "seconds": 1.61, "stt_ms": 822}
+{"id": "u003", "voice": "b", "condition": "pink_0db", "heard": "the Wi-Fi stopped working since this morning in Riverside.", "confidence": 0.7284, "speech": true, "lang": "en", "seconds": 3.22, "stt_ms": 936}
+{"id": "u004", "voice": "b", "condition": "pink_0db", "heard": "Why is mine bill so high this month?", "confidence": 0.7882, "speech": true, "lang": "en", "seconds": 1.68, "stt_ms": 896}
+{"id": "u005", "voice": "b", "condition": "pink_0db", "heard": "I was purchased twice. About 1,0002", "confidence": 0.382, "speech": true, "lang": "en", "seconds": 3.66, "stt_ms": 875}
+{"id": "u006", "voice": "b", "condition": "pink_0db", "heard": "the standard technician on 2 CF wings.", "confidence": 0.2794, "speech": true, "lang": "en", "seconds": 2.57, "stt_ms": 796}
+{"id": "u007", "voice": "b", "condition": "pink_0db", "heard": "I need an engineer to come up. My count number is 100004.", "confidence": 0.8498, "speech": true, "lang": "en", "seconds": 4.35, "stt_ms": 1009}
+{"id": "u008", "voice": "b", "condition": "pink_0db", "heard": "a visit for Friday evening please.", "confidence": 0.5409, "speech": true, "lang": "en", "seconds": 2.29, "stt_ms": 758}
+{"id": "u009", "voice": "b", "condition": "pink_0db", "heard": "I want to talk to a real person.", "confidence": 0.9422, "speech": true, "lang": "en", "seconds": 1.8, "stt_ms": 848}
+{"id": "u010", "voice": "b", "condition": "pink_0db", "heard": "Get meet your supervisor.", "confidence": 0.6702, "speech": true, "lang": "en", "seconds": 1.92, "stt_ms": 796}
+{"id": "u011", "voice": "b", "condition": "pink_0db", "heard": "This is ridiculous. Three days with no internet.", "confidence": 0.8377, "speech": true, "lang": "en", "seconds": 2.79, "stt_ms": 1035}
+{"id": "u012", "voice": "b", "condition": "pink_0db", "heard": "I want to cancel my subscription.", "confidence": 0.8712, "speech": true, "lang": "en", "seconds": 1.79, "stt_ms": 988}
+{"id": "u013", "voice": "b", "condition": "pink_0db", "heard": "Let the weather like tomorrow.", "confidence": 0.5804, "speech": true, "lang": "en", "seconds": 1.4, "stt_ms": 813}
+{"id": "u014", "voice": "b", "condition": "pink_0db", "heard": "Can I afraid to a faster plane?", "confidence": 0.6769, "speech": true, "lang": "en", "seconds": 2.06, "stt_ms": 959}
+{"id": "u015", "voice": "b", "condition": "pink_0db", "heard": "Yes, please go ahead.", "confidence": 0.8064, "speech": true, "lang": "en", "seconds": 1.47, "stt_ms": 802}
+{"id": "u016", "voice": "b", "condition": "pink_0db", "heard": "No, that's wrong.", "confidence": 0.8553, "speech": true, "lang": "en", "seconds": 1.39, "stt_ms": 782}
+{"id": "u017", "voice": "b", "condition": "pink_0db", "heard": "by Kenneth's 4-3-2-1.", "confidence": 0.748, "speech": true, "lang": "en", "seconds": 1.71, "stt_ms": 876}
+{"id": "u018", "voice": "b", "condition": "pink_0db", "heard": "Well", "confidence": 0.1266, "speech": false, "lang": "en", "seconds": 0.66, "stt_ms": 651}
+{"id": "u019", "voice": "b", "condition": "pink_0db", "heard": "things just all.", "confidence": 0.553, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 758}
+{"id": "u020", "voice": "b", "condition": "pink_0db", "heard": "Internet's not working in GoPro.", "confidence": 0.5321, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 804}
+{"id": "u021", "voice": "b", "condition": "pink_0db", "heard": "if needed Wednesday morning.", "confidence": 0.4789, "speech": true, "lang": "en", "seconds": 1.86, "stt_ms": 837}
+{"id": "u022", "voice": "b", "condition": "pink_0db", "heard": "My connection keeps robbing every few minutes.", "confidence": 0.7688, "speech": true, "lang": "en", "seconds": 2.65, "stt_ms": 819}
+{"id": "u023", "voice": "b", "condition": "pink_0db", "heard": "How much do I owe you guys?", "confidence": 0.8013, "speech": true, "lang": "en", "seconds": 1.63, "stt_ms": 808}
+{"id": "u024", "voice": "b", "condition": "pink_0db", "heard": "and still mobile phone.", "confidence": 0.4261, "speech": true, "lang": "en", "seconds": 1.59, "stt_ms": 777}
+{"id": "u025", "voice": "b", "condition": "pink_0db", "heard": "It's 1-0-0-0-7. And the PN is 1-7-2-5.", "confidence": 0.662, "speech": true, "lang": "en", "seconds": 4.66, "stt_ms": 1104}
+{"id": "u026", "voice": "b", "condition": "pink_0db", "heard": "Nobody is helping you. You people were useless.", "confidence": 0.8931, "speech": true, "lang": "en", "seconds": 3.06, "stt_ms": 812}
+{"id": "u027", "voice": "b", "condition": "pink_0db", "heard": "is to network down like you.", "confidence": 0.5553, "speech": true, "lang": "en", "seconds": 1.83, "stt_ms": 735}
+{"id": "u028", "voice": "b", "condition": "pink_0db", "heard": "No tengo internet de ayer.", "confidence": 0.6044, "speech": true, "lang": "es", "seconds": 1.76, "stt_ms": 817}
+{"id": "u029", "voice": "b", "condition": "pink_0db", "heard": "Hay una vería en Riverfide", "confidence": 0.4293, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 806}
+{"id": "u030", "voice": "b", "condition": "pink_0db", "heard": "se cayó el internet en mi canal", "confidence": 0.6328, "speech": false, "lang": "es", "seconds": 2.08, "stt_ms": 797}
+{"id": "u031", "voice": "b", "condition": "pink_0db", "heard": "¿Por qué mi sacura a mí no es tan alta?", "confidence": 0.7255, "speech": true, "lang": "es", "seconds": 2.02, "stt_ms": 798}
+{"id": "u032", "voice": "b", "condition": "pink_0db", "heard": "me cobraron de más este mes y cuentas un 0003.", "confidence": 0.7995, "speech": true, "lang": "es", "seconds": 3.4, "stt_ms": 804}
+{"id": "u033", "voice": "b", "condition": "pink_0db", "heard": "Quiero agendar un técnico para jueves por la tarde.", "confidence": 0.8677, "speech": true, "lang": "es", "seconds": 2.68, "stt_ms": 885}
+{"id": "u034", "voice": "b", "condition": "pink_0db", "heard": "Necesito una quita mañana por la mañana.", "confidence": 0.753, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 912}
+{"id": "u035", "voice": "b", "condition": "pink_0db", "heard": "Puede mandar a alguien estar odado por la noche.", "confidence": 0.609, "speech": true, "lang": "es", "seconds": 2.45, "stt_ms": 813}
+{"id": "u036", "voice": "b", "condition": "pink_0db", "heard": "Quiero hablar con una persona.", "confidence": 0.8481, "speech": true, "lang": "es", "seconds": 1.73, "stt_ms": 793}
+{"id": "u037", "voice": "b", "condition": "pink_0db", "heard": "Pásenme con su conditor por favor.", "confidence": 0.4435, "speech": true, "lang": "es", "seconds": 1.88, "stt_ms": 1036}
+{"id": "u038", "voice": "b", "condition": "pink_0db", "heard": "Estoy ato, esto es inaestable.", "confidence": 0.4811, "speech": true, "lang": "es", "seconds": 2.23, "stt_ms": 864}
+{"id": "u039", "voice": "b", "condition": "pink_0db", "heard": "Quiero dar de baja al servicio.", "confidence": 0.8126, "speech": true, "lang": "es", "seconds": 1.94, "stt_ms": 748}
+{"id": "u040", "voice": "b", "condition": "pink_0db", "heard": "¿Cuál es la propresena de mi vida?", "confidence": 0.5643, "speech": true, "lang": "es", "seconds": 1.87, "stt_ms": 707}
+{"id": "u041", "voice": "b", "condition": "pink_0db", "heard": "Si correcto", "confidence": 0.4507, "speech": true, "lang": "es", "seconds": 1.11, "stt_ms": 579}
+{"id": "u042", "voice": "b", "condition": "pink_0db", "heard": "No te las quiero.", "confidence": 0.2828, "speech": true, "lang": "es", "seconds": 1.18, "stt_ms": 632}
+{"id": "u043", "voice": "b", "condition": "pink_0db", "heard": "Mi número de cuentas es 1108.", "confidence": 0.5723, "speech": true, "lang": "es", "seconds": 2.33, "stt_ms": 665}
+{"id": "u044", "voice": "b", "condition": "pink_0db", "heard": "¡Hola, buenas tardes!", "confidence": 0.5535, "speech": true, "lang": "es", "seconds": 1.34, "stt_ms": 658}
+{"id": "u045", "voice": "b", "condition": "pink_0db", "heard": "Gracias, eso es todo.", "confidence": 0.7951, "speech": true, "lang": "es", "seconds": 1.5, "stt_ms": 629}
+{"id": "u046", "voice": "b", "condition": "pink_0db", "heard": "El internet no funciona en el pie.", "confidence": 0.6734, "speech": true, "lang": "es", "seconds": 2.48, "stt_ms": 650}
+{"id": "u047", "voice": "b", "condition": "pink_0db", "heard": "Necesito un técnico elgónico.", "confidence": 0.6751, "speech": true, "lang": "es", "seconds": 2.14, "stt_ms": 770}
+{"id": "u048", "voice": "b", "condition": "pink_0db", "heard": "El vicio iba muy lento hoy.", "confidence": 0.5864, "speech": true, "lang": "es", "seconds": 1.78, "stt_ms": 720}
+{"id": "u049", "voice": "b", "condition": "pink_0db", "heard": "¿Cuánto tengo que parar este mes?", "confidence": 0.7999, "speech": true, "lang": "es", "seconds": 1.72, "stt_ms": 775}
+{"id": "u050", "voice": "b", "condition": "pink_0db", "heard": "Vienen televisores.", "confidence": 0.4703, "speech": true, "lang": "es", "seconds": 1.58, "stt_ms": 848}
+{"id": "u051", "voice": "b", "condition": "pink_0db", "heard": "Mis danes no funcionan, estoy alto.", "confidence": 0.5813, "speech": true, "lang": "es", "seconds": 2.81, "stt_ms": 1291}
+{"id": "u052", "voice": "b", "condition": "pink_0db", "heard": "Quiero un technician para el viernes.", "confidence": 0.5555, "speech": true, "lang": "es", "seconds": 2.16, "stt_ms": 917}
+{"id": "u053", "voice": "b", "condition": "pink_0db", "heard": "मेरा इंटर में प्रही चल्डा हाँ आदे", "confidence": 0.5342, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1290}
+{"id": "u054", "voice": "b", "condition": "pink_0db", "heard": "and also Disney Audi.", "confidence": 0.1704, "speech": true, "lang": "en", "seconds": 1.58, "stt_ms": 645}
+{"id": "u055", "voice": "b", "condition": "pink_0db", "heard": "मेरा बिल उत्मा जीआदा च्माया", "confidence": 0.4911, "speech": true, "lang": "hi", "seconds": 2.09, "stt_ms": 1039}
+{"id": "u056", "voice": "b", "condition": "pink_0db", "heard": "मेरा अखाता नमवर के तुमी शुमी शुमी पाज़े", "confidence": 0.5766, "speech": true, "lang": "hi", "seconds": 3.47, "stt_ms": 1365}
+{"id": "u057", "voice": "b", "condition": "pink_0db", "heard": "शुक्रवार्ष्त्तुबहाद एकनिश्यम भेज्द दीजी।", "confidence": 0.5428, "speech": true, "lang": "hi", "seconds": 2.57, "stt_ms": 1342}
+{"id": "u058", "voice": "b", "condition": "pink_0db", "heard": "मुझे किती इंटान से बाज कर लिए", "confidence": 0.5817, "speech": true, "lang": "hi", "seconds": 2.26, "stt_ms": 1070}
+{"id": "u059", "voice": "b", "condition": "pink_0db", "heard": "यह बख्वाँष सर्भिष हैं", "confidence": 0.6066, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 908}
+{"id": "u060", "voice": "b", "condition": "pink_0db", "heard": "hot TK", "confidence": 0.121, "speech": true, "lang": "en", "seconds": 1.17, "stt_ms": 602}
+{"id": "u061", "voice": "b", "condition": "pink_0db", "heard": "तहले दीजी ये", "confidence": 0.4752, "speech": true, "lang": "hi", "seconds": 1.74, "stt_ms": 1599}
+{"id": "u062", "voice": "b", "condition": "pink_0db", "heard": "अचिन नया खलक्षिं ताही", "confidence": 0.3755, "speech": true, "lang": "hi", "seconds": 1.85, "stt_ms": 1468}
+{"id": "u063", "voice": "b", "condition": "pink_0db", "heard": "भश्विट नाई बाँया बाँया बाँया बाँया बाँया बाँया बाँया बाँया बाँया बाँया बाँया बाँया �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.95, "stt_ms": 2296}
+{"id": "u064", "voice": "b", "condition": "pink_0db", "heard": "मेरा बाईपाई काम भी तरहाँ", "confidence": 0.5228, "speech": true, "lang": "hi", "seconds": 2.28, "stt_ms": 919}
+{"id": "u065", "voice": "b", "condition": "pink_0db", "heard": "अदल शाम्पू जीम रास्टा है कि", "confidence": 0.4775, "speech": true, "lang": "hi", "seconds": 1.89, "stt_ms": 903}
+{"id": "u066", "voice": "b", "condition": "pink_0db", "heard": "देज बख़ग्द ही माचल दखा", "confidence": 0.4386, "speech": true, "lang": "hi", "seconds": 2.02, "stt_ms": 955}
+{"id": "u067", "voice": "b", "condition": "pink_0db", "heard": "Namasté", "confidence": 0.5112, "speech": true, "lang": "es", "seconds": 0.77, "stt_ms": 584}
+{"id": "u068", "voice": "b", "condition": "pink_0db", "heard": "वेर न्दीर्च मही चब्रहाते", "confidence": 0.542, "speech": true, "lang": "hi", "seconds": 1.73, "stt_ms": 875}
+{"id": "u069", "voice": "b", "condition": "pink_0db", "heard": "इंजनेग बन्द होगया है दिबर्षाइजनेग", "confidence": 0.4892, "speech": true, "lang": "hi", "seconds": 2.31, "stt_ms": 1093}
+{"id": "u070", "voice": "b", "condition": "pink_0db", "heard": "मेरा बिल्नितना जीआदक्त। तुम आया है।", "confidence": 0.5547, "speech": true, "lang": "hi", "seconds": 2.21, "stt_ms": 1169}
+{"id": "u071", "voice": "b", "condition": "pink_0db", "heard": "भिल के बारे में जानना है, अकाून फीट शुड्ड़़़़़़़़़़़़़़़़़़़़़़़़़़़़", "confidence": 0.682, "speech": true, "lang": "hi", "seconds": 4.34, "stt_ms": 2056}
+{"id": "u072", "voice": "b", "condition": "pink_0db", "heard": "Technician, please do call 7.", "confidence": 0.2606, "speech": true, "lang": "en", "seconds": 1.94, "stt_ms": 518}
+{"id": "u073", "voice": "b", "condition": "pink_0db", "heard": "शब शब वार जो गधहन को न्वीर भीटी", "confidence": 0.4003, "speech": true, "lang": "hi", "seconds": 2.33, "stt_ms": 1203}
+{"id": "u074", "voice": "b", "condition": "pink_0db", "heard": "मुझे ही किसी अंसान से बाट कबी है", "confidence": 0.5669, "speech": true, "lang": "hi", "seconds": 2.38, "stt_ms": 1404}
+{"id": "u075", "voice": "b", "condition": "pink_0db", "heard": "अगर ख़्स्मर प्याखे बाखराउ", "confidence": 0.426, "speech": true, "lang": "hi", "seconds": 1.8, "stt_ms": 1667}
+{"id": "u076", "voice": "b", "condition": "pink_0db", "heard": "पवास्टर्बिष्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट्ट", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 1.79, "stt_ms": 2621}
+{"id": "u077", "voice": "b", "condition": "pink_0db", "heard": "आजी करतो", "confidence": 0.4575, "speech": true, "lang": "hi", "seconds": 1.02, "stt_ms": 874}
+{"id": "u078", "voice": "b", "condition": "pink_0db", "heard": "अगी ज़ेजने तो", "confidence": 0.3461, "speech": true, "lang": "hi", "seconds": 1.1, "stt_ms": 972}
+{"id": "u079", "voice": "b", "condition": "pink_0db", "heard": "वोशे प्लान चेंज करनागा", "confidence": 0.4771, "speech": true, "lang": "hi", "seconds": 1.76, "stt_ms": 1176}
+{"id": "u080", "voice": "b", "condition": "pink_0db", "heard": "और अगर भाज़ बच्च्नाय", "confidence": 0.3133, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1240}
+{"id": "u081", "voice": "b", "condition": "pink_0db", "heard": "वेरा इंटर्लेच याँ है शुब्रत्री", "confidence": 0.4579, "speech": true, "lang": "hi", "seconds": 2.3, "stt_ms": 1266}
+{"id": "u082", "voice": "b", "condition": "pink_0db", "heard": "Bye bye", "confidence": 0.1405, "speech": true, "lang": "en", "seconds": 1.6, "stt_ms": 725}
+{"id": "u083", "voice": "b", "condition": "pink_0db", "heard": "अर्टिन चाचाचा इज़ा अगा आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आप आ�", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 4.86, "stt_ms": 2394}
+{"id": "u084", "voice": "b", "condition": "pink_0db", "heard": "या आप भी में बार्ख़ करतें?", "confidence": 0.4958, "speech": true, "lang": "hi", "seconds": 1.96, "stt_ms": 1145}
+{"id": "u085", "voice": "b", "condition": "pink_0db", "heard": "नमसेएँ अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर अगर �", "confidence": 0.0, "speech": true, "lang": "hi", "seconds": 0.8, "stt_ms": 2161}
