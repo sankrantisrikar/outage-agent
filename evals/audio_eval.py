@@ -5,7 +5,7 @@
 
 For every clip the agent does one of three things:
   right       intent and details match what the caller meant
-  safe miss   it asks again or passes the caller to a person
+  safe miss   it asks again, asks for a detail it did not catch, or passes the caller to a person
   wrong       it acts on something the caller did not say
 """
 import argparse
@@ -61,7 +61,11 @@ def judge(row: dict, line: dict, threshold: float) -> str:
         did = ("person",) if did == ("person",) else ("ask",)
     if did == meant or (did[0] in ("ask", "person") and meant == ("ask",)):
         return "right"
-    return "safe_miss" if did[0] in ("ask", "person") else "wrong"
+    if did[0] in ("ask", "person", "greeting"):
+        return "safe_miss"
+    # Fewer details than the caller gave, but none invented: the agent asks for the rest.
+    nothing_invented = len(meant) == 2 and set(did[1]) <= set(meant[1])
+    return "safe_miss" if nothing_invented and did[0] in (meant[0], "provide_info") else "wrong"
 
 
 def interval(clusters: dict, statistic, rounds: int = 1000) -> list[float]:
@@ -164,6 +168,8 @@ def main() -> None:
             "threshold_if_wrong_costs": {str(w): choose_threshold(dev, lines, w) for w in (2, 5, 10)},
             "dev": {"off": outcomes(dev, lines, 0.0), "on": outcomes(dev, lines, threshold)},
             "test": {"off": outcomes(test, lines, 0.0), "on": outcomes(test, lines, threshold)},
+            "test_as_clean_text": outcomes([{"id": r["id"], "heard": lines[r["id"]]["text"], "confidence": 1.0, "speech": True}
+                                            for r in test], lines, threshold),
             "test_by_language": {g: {"off": outcomes([r for r in test if r["gold_lang"] == g], lines, 0.0),
                                      "on": outcomes([r for r in test if r["gold_lang"] == g], lines, threshold)}
                                  for g in ("en", "es", "hi")},
