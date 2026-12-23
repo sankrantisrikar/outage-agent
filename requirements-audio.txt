@@ -1,0 +1,8 @@
+# Only for real audio. piper-tts is GPL-3.0; the rest are MIT, BSD or Apache. See docs/models.md.
+-r requirements.txt
+faster-whisper==1.2.1
+ctranslate2==4.9.4
+piper-tts==1.9.2
+onnxruntime==1.32.0
+numpy==2.5.5
+huggingface-hub==2.8.0

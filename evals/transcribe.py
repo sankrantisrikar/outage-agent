@@ -13,7 +13,7 @@ import os
 import platform
 import subprocess
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from importlib.metadata import version
 
 import numpy as np
@@ -56,7 +56,7 @@ def listen(stt: WhisperSTT, samples) -> dict:
 
 def setup() -> dict:
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    return {"date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "commit": commit,
+    return {"date": datetime.now(UTC).isoformat(timespec="seconds"), "commit": commit,
             "machine": platform.platform(), "cpu": "Apple M4" if platform.machine() == "arm64" else platform.processor(),
             "python": platform.python_version(), "load_average_start": [round(x, 1) for x in os.getloadavg()],
             "packages": {p: version(p) for p in ("faster-whisper", "ctranslate2", "piper-tts", "onnxruntime", "numpy")}}
@@ -81,7 +81,7 @@ def main() -> None:
     clean = [tts.speak(spoken(line["text"], line["lang"]), line["lang"]) for line in lines]
     rows = []
     if args.extra:
-        for i, (line, sound) in enumerate(zip(lines, clean, strict=True)):
+        for line, sound in zip(lines, clean, strict=True):
             half = phone_band(sound[: len(sound) // 2])
             rows.append({"id": line["id"], "condition": "cut_off", **listen(stt, half)})
         for i in range(30):

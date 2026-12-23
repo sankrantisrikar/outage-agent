@@ -15,15 +15,14 @@ def percentile(values: list[float], p: float) -> float:
     return ordered[max(0, math.ceil(p / 100 * len(ordered)) - 1)]
 
 
-def summarize(turns: list[dict]) -> dict:
+def summarize(turns: list[dict], real_speech: bool = False) -> dict:
     """p50 and p95 per stage over a list of per-turn timing dicts."""
     out = {"turns": len(turns), "budget_ms": BUDGET_MS,
-           "note": "stt_ms and tts_ms are SIMULATED delays from config. agent_ms, tool_ms and "
-                   "lang_detect_ms are real measurements. tool_ms is included in agent_ms."}
+           "note": "tool_ms is included in agent_ms. In transcript mode stt_ms and tts_ms are not speech times."}
     for stage in STAGES:
         vals = [t[stage] for t in turns]
         out[stage] = {"p50": round(percentile(vals, 50), 3), "p95": round(percentile(vals, 95), 3),
-                      "simulated": stage in SIMULATED_STAGES}
+                      "simulated": stage in SIMULATED_STAGES and not real_speech}
     totals = [t["total_ms"] for t in turns]
     out["share_over_budget"] = round(sum(t > BUDGET_MS["total"] for t in totals) / max(1, len(totals)), 4)
     return out

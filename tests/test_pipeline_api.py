@@ -47,9 +47,9 @@ def test_cost_computed_per_call(play):
     words_in = len("my internet is down Northgate no thanks".split())
     assert cost["audio_in_s"] == pytest.approx(words_in / 2.5, abs=0.01)
     assert cost["tool_calls"] == 1 and cost["tokens_estimated"] and cost["prices_are_placeholders"]
-    expected = (cost["audio_in_s"] * PRICES["stt_per_audio_minute"] + cost["audio_out_s"] * PRICES["tts_per_audio_minute"]) / 60 \
-        + (cost["tokens_in"] * PRICES["llm_per_1k_input_tokens"] + cost["tokens_out"] * PRICES["llm_per_1k_output_tokens"]) / 1000 \
-        + PRICES["per_tool_call"]
+    speech = cost["audio_in_s"] * PRICES["stt_per_audio_minute"] + cost["audio_out_s"] * PRICES["tts_per_audio_minute"]
+    tokens = cost["tokens_in"] * PRICES["llm_per_1k_input_tokens"] + cost["tokens_out"] * PRICES["llm_per_1k_output_tokens"]
+    expected = speech / 60 + tokens / 1000 + PRICES["per_tool_call"]
     assert cost["cost_total"] == pytest.approx(expected, abs=1e-5) and cost["cost_total"] > 0
     assert cost["currency"] == "PLACEHOLDER_UNITS"
 
@@ -77,7 +77,7 @@ def test_http_call_turn_by_turn(client):
     assert client.get("/metrics").json()["turns"] == 2
 
 
-def test_websocket_call_and_kill_switch(client):
+def test_websocket_call_and_kill_switch(client, monkeypatch):
     with client.websocket_connect("/ws/call") as ws:
         assert "call_id" in ws.receive_json()
         ws.send_text("मेरा इंटरनेट नहीं चल रहा है")
@@ -85,8 +85,14 @@ def test_websocket_call_and_kill_switch(client):
         ws.send_text("मुझे किसी इंसान से बात करनी है")
         last = ws.receive_json()
         assert last["handoff"] and last["handoff_summary"]["handoff_reason"] == "explicit_request"
-    assert client.post("/admin/agent", json={"enabled": False}).json() == {"agent_enabled": False}
+    token = {"Authorization": "Bearer test-token"}
+    assert client.post("/admin/agent", json={"enabled": False}, headers=token).status_code == 401  # no token set
+    monkeypatch.setenv("ADMIN_TOKEN", "test-token")
+    for wrong in ({}, {"Authorization": "Bearer nope"}, {"Authorization": "test-token"}):
+        assert client.post("/admin/agent", json={"enabled": False}, headers=wrong).status_code == 401
+    assert client.get("/health").json()["agent_enabled"] is True
+    assert client.post("/admin/agent", json={"enabled": False}, headers=token).json() == {"agent_enabled": False}
     call_id = client.post("/calls").json()["call_id"]
     r = client.post(f"/calls/{call_id}/turns", json={"text": "my internet is down"}).json()
     assert r["handoff"] and r["handoff_summary"]["handoff_reason"] == "agent_disabled"
-    client.post("/admin/agent", json={"enabled": True})
+    client.post("/admin/agent", json={"enabled": True}, headers=token)

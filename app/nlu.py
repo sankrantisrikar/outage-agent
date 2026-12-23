@@ -82,6 +82,11 @@ def _slots(norm: str, toks: list[str]) -> dict:
     return slots
 
 
+def mask_pin(text: str) -> str:
+    """Hide every digit when a line contains a PIN, for anything that is stored or shown."""
+    return re.sub(r"\d", "*", text) if "pin" in parse(text).slots else text
+
+
 def parse(text: str) -> NLU:
     norm = normalize(text)
     toks = norm.split()
