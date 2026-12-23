@@ -38,7 +38,7 @@ def encode(video: Path) -> None:
     base = [ffmpeg, "-y", "-loglevel", "error", "-i", str(video)]
     subprocess.run([*base, "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "24", "-movflags", "+faststart",
                     str(MEDIA / "demo.mp4")], check=True)
-    subprocess.run([*base, "-vf", "fps=2,scale=900:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];"
+    subprocess.run([*base, "-vf", "fps=2,scale=800:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96:stats_mode=diff[p];"
                     "[b][p]paletteuse=dither=none:diff_mode=rectangle", str(MEDIA / "demo.gif")], check=True)
 
 

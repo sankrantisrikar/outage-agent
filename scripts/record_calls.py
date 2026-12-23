@@ -73,8 +73,7 @@ def record(script: dict, stt: Listener, voices: dict, others: list, seed: int) -
         reply_clip, _ = save(f"{script['id']}-{n}-agent.wav", reply)
         turns.append(turn | {"said": spoken(say, script["lang"]) if say else "", "line": LINES[line], "clip": clip,
                              "peaks": peaks(sound), "reply_clip": reply_clip, "reply_peaks": peaks(reply),
-                             "heard_raw": asdict(stt.last),
-                             "words": align(words(spoken(say, script["lang"])), words(turn["user_text"]))})
+                             "heard_raw": asdict(stt.last)})
     return {k: script[k] for k in ("id", "tab", "title", "about", "ending", "lang")} | {"outcome": call.outcome(), "turns": turns}
 
 
@@ -94,13 +93,23 @@ def first_good_take(script: dict, stt: Listener, voices: dict, others: list, see
     raise SystemExit(f"No take of {script['id']} went as described in 15 tries.")
 
 
+def marked(said: str, heard: str) -> list[tuple]:
+    """The alignment, showing the words as they were written instead of the simplified form used to compare."""
+    path, written = align(words(said), words(heard)), heard.split()
+    if len(written) != len(words(heard)):
+        return path
+    left = iter(written)
+    return [(op, a, next(left) if b is not None else None) for op, a, b in path]
+
+
 def add_text(data: dict, plan: dict) -> dict:
-    """Titles, explanations, guide and English meanings. They describe a recording and can change without a new one."""
+    """Titles, explanations, guide, English meanings and word marks. They describe a recording and can change without a new one."""
     meanings = {spoken(k, lang): v for k, v in plan["meanings"].items() for lang in VOICES}
     for call, script in zip(data["calls"], plan["calls"], strict=True):
         call |= {k: script[k] for k in ("tab", "title", "about", "ending")}
         for turn in call["turns"]:
             turn["meaning"] = meanings.get(turn["said"])
+            turn["words"] = marked(turn["said"], turn["user_text"])
     return data | {"guide": plan["guide"]}
 
 

@@ -108,7 +108,7 @@ These voices are easier to understand than real callers, and the same small fami
 
 ## What was tested
 
-TEST_COUNT automated tests, including these attempts to break it:
+108 automated tests, 6 of which need the speech models and are skipped without them. They include these attempts to break it. Rows with a clip count come from the evaluation.
 
 | Attempt | Result |
 |---|---|

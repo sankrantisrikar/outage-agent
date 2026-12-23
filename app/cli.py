@@ -1,7 +1,7 @@
 """CLI. Text stands in for audio.
 
   python -m app.cli play evals/calls.jsonl --id es_bill_01    play one scripted call
-  python -m app.cli bench --repeat 3 --out results/latency.json    time every scripted call in-process
+  python -m app.cli bench --repeat 3 --out results/transcript_latency.json    time every scripted call in-process
 """
 import argparse
 import asyncio
@@ -48,7 +48,7 @@ def main() -> None:
     bench = sub.add_parser("bench")
     bench.add_argument("--path", default="evals/calls.jsonl")
     bench.add_argument("--repeat", type=int, default=3)
-    bench.add_argument("--out", default="results/latency.json")
+    bench.add_argument("--out", default="results/transcript_latency.json")
     args = ap.parse_args()
     if args.cmd == "play":
         scripts = load_calls(args.path)

@@ -44,7 +44,7 @@ A character error rate is shown because Whisper often spells Hindi by sound, whi
 | Phone, wind noise, 0 dB | Hindi | 66 | 107% (91% to 129%) | 86% | 32% (20% to 46%) | 97% | 32% | 0/6 |
 <!-- end -->
 
-The account number counts are small: three English, two Spanish and three Hindi lines. The Spanish 4 of 4 overstates it. While recording the console's booking example, a third Spanish sentence lost a zero of the account number in 10 of 14 takes on a clear line.
+The account number counts are small: three English, two Spanish and three Hindi lines. The Spanish 4 of 4 overstates it. While recording the console's booking example, a third Spanish sentence often lost a zero of the account number, even on a clear line. That is one reason the call needed several takes, and the page says how many.
 
 ## The confidence gate
 
