@@ -33,7 +33,7 @@ class CallSession:
         t_total = time.perf_counter()
         self.tools.turn_no += 1
         t = time.perf_counter()
-        text = await self.stt.transcribe(audio)
+        text = (await self.stt.transcribe(audio, self.state.lang if self.turns else None)).text
         stt_ms = ms(t)
 
         t = time.perf_counter()

@@ -25,5 +25,5 @@ def db_path() -> str:
 
 
 def sim_delay_scale() -> float:
-    """1.0 = sleep the full simulated speech delay. 0 = no sleep (tests, evals)."""
-    return float(os.environ.get("SIM_DELAY_SCALE", "1"))
+    """0 (default) = no delay. 1 = sleep the invented speech delay from config/latency.json (old load test)."""
+    return float(os.environ.get("SIM_DELAY_SCALE", "0"))
