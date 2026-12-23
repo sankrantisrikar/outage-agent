@@ -1,6 +1,7 @@
 """Record the example calls shown in the console, from the real models.
 
   python -m scripts.record_calls
+  python -m scripts.record_calls --text-only     only refresh titles, guide and translations
 
 Writes console/calls.json and short WAV clips in console/clips/. The calls were picked to show different
 endings, including a mistake. They illustrate; the measured rates are in results/audio/.
@@ -10,6 +11,7 @@ import asyncio
 import json
 import shutil
 import subprocess
+import sys
 from dataclasses import asdict
 from datetime import datetime
 
@@ -79,19 +81,36 @@ def record(script: dict, stt: Listener, voices: dict, others: list, seed: int) -
 def first_good_take(script: dict, stt: Listener, voices: dict, others: list, seed: int) -> dict:
     """Piper varies its speech a little each time, so a call can end differently. Repeat until it ends the
     way the guide describes, and keep the number of takes so the page can say how many it needed."""
-    for take in range(1, 9):
+    for take in range(1, 16):
         call = record(script, stt, voices, others, seed + 50 * take)
         went = [t["heard"]["problem"] for t in call["turns"]] + [call["outcome"]]
-        print(f"\n{call['id']}, take {take}: {call['outcome']}{'' if went == script['expect'] else ' (not used)'}")
+        needs = script.get("needs")
+        good = went == script["expect"] and (not needs or needs["tool"] in call["turns"][needs["turn"] - 1]["tools"])
+        print(f"\n{call['id']}, take {take}: {call['outcome']}{'' if good else ' (not used)'}")
         for t in call["turns"]:
             print(f"  {t['heard']['confidence']:.2f} {t['said']!r} -> {t['user_text']!r} | {t['heard']['problem']} {t['tools']}")
-        if went == script["expect"]:
+        if good:
             return call | {"take": take}
-    raise SystemExit(f"No take of {script['id']} went as described in 8 tries.")
+    raise SystemExit(f"No take of {script['id']} went as described in 15 tries.")
+
+
+def add_text(data: dict, plan: dict) -> dict:
+    """Titles, explanations, guide and English meanings. They describe a recording and can change without a new one."""
+    meanings = {spoken(k, lang): v for k, v in plan["meanings"].items() for lang in VOICES}
+    for call, script in zip(data["calls"], plan["calls"], strict=True):
+        call |= {k: script[k] for k in ("tab", "title", "about", "ending")}
+        for turn in call["turns"]:
+            turn["meaning"] = meanings.get(turn["said"])
+    return data | {"guide": plan["guide"]}
 
 
 def main() -> None:
     plan = json.loads((ROOT / "scripts" / "example_calls.json").read_text(encoding="utf-8"))
+    target = CONSOLE / "calls.json"
+    if "--text-only" in sys.argv:
+        data = add_text(json.loads(target.read_text(encoding="utf-8")), plan)
+        target.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return
     shutil.rmtree(CONSOLE / "clips", ignore_errors=True)
     (CONSOLE / "clips").mkdir(parents=True)
     stt, voices = Listener(WhisperSTT()), {v: PiperTTS(v) for v in ("a", "b")}
@@ -102,8 +121,8 @@ def main() -> None:
     calls = [first_good_take(script, stt, voices, others, 1000 * (i + 1)) for i, script in enumerate(plan["calls"])]
     commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT, capture_output=True, text=True).stdout.strip()
     data = {"recorded_at": datetime.now().astimezone().isoformat(timespec="seconds"), "commit": commit, "threshold": MIN_CONFIDENCE,
-            "voices": VOICES, "calls": calls, "guide": plan["guide"]}
-    (CONSOLE / "calls.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            "voices": VOICES, "calls": calls}
+    target.write_text(json.dumps(add_text(data, plan), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

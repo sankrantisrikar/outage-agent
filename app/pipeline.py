@@ -124,7 +124,7 @@ class CallSession:
                       "low_confidence": "The line was too unclear to act on. Confirm every detail again.",
                       "no_slots": "No open technician slots in the caller's area."}.get(st.handoff_reason, "None")
         if st.handoff_reason and st.task:
-            open_issue += f" Unfinished task: {st.task}."
+            open_issue += f" Unfinished: {st.task.replace('_', ' ')}."
         return {"call_id": self.call_id, "language": st.lang, "verified": bool(self.tools.verified),
                 "account_id": st.account_id, "area": st.area,
                 "intent": st.intents[-1] if st.intents else "unknown", "intents_seen": list(dict.fromkeys(st.intents)),

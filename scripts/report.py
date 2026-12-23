@@ -92,7 +92,7 @@ def calls(c: dict) -> str:
 def latency(t: dict) -> str:
     names = {"speech_check_and_whisper": "Speech check and Whisper", "language": "Language detection", "agent_and_tools": "Agent and tools",
              "piper_whole_reply": "Piper, whole reply", "whole_turn": "**Whole turn**"}
-    rows = [[names[k], v["p50"], v["p95"], v["max"]] for k, v in t["stages_ms"].items()]
+    rows = [[names[k], *(v[x] or "under 1" for x in ("p50", "p95", "max"))] for k, v in t["stages_ms"].items()]
     rows.append(["Whisper to first spoken sentence, if replies were streamed", *(t["whisper_and_first_sentence_ms"][k] for k in ("p50", "p95", "max"))])
     return table(["Stage", "p50 ms", "p95 ms", "Slowest ms"], rows)
 
@@ -104,7 +104,9 @@ def latency_detail(t: dict) -> str:
     return a + "\n\n" + b
 
 
-def evidence(s: dict) -> dict:
+def evidence(s: dict, c: dict) -> dict:
+    whole = sum(sum(v["on"].values()) for v in c["summary"].values())
+    assert not any(v["off"].get("wrong_action") for v in c["summary"].values()), "the sentence below is no longer true"
     g = s["gate"]["test"]
     return {"intro": "Each cell shows words wrong / request understood. Synthetic voices with added noise, two voices per language. Real callers are "
                      "harder. More than 100% is possible, because a recognizer can also add words nobody said.",
@@ -112,17 +114,18 @@ def evidence(s: dict) -> dict:
             "gate": g | {"text": f"{g['on']['clips']} clips of the test lines over a phone line, with and without noise. The confidence limit of "
                                  f"{s['gate']['threshold_in_use']} was chosen on other lines. The gate removes {g['off']['wrong'] - g['on']['wrong']} of "
                                  f"{g['off']['wrong']} wrong actions and costs {g['off']['right'] - g['on']['right']} right ones. "
-                                 f"{g['on']['wrong']} wrong actions remain: the recognizer can be sure and still be wrong."}}
+                                 f"{g['on']['wrong']} remain, mostly from the agent's own keyword rules. In {whole} whole calls the gate "
+                                 f"prevented nothing, because no wrong action happened without it either."}}
 
 
 def main() -> None:
     s, first, c, t = load("scores.json"), load("first_run.json"), load("calls.json"), load("latency.json")
-    short_table = table(["Line", *(f"{n}: words wrong / intent right" for n in LANGUAGES.values())], short(s))
+    short_table = table(["Line", *LANGUAGES.values()], short(s))
     blocks = {"recognition": recognition(s, first), "short": short_table, "gate": gate(s), "gate_detail": gate_detail(s), "curve": curve(s),
               "extra": extra(s), "cut": cut(s), "calls": calls(c), "latency": latency(t), "latency_detail": latency_detail(t)}
-    wanted = {ROOT / "console" / "evidence.json": json.dumps(evidence(s), ensure_ascii=False, indent=1) + "\n"}
+    wanted = {ROOT / "console" / "evidence.json": json.dumps(evidence(s, c), ensure_ascii=False, indent=1) + "\n"}
     for path in (ROOT / "README.md", ROOT / "docs" / "benchmarks.md"):
-        wanted[path] = re.sub(r"(<!-- table:(\w+) -->\n).*?(\n<!-- end -->)", lambda m: m[1] + blocks[m[2]] + m[3],
+        wanted[path] = re.sub(r"(<!-- table:(\w+) -->\n).*?(<!-- end -->)", lambda m: m[1] + blocks[m[2]] + "\n" + m[3],
                               path.read_text(encoding="utf-8"), flags=re.S)
     stale = [p.name for p, text in wanted.items() if not p.exists() or p.read_text(encoding="utf-8") != text]
     if "--check" in sys.argv:

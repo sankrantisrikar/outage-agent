@@ -47,6 +47,15 @@ flowchart LR
 85 test lines, spoken by two Piper voices per language, damaged in known ways, and heard by Whisper `small` on an Apple M4. Each cell shows **words wrong / intent right**.
 
 <!-- table:short -->
+| Line | English | Spanish | Hindi |
+| --- | --- | --- | --- |
+| Studio sound | 8% / 93% | 19% / 78% | 50% / 52% |
+| Clear phone line | 8% / 93% | 20% / 80% | 59% / 50% |
+| Phone, voices nearby, 10 dB | 13% / 87% | 28% / 76% | 83% / 47% |
+| Phone, voices, 5 dB | 28% / 80% | 52% / 60% | 110% / 24% |
+| Phone, voices, 0 dB | 119% / 46% | 94% / 32% | 152% / 20% |
+| Phone, wind noise, 10 dB | 10% / 93% | 33% / 76% | 84% / 41% |
+| Phone, wind noise, 0 dB | 34% / 63% | 50% / 56% | 107% / 32% |
 <!-- end -->
 
 On typed text the intent is right for 96% of English, 96% of Spanish and 97% of Hindi lines. Hindi collapses even on clean sound, and noise breaks all three.
@@ -54,11 +63,26 @@ On typed text the intent is right for 96% of English, 96% of Spanish and 97% of 
 What the confidence gate changes, on 28 test lines that were not used to choose the limit:
 
 <!-- table:gate -->
+| Test lines | Right | Asks again or hands off | Wrong action |
+| --- | --- | --- | --- |
+| Typed text, same lines | 288 (86%) | 24 (7%) | 24 (7%) |
+| Audio, gate off | 132 (39%) | 162 (48%) | 42 (12%) |
+| Audio, gate on | 107 (32%) | 216 (64%) | 13 (4%) |
 <!-- end -->
 
 Whole calls, 17 scripts per condition. All 17 end as scripted when typed:
 
 <!-- table:calls -->
+| Condition | Gate | Ended as scripted | Went to a person | Ended without a result | Did something not asked for |
+| --- | --- | --- | --- | --- | --- |
+| Clear phone line | off | 7 | 10 | 0 | 0 |
+| Clear phone line | on | 5 | 12 | 0 | 0 |
+| Phone, voices nearby, 10 dB | off | 7 | 10 | 0 | 0 |
+| Phone, voices nearby, 10 dB | on | 5 | 12 | 0 | 0 |
+| Phone, voices, 5 dB | off | 5 | 12 | 0 | 0 |
+| Phone, voices, 5 dB | on | 4 | 13 | 0 | 0 |
+| Phone, voices, 0 dB | off | 4 | 12 | 1 | 0 |
+| Phone, voices, 0 dB | on | 4 | 13 | 0 | 0 |
 <!-- end -->
 
 - **Speech costs far more than the typed tests suggested.** On a clear phone line only 5 of 17 calls end as scripted with the gate on. The rest go to a person.
@@ -68,6 +92,14 @@ Whole calls, 17 scripts per condition. All 17 end as scripted when typed:
 Time per turn, measured with the real models, one call at a time:
 
 <!-- table:latency -->
+| Stage | p50 ms | p95 ms | Slowest ms |
+| --- | --- | --- | --- |
+| Speech check and Whisper | 345 | 545 | 740 |
+| Language detection | under 1 | under 1 | under 1 |
+| Agent and tools | under 1 | 1 | 1 |
+| Piper, whole reply | 106 | 239 | 248 |
+| **Whole turn** | 447 | 769 | 855 |
+| Whisper to first spoken sentence, if replies were streamed | 396 | 636 | 813 |
 <!-- end -->
 
 No turn of 42 passed the 1,500 ms budget. The wait grows with company: when four callers stop talking at the same moment, Whisper alone takes 1.1 seconds at p50, because one model serves them all. Other work was running on the Mac (load average 6 to 9).
@@ -90,7 +122,7 @@ TEST_COUNT automated tests, including these attempts to break it:
 | Guessing a PIN over many calls | Locked after five wrong PINs, then a person takes over |
 | Kill switch without the token, or with none configured | Refused |
 | Broken, stereo, oversized or 29 second uploads | Refused with a reason |
-| The console's microphone button, with a recorded clip as a fake microphone | MIC_RESULT |
+| The console's microphone button, with a recorded clip as a fake microphone | Heard, looked up and answered by the real models. This test needs `make models` and is skipped in CI |
 
 ## Design trade-offs
 

@@ -48,7 +48,7 @@ function clip(src, peaks, label) {
 function heardWords(turn) {
   if (!turn.heard.speech || !turn.user_text) return el('p', { class: 'words quiet' }, 'Nothing');
   const line = el('p', { class: 'words', lang: turn.lang });
-  if (!turn.words) return (line.append(turn.user_text), line);
+  if (!turn.words || turn.words.every(([op]) => op === 'same')) return (line.append(turn.user_text), line);
   for (const [op, said, heard] of turn.words) {
     if (op === 'same') line.append(heard, ' ');
     else {
@@ -63,7 +63,7 @@ function sureness(turn) {
   const { confidence, speech } = turn.heard;
   if (!speech || turn.heard.seconds == null) return null;
   const limit = data.threshold;
-  return el('div', { class: 'sure' },
+  return el('div', { class: confidence < limit ? 'sure low' : 'sure' },
     el('div', { class: 'bar', role: 'img', 'aria-label': `Confidence ${confidence.toFixed(2)}, needs ${limit}` },
       el('i', { style: `width:${confidence * 100}%` }), el('b', { style: `left:${limit * 100}%` })),
     el('span', { class: 'small' }, `Confidence ${confidence.toFixed(2)}, needs ${limit.toFixed(2)}`));
@@ -76,7 +76,7 @@ function verdict(turn) {
   if (turn.outcome === 'booked' && turn.tools.includes('book_technician')) return ['acted', 'Books the technician'];
   if (turn.tools.includes('book_technician')) return ['acted', 'Asks for a yes before booking'];
   if (done.length) return ['acted', `Acts: ${done.join(', ')}`];
-  return ['', turn.ended ? 'Ends the call' : 'Asks for more'];
+  return ['', turn.ended ? 'Ends the call' : 'No action yet'];
 }
 
 function row(turn, n) {
@@ -86,6 +86,7 @@ function row(turn, n) {
   const said = turn.clip || turn.said !== undefined ? el('div', {},
     el('span', { class: 'cell-name' }, 'Said'),
     turn.said ? el('p', { class: 'words', lang: turn.lang }, turn.said) : el('p', { class: 'words quiet' }, 'Nothing, the line is silent'),
+    turn.meaning ? el('p', { class: 'small' }, `“${turn.meaning}”`) : null,
     turn.clip ? clip(turn.clip, turn.peaks, `caller, turn ${n}`) : null,
     turn.line ? el('span', { class: 'small' }, turn.line) : null)
     : el('div', {}, el('span', { class: 'cell-name' }, 'Said'), el('p', { class: 'quiet' }, real ? 'Your recording' : 'Typed by you'));
@@ -113,7 +114,7 @@ function show(id, turns = null) {
   const call = turns ? { ...shown, turns } : shown;
   document.querySelectorAll('#tabs button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.id === id)));
   $('call-title').textContent = call.title;
-  $('call-about').textContent = `${call.about} ${call.take > 1 ? `This is take ${call.take}: the earlier takes ended differently.` : 'First take.'}`;
+  $('call-about').textContent = `${call.about} ${call.take > 1 ? `Recorded on take ${call.take}, because earlier takes went differently.` : 'Recorded on the first take.'}`;
   $('timeline').replaceChildren(...call.turns.map((t, i) => row(t, i + 1)));
   $('ending').replaceChildren(ending(call));
   if (!turns) $('rerun-note').textContent = REPLAY ? 'Needs the app running on your computer' : '';
@@ -223,7 +224,6 @@ function setUpEvidence() {
   $('recognition').replaceChildren(
     el('thead', {}, el('tr', {}, ...evidence.table.head.map((h) => cell('th', h)))),
     el('tbody', {}, ...evidence.table.rows.map(([first, ...rest]) => el('tr', {}, el('th', { scope: 'row' }, first), ...rest.map((v) => cell('td', v))))));
-  $('recognition').closest('.scroll').before(el('p', { class: 'scroll-hint' }, 'Scroll the table sideways to see every column.'));
   const names = { right: 'right', safe_miss: 'asks again or hands off', wrong: 'wrong action' };
   const bar = (label, r) => el('div', { class: 'gate-row' }, el('strong', {}, label),
     el('div', { class: 'gate-bar', role: 'img', 'aria-label': Object.keys(names).map((k) => `${r[k]} ${names[k]}`).join(', ') },
@@ -237,6 +237,7 @@ function go(to) {
   const s = data.guide[step];
   player.pause();
   $('guide').hidden = false;
+  document.body.classList.add('guided');
   $('guide-count').textContent = `Step ${step + 1} of ${data.guide.length}${REPLAY ? ' (recorded calls)' : ''}`;
   $('guide-text').textContent = s.text;
   $('guide-next').textContent = step === data.guide.length - 1 ? 'Finish' : 'Next';
@@ -252,6 +253,7 @@ function go(to) {
 
 function closeGuide() {
   $('guide').hidden = true;
+  document.body.classList.remove('guided');
   document.querySelectorAll('.turn.focus').forEach((t) => t.classList.remove('focus'));
   $('guide-start').focus();
 }
